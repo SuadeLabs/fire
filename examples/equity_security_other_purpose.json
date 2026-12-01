@@ -1,0 +1,35 @@
+{
+  "title": "equity_security_other_purpose",
+  "comment": "Other equity instruments issued by the institution, including an equity-classified instrument and a financial liability reclassified from equity.",
+  "data": {
+    "security": [
+      {
+        "id": "eq_other_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "equity",
+        "purpose": "other"
+      },
+      {
+        "id": "eq_other_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "type": "equity",
+        "purpose": "other",
+        "bs_reclass_date": "2024-10-06T00:00:00+00:00"
+      }
+    ]
+  }
+}

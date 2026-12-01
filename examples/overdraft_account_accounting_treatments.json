@@ -1,0 +1,70 @@
+{
+  "title": "overdraft_account_accounting_treatments",
+  "comment": "Drawn overdraft accounts measured mandatorily at fair value through profit or loss, at fair value through OCI, and held for trading.",
+  "data": {
+    "account": [
+      {
+        "id": "overdraft_fvm_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_mandatorily",
+        "asset_liability": "asset",
+        "balance": -150000,
+        "currency_code": "GBP",
+        "customer_id": "overdraft_fvm_customer",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current"
+      },
+      {
+        "id": "overdraft_fv_oci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": -420000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "customer_id": "overdraft_fv_oci_cust",
+        "type": "current",
+        "trade_date": "2024-10-06T00:00:00+00:00"
+      },
+      {
+        "id": "overdraft_hft_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": -440000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_trading",
+        "customer_id": "overdraft_hft_cust",
+        "type": "current",
+        "trade_date": "2024-10-06T00:00:00+00:00"
+      }
+    ],
+    "customer": [
+      {
+        "id": "overdraft_fvm_customer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "overdraft_fv_oci_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "overdraft_hft_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

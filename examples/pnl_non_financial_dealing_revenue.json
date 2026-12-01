@@ -1,0 +1,68 @@
+{
+  "title": "pnl_non_financial_dealing_revenue",
+  "comment": "Profit and loss gain and loss accounts on derecognition of non-financial assets.",
+  "data": {
+    "account": [
+      {
+        "id": "nonfin_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_non_fin"
+      },
+      {
+        "id": "nonfin_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "deal_rev_non_fi_intang"
+      },
+      {
+        "id": "nonfin_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "deal_rev_non_fi_other"
+      },
+      {
+        "id": "nonfin_3",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "deal_rev_non_fi_ppe"
+      },
+      {
+        "id": "nonfin_4",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 16000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "deal_rev_non_fi_prop"
+      }
+    ]
+  }
+}

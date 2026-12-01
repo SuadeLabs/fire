@@ -1,0 +1,20 @@
+{
+  "title": "letter_of_credit",
+  "comment": "Off-balance-sheet trade finance letter of credit represented as a contingent security exposure.",
+  "data": {
+    "security": [
+      {
+        "id": "letter_of_credit",
+        "date": "2022-04-20T00:00:00Z",
+        "asset_liability": "liability",
+        "balance": 42069,
+        "currency_code": "USD",
+        "end_date": "2022-04-21T00:00:00Z",
+        "on_balance_sheet": false,
+        "start_date": "2022-04-19T00:00:00Z",
+        "trade_date": "2022-04-19T00:00:00Z",
+        "type": "letter_of_credit"
+      }
+    ]
+  }
+}

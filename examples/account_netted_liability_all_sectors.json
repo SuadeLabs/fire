@@ -1,0 +1,306 @@
+{
+  "title": "account_netted_liability_all_sectors",
+  "comment": "Deposit liability accounts measured at fair value through profit or loss netted against overdraft balances for the same counterparty under right-of-set-off agreements across customer sectors.",
+  "data": {
+    "customer": [
+      {
+        "id": "account_netted_liability_all_sectors_central_bank_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_bank"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_general_government_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_govt"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_credit_institution_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "credit_institution"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_mdb_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "mdb"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_financial_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "insurer"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_corporate_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_household_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "individual"
+      }
+    ],
+    "account": [
+      {
+        "id": "account_netted_liability_all_sectors_central_bank",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_central_bank_cust",
+        "mna_id": "account_netted_liability_all_sectors_central_bank_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_central_bank_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -3000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_central_bank_cust",
+        "mna_id": "account_netted_liability_all_sectors_central_bank_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_general_government",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_general_government_cust",
+        "mna_id": "account_netted_liability_all_sectors_general_government_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_general_government_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -6000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_general_government_cust",
+        "mna_id": "account_netted_liability_all_sectors_general_government_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_credit_institution",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_credit_institution_cust",
+        "mna_id": "account_netted_liability_all_sectors_credit_institution_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_credit_institution_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -12000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_credit_institution_cust",
+        "mna_id": "account_netted_liability_all_sectors_credit_institution_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_mdb",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_mdb_cust",
+        "mna_id": "account_netted_liability_all_sectors_mdb_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_mdb_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -24000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_mdb_cust",
+        "mna_id": "account_netted_liability_all_sectors_mdb_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_financial",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 16000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_financial_cust",
+        "mna_id": "account_netted_liability_all_sectors_financial_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_financial_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -48000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_financial_cust",
+        "mna_id": "account_netted_liability_all_sectors_financial_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_corporate",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 32000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_corporate_cust",
+        "mna_id": "account_netted_liability_all_sectors_corporate_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_corporate_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -96000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_corporate_cust",
+        "mna_id": "account_netted_liability_all_sectors_corporate_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_household",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "liability",
+        "balance": 64000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_household_cust",
+        "mna_id": "account_netted_liability_all_sectors_household_rtso"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_household_partner",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -192000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "current",
+        "customer_id": "account_netted_liability_all_sectors_household_cust",
+        "mna_id": "account_netted_liability_all_sectors_household_rtso"
+      }
+    ],
+    "agreement": [
+      {
+        "id": "account_netted_liability_all_sectors_central_bank_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_general_government_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_credit_institution_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_mdb_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_financial_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_corporate_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "account_netted_liability_all_sectors_household_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      }
+    ]
+  }
+}

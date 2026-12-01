@@ -1,0 +1,185 @@
+{
+  "title": "security_all_sectors",
+  "comment": "Central bank reserve securities designated at fair value through profit or loss across counterparty sectors.",
+  "data": {
+    "customer": [
+      {
+        "id": "security_all_sectors_central_bank_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_bank"
+      },
+      {
+        "id": "security_all_sectors_general_government_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_govt"
+      },
+      {
+        "id": "security_all_sectors_credit_institution_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "credit_institution"
+      },
+      {
+        "id": "security_all_sectors_mdb_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "mdb"
+      },
+      {
+        "id": "security_all_sectors_financial_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "insurer"
+      },
+      {
+        "id": "security_all_sectors_corporate_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "security_all_sectors_household_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "individual"
+      }
+    ],
+    "security": [
+      {
+        "id": "security_all_sectors_central_bank",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_central_bank_cust",
+        "deal_id": "security_all_sectors_central_bank",
+        "movement": "asset",
+        "mtm_dirty": 1000,
+        "notional_amount": 1000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000001000"
+      },
+      {
+        "id": "security_all_sectors_general_government",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_general_government_cust",
+        "deal_id": "security_all_sectors_general_government",
+        "movement": "asset",
+        "mtm_dirty": 2000,
+        "notional_amount": 2000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000002000"
+      },
+      {
+        "id": "security_all_sectors_credit_institution",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_credit_institution_cust",
+        "deal_id": "security_all_sectors_credit_institution",
+        "movement": "asset",
+        "mtm_dirty": 4000,
+        "notional_amount": 4000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000004000"
+      },
+      {
+        "id": "security_all_sectors_mdb",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_mdb_cust",
+        "deal_id": "security_all_sectors_mdb",
+        "movement": "asset",
+        "mtm_dirty": 8000,
+        "notional_amount": 8000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000008000"
+      },
+      {
+        "id": "security_all_sectors_financial",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 16000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_financial_cust",
+        "deal_id": "security_all_sectors_financial",
+        "movement": "asset",
+        "mtm_dirty": 16000,
+        "notional_amount": 16000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000016000"
+      },
+      {
+        "id": "security_all_sectors_corporate",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 32000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_corporate_cust",
+        "deal_id": "security_all_sectors_corporate",
+        "movement": "asset",
+        "mtm_dirty": 32000,
+        "notional_amount": 32000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000032000"
+      },
+      {
+        "id": "security_all_sectors_household",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 64000,
+        "currency_code": "GBP",
+        "customer_id": "security_all_sectors_household_cust",
+        "deal_id": "security_all_sectors_household",
+        "movement": "asset",
+        "mtm_dirty": 64000,
+        "notional_amount": 64000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-06T00:00:00+00:00",
+        "type": "cash",
+        "isin_code": "GB0000064000"
+      }
+    ]
+  }
+}

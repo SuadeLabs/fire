@@ -1,0 +1,21 @@
+{
+  "title": "depreciation_it_cost_account",
+  "comment": "Accumulated depreciation account for computer hardware and IT equipment.",
+  "data": {
+    "account": [
+      {
+        "id": "depreciation_it_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 130000,
+        "currency_code": "GBP",
+        "ledger_code": "A100310",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "type": "depreciation",
+        "purpose": "computer_and_it_cost"
+      }
+    ]
+  }
+}

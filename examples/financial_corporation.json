@@ -1,0 +1,32 @@
+{
+  "title": "financial_corporation",
+  "comment": "Transactional current account deposit placed by a non-bank financial corporation.",
+  "data": {
+    "account": [
+      {
+        "date": "2022-06-30T00:00:00+00:00",
+        "id": "16040001",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "liability",
+        "balance": 237003422,
+        "customer_id": "16040",
+        "currency_code": "GBP",
+        "country_code": "GB",
+        "on_balance_sheet": true,
+        "start_date": "2001-02-13T00:00:00+00:00",
+        "status": "transactional",
+        "type": "current"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-06-30T00:00:00+00:00",
+        "id": "16040",
+        "country_code": "GB",
+        "parent_id": "16995",
+        "sic_code": 65300,
+        "type": "other_financial"
+      }
+    ]
+  }
+}

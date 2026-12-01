@@ -1,0 +1,24 @@
+{
+  "title": "security_cash_receivable_fv_mandatorily",
+  "comment": "Broker cash settlement receivable linked to a security sale, measured mandatorily at fair value through profit or loss.",
+  "data": {
+    "security": [
+      {
+        "id": "cash_receivable_fvm_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_mandatorily",
+        "asset_liability": "asset",
+        "balance": 90000,
+        "currency_code": "GBP",
+        "isin_code": "GB0000000001",
+        "mtm_dirty": 90000,
+        "notional_amount": 90000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-05T00:00:00+00:00",
+        "trade_date": "2025-10-05T00:00:00+00:00",
+        "type": "cash"
+      }
+    ]
+  }
+}

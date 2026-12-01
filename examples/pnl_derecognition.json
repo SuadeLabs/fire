@@ -1,0 +1,112 @@
+{
+  "title": "pnl_derecognition",
+  "comment": "Profit and loss gain and loss accounts arising from derecognition of financial assets measured at amortised cost and fair value through OCI.",
+  "data": {
+    "account": [
+      {
+        "id": "der_ac_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_debt",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "der_ac_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_debt_recl",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "der_ac_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_loan",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "der_ac_3",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_loan_recl",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "der_oci_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_debt",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "der_oci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_debt_recl",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "der_oci_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_loan",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "der_oci_3",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_loan_recl",
+        "accounting_treatment": "fv_oci"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "title": "pnl_interest_income_accounts",
+  "comment": "Interest income profit and loss accounts across amortised cost, mandatorily at fair value through profit or loss, designated at fair value through profit or loss, and FVOCI assets.",
+  "data": {
+    "account": [
+      {
+        "id": "ii_amortised_cost_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "ii_amortised_cost_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_bond_and_frn",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "ii_fv_mandatorily_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "ii_fv_mandatorily_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_bond_and_frn",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "ii_fv_oci_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "ii_fv_oci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_bond_and_frn",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "ii_fv_thru_pnl_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "ii_fv_thru_pnl_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_bond_and_frn",
+        "accounting_treatment": "fv_thru_pnl"
+      }
+    ]
+  }
+}

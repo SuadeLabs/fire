@@ -1,6 +1,6 @@
 {
   "title": "current_account",
-  "comment": "A current account with funds available to the customer on demand.",
+  "comment": "Transactional retail current account with funds available on demand and partial deposit guarantee coverage.",
   "data": {
     "account": [
       {
@@ -26,12 +26,12 @@
         "regulatory_book": "banking_book",
         "minimum_balance_eur": 0,
         "type": "current",
-        "customer_id": "asdasd"
+        "customer_id": "current_account_customer"
       }
     ],
     "customer": [
       {
-        "id": "asdasd",
+        "id": "current_account_customer",
         "date": "2025-10-06T00:00:00+00:00",
         "type": "natural_person",
         "product_count": 17,

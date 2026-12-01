@@ -1,0 +1,125 @@
+{
+  "title": "pnl_remeasurement",
+  "comment": "Fair value remeasurement gain and loss accounts for instruments held for trading, designated at fair value through profit or loss, and mandatorily at fair value through profit or loss.",
+  "data": {
+    "account": [
+      {
+        "id": "rem_desig_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_sec",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "rem_desig_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_equity",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "rem_desig_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_deriv",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "rem_mand_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_sec",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "rem_mand_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_equity",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "rem_mand_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_deriv",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "rem_hft_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_sec",
+        "accounting_treatment": "held_for_trading"
+      },
+      {
+        "id": "rem_hft_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_equity",
+        "accounting_treatment": "held_for_trading"
+      },
+      {
+        "id": "rem_hft_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_deriv",
+        "accounting_treatment": "held_for_trading"
+      }
+    ]
+  }
+}

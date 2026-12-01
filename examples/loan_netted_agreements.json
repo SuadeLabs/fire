@@ -1,0 +1,128 @@
+{
+  "title": "loan_netted_agreements",
+  "comment": "Asset and liability loans subject to enforceable right-of-set-off netting agreements at amortised cost and held for trading.",
+  "data": {
+    "loan": [
+      {
+        "id": "loan_net_amortised_cost_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 710000,
+        "currency_code": "GBP",
+        "customer_id": "loan_net_amortised_cost_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mna_id": "amortised_cost_rtso",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility"
+      },
+      {
+        "id": "loan_net_held_for_trading_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "asset",
+        "balance": 700000,
+        "currency_code": "GBP",
+        "customer_id": "loan_net_held_for_trading_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mna_id": "held_for_trading_rtso",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility"
+      },
+      {
+        "id": "loan_nl_amortised_cost",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "pnl",
+        "balance": 730000,
+        "currency_code": "GBP",
+        "customer_id": "c_amortised_cost",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mna_id": "amortised_cost_pnl_rtso",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility"
+      },
+      {
+        "id": "loan_nl_held_for_trading",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "pnl",
+        "balance": 720000,
+        "currency_code": "GBP",
+        "customer_id": "c_held_for_trading",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mna_id": "held_for_trading_pnl_rtso",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility"
+      }
+    ],
+    "customer": [
+      {
+        "id": "loan_net_amortised_cost_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "loan_net_held_for_trading_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "c_amortised_cost",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "c_held_for_trading",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ],
+    "agreement": [
+      {
+        "id": "amortised_cost_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "held_for_trading_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "amortised_cost_pnl_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "held_for_trading_pnl_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      }
+    ]
+  }
+}

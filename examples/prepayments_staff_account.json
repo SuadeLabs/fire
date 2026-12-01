@@ -1,0 +1,20 @@
+{
+  "title": "prepayments_staff_account",
+  "comment": "Staff-related prepayment and accrued liability account.",
+  "data": {
+    "account": [
+      {
+        "id": "prepay_staff_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 520000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "type": "prepayments",
+        "purpose": "regular_wages"
+      }
+    ]
+  }
+}
