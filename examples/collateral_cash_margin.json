@@ -1,0 +1,75 @@
+{
+  "title": "collateral_cash_margin",
+  "comment": "Cash initial margin and variation margin posted to a bank and a qualifying central counterparty (QCCP) under clearing and margin agreements.",
+  "data": {
+    "security": [
+      {
+        "date": "2020-03-31T00:00:00Z",
+        "id": "im_cash_posted",
+        "customer_id": "bank_1",
+        "mna_id": "ccp_master_agreement",
+        "csa_id": "ccp_margin_agreement",
+        "type": "cash",
+        "purpose": "independent_collateral_amount",
+        "asset_liability": "asset",
+        "accounting_treatment": "amortised_cost",
+        "on_balance_sheet": true,
+        "currency_code": "USD",
+        "notional_amount": 25,
+        "balance": -25,
+        "trade_date": "2020-03-31T00:00:00Z",
+        "start_date": "2020-03-31T00:00:00Z"
+      },
+      {
+        "date": "2020-03-31T00:00:00Z",
+        "id": "vm_cash_posted",
+        "customer_id": "qccp",
+        "mna_id": "ccp_master_agreement",
+        "csa_id": "ccp_margin_agreement",
+        "type": "cash",
+        "purpose": "variation_margin",
+        "asset_liability": "asset",
+        "accounting_treatment": "amortised_cost",
+        "on_balance_sheet": true,
+        "currency_code": "USD",
+        "notional_amount": 25,
+        "balance": -25,
+        "trade_date": "2020-03-31T00:00:00Z",
+        "start_date": "2020-03-31T00:00:00Z"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2020-03-31T00:00:00Z",
+        "id": "bank_1",
+        "type": "credit_institution",
+        "currency_code": "GBP",
+        "country_code": "GB"
+      },
+      {
+        "date": "2020-03-31T00:00:00Z",
+        "id": "qccp",
+        "type": "qccp",
+        "currency_code": "GBP",
+        "country_code": "GB"
+      }
+    ],
+    "agreement": [
+      {
+        "date": "2020-03-31T00:00:00Z",
+        "id": "ccp_master_agreement",
+        "type": "isda",
+        "base_currency_code": "GBP",
+        "country_code": "GB"
+      },
+      {
+        "date": "2020-03-31T00:00:00Z",
+        "id": "ccp_margin_agreement",
+        "type": "isda",
+        "base_currency_code": "GBP",
+        "margin_frequency": "daily_settled",
+        "country_code": "GB"
+      }
+    ]
+  }
+}

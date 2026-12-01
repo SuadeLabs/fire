@@ -1,0 +1,70 @@
+{
+  "title": "retail_stable_deposit",
+  "comment": "Retail current account deposits from natural persons demonstrating established customer relationships, multiple product holdings, and long-term tenure.",
+  "data": {
+    "account": [
+      {
+        "id": "retail_depo_nat_pers_established_status",
+        "accounting_treatment": "amortised_cost",
+        "date": "2022-04-20T00:00:00+00:00",
+        "currency_code": "GBP",
+        "balance": 20,
+        "guarantee_amount": 10,
+        "type": "current",
+        "asset_liability": "liability",
+        "on_balance_sheet": true,
+        "purpose": "deposit",
+        "customer_id": "nat_pers_cust_established_status"
+      },
+      {
+        "id": "retail_depo_nat_pers_product_count",
+        "accounting_treatment": "amortised_cost",
+        "date": "2022-04-20T00:00:00+00:00",
+        "currency_code": "GBP",
+        "balance": 20,
+        "guarantee_amount": 10,
+        "type": "current",
+        "asset_liability": "liability",
+        "on_balance_sheet": true,
+        "purpose": "deposit",
+        "customer_id": "nat_pers_cust_established_product_count"
+      },
+      {
+        "id": "retail_depo_nat_pers_start_date",
+        "accounting_treatment": "amortised_cost",
+        "date": "2022-04-20T00:00:00+00:00",
+        "currency_code": "GBP",
+        "balance": 60,
+        "guarantee_amount": 20,
+        "type": "current",
+        "asset_liability": "liability",
+        "on_balance_sheet": true,
+        "purpose": "deposit",
+        "customer_id": "nat_pers_cust_established_start_date"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "nat_pers_cust_established_status",
+        "country_code": "GB",
+        "type": "natural_person",
+        "status": "established"
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "nat_pers_cust_established_product_count",
+        "country_code": "GB",
+        "type": "natural_person",
+        "product_count": 5
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "nat_pers_cust_established_start_date",
+        "country_code": "GB",
+        "type": "natural_person",
+        "start_date": "2012-04-20T00:00:00+00:00"
+      }
+    ]
+  }
+}

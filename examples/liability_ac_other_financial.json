@@ -1,0 +1,101 @@
+{
+  "title": "liability_ac_other_financial",
+  "comment": "Other financial liabilities measured at amortised cost, including sundry payable accounts, overpaid and finance-lease loans, unmatched repos, and broker settlement payables.",
+  "data": {
+    "account": [
+      {
+        "id": "liab_ac_other_acc",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "other_financial_liab",
+        "accounting_treatment": "amortised_cost"
+      }
+    ],
+    "loan": [
+      {
+        "id": "liab_ac_other_loan",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "liability",
+        "balance": -2000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other"
+      },
+      {
+        "id": "liab_ac_lease",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "liability",
+        "balance": -4000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "financial_lease"
+      }
+    ],
+    "security": [
+      {
+        "id": "liab_ac_repo_single",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_ac_repo_single",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mtm_dirty": 8000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "bond",
+        "accounting_treatment": "amortised_cost",
+        "sft_type": "repo",
+        "movement": "cash"
+      },
+      {
+        "id": "liab_ac_brokers",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": -16000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_ac_brokers",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mtm_dirty": -16000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "cash",
+        "accounting_treatment": "amortised_cost",
+        "isin_code": "GB00BROKER01"
+      }
+    ],
+    "customer": [
+      {
+        "id": "cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

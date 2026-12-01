@@ -1,0 +1,46 @@
+{
+  "title": "deposit_customer_types",
+  "comment": "Non-operational deposit from a credit institution and retail sight deposit from a natural person.",
+  "data": {
+    "account": [
+      {
+        "date": "2022-06-30T00:00:00+00:00",
+        "id": "credit_institution_non_operational_deposit",
+        "customer_id": "980786245",
+        "accounting_treatment": "amortised_cost",
+        "accrued_interest": 0,
+        "asset_liability": "liability",
+        "balance": 500,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "type": "current"
+      },
+      {
+        "id": "retail_depo_nat_pers",
+        "accounting_treatment": "amortised_cost",
+        "date": "2022-04-20T00:00:00+00:00",
+        "currency_code": "GBP",
+        "balance": 100,
+        "type": "current",
+        "asset_liability": "liability",
+        "on_balance_sheet": true,
+        "purpose": "deposit",
+        "customer_id": "nat_pers_cust"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-06-30T00:00:00+00:00",
+        "id": "980786245",
+        "country_code": "GB",
+        "type": "credit_institution"
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "nat_pers_cust",
+        "country_code": "GB",
+        "type": "natural_person"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "ppe_and_held_for_sale_accounts",
+  "comment": "Property, plant, and equipment (PPE) and tangible non-current assets held for sale.",
+  "data": {
+    "account": [
+      {
+        "id": "ppe_account_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 2200000,
+        "currency_code": "GBP",
+        "ledger_code": "A100300",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "type": "tangible",
+        "purpose": "cost_machinery"
+      },
+      {
+        "id": "tangible_hfs_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 610000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_sale",
+        "type": "tangible",
+        "purpose": "cost_machinery",
+        "ledger_code": "A100310"
+      }
+    ]
+  }
+}

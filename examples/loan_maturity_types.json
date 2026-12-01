@@ -1,0 +1,55 @@
+{
+  "title": "loan_maturity_types",
+  "comment": "Fixed-maturity term loan and open-maturity revolving loan to financial counterparties.",
+  "data": {
+    "loan": [
+      {
+        "customer_id": "credit_institution",
+        "id": "defined_maturity_loan",
+        "limit_amount": 0,
+        "date": "2022-09-30T00:00:00+00:00",
+        "start_date": "2022-09-30T00:00:00+00:00",
+        "trade_date": "2022-09-30T00:00:00+00:00",
+        "asset_liability": "asset",
+        "repayment_frequency": "at_maturity",
+        "currency_code": "GBP",
+        "purpose": "operational",
+        "balance": 29977886,
+        "on_balance_sheet": true,
+        "country_code": "GB",
+        "end_date": "2022-10-30T00:00:00+00:00",
+        "type": "credit_facility"
+      },
+      {
+        "customer_id": "customer1",
+        "id": "open_maturity_loan",
+        "limit_amount": 0,
+        "date": "2022-09-30T00:00:00+00:00",
+        "start_date": "2022-09-30T00:00:00+00:00",
+        "trade_date": "2022-09-30T00:00:00+00:00",
+        "asset_liability": "asset",
+        "repayment_frequency": "at_maturity",
+        "currency_code": "GBP",
+        "purpose": "operational_non_sym",
+        "balance": 29977886,
+        "on_balance_sheet": true,
+        "country_code": "GB",
+        "type": "credit_facility"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-09-30T00:00:00+00:00",
+        "id": "credit_institution",
+        "country_code": "GB",
+        "type": "credit_institution"
+      },
+      {
+        "date": "2022-09-30T00:00:00+00:00",
+        "id": "customer1",
+        "country_code": "GB",
+        "type": "credit_institution"
+      }
+    ]
+  }
+}

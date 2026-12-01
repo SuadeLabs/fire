@@ -1,0 +1,42 @@
+{
+  "title": "undrawn_loan_to_wholesale",
+  "comment": "Unsecured committed undrawn credit facility extended to a wholesale corporate customer.",
+  "data": {
+    "loan": [
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "undrawn_loan_to_wholesale",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 40544877,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "wholesale_customer",
+        "end_date": "2022-10-21T00:00:00+00:00",
+        "interest_repayment_frequency": "at_maturity",
+        "limit_amount": 59600000,
+        "notional_amount": 40500000,
+        "on_balance_sheet": true,
+        "purpose": "construction",
+        "rate": 4.5,
+        "rate_type": "fixed",
+        "repayment_frequency": "at_maturity",
+        "repayment_type": "interest_only",
+        "risk_country_code": "GB",
+        "secured": false,
+        "start_date": "2022-04-20T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2022-04-20T00:00:00+00:00",
+        "type": "commercial"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-04-20T00:00:00Z",
+        "id": "wholesale_customer",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

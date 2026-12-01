@@ -1,0 +1,38 @@
+{
+  "title": "sa_crr3_defaulted_equity",
+  "comment": "Past-due defaulted equity security exposure.",
+  "data": {
+    "security": [
+      {
+        "id": "e_def",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "asset",
+        "mtm_dirty": 1000000,
+        "notional_amount": 1000000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "equity",
+        "trade_date": "2024-03-25T00:00:00+00:00",
+        "issuer_id": "i_corp",
+        "isin_code": "GB0000009002",
+        "first_arrears_date": "2025-01-01T00:00:00+00:00"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "i_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

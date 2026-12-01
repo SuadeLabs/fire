@@ -1,6 +1,6 @@
 {
   "title": "overdraft_account",
-  "comment": "A current account in overdraft.",
+  "comment": "Drawn corporate current account overdraft with an established credit limit.",
   "data": {
     "account": [
       {
@@ -24,16 +24,16 @@
         "asset_liability": "asset",
         "regulatory_book": "banking_book",
         "type": "current",
-        "customer_id": "rqew123"
+        "customer_id": "overdraft_customer"
       }
     ],
     "customer": [
       {
-        "id": "rqew123",
+        "id": "overdraft_customer",
         "date": "2025-10-06T00:00:00+00:00",
         "type": "corporate",
-        "legal_entity_name": "mangoes",
-        "name": "kiwis",
+        "legal_entity_name": "Acme Holdings Ltd",
+        "name": "Acme Holdings",
         "parent_id": "CU6789",
         "sic_code": 68100,
         "country_code": "GB",

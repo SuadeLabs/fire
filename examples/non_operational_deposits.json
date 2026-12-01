@@ -1,0 +1,30 @@
+{
+  "title": "non_operational_deposits",
+  "comment": "Non-operational corporate current account deposit fully covered by a deposit guarantee scheme.",
+  "data": {
+    "account": [
+      {
+        "id": "other_customer",
+        "asset_liability": "liability",
+        "balance": 57024,
+        "guarantee_amount": 57060,
+        "guarantee_scheme": "gb_fscs",
+        "date": "2022-07-29T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "purpose": "deposit",
+        "status": "active",
+        "currency_code": "GBP",
+        "type": "current",
+        "customer_id": "200410"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-07-29T00:00:00+00:00",
+        "id": "200410",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "undrawn_committed_mortgage",
+  "comment": "Committed undrawn residential mortgage offer held off balance sheet prior to drawdown.",
+  "data": {
+    "loan": [
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "undrawn_committed_mortgage",
+        "accrued_interest_balance": 0,
+        "asset_liability": "asset",
+        "balance": 10000,
+        "currency_code": "GBP",
+        "customer_id": "undrawn_mortgage_customer",
+        "on_balance_sheet": false,
+        "purpose": "house_purchase",
+        "start_date": "2022-04-20T00:00:00+00:00",
+        "status": "committed",
+        "trade_date": "2021-04-20T00:00:00+00:00",
+        "type": "mortgage"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "undrawn_mortgage_customer",
+        "country_code": "GB",
+        "type": "natural_person"
+      }
+    ]
+  }
+}

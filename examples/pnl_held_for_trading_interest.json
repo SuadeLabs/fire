@@ -1,0 +1,86 @@
+{
+  "title": "pnl_held_for_trading_interest",
+  "comment": "Interest income and interest expense profit and loss accounts on held-for-trading financial instruments.",
+  "data": {
+    "account": [
+      {
+        "id": "ie_hft_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deposit",
+        "accounting_treatment": "held_for_trading"
+      },
+      {
+        "id": "ie_hft_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deposit",
+        "accounting_treatment": "held_for_trading_gaap"
+      },
+      {
+        "id": "ie_hft_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deposit",
+        "accounting_treatment": "trading_gaap"
+      },
+      {
+        "id": "ii_hft_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "held_for_trading"
+      },
+      {
+        "id": "ii_hft_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "held_for_trading_gaap"
+      },
+      {
+        "id": "ii_hft_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_loan_and_adv",
+        "accounting_treatment": "trading_gaap"
+      }
+    ]
+  }
+}

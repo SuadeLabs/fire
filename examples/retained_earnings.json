@@ -1,0 +1,21 @@
+{
+  "title": "retained_earnings",
+  "comment": "Retained earnings equity account.",
+  "data": {
+    "account": [
+      {
+        "date": "2023-04-30T00:00:00+00:00",
+        "id": "retained_earnings",
+        "asset_liability": "equity",
+        "balance": 100000,
+        "currency_code": "GBP",
+        "country_code": "GB",
+        "start_date": "2023-03-31T00:00:00+00:00",
+        "type": "reserve",
+        "purpose": "retained_earnings",
+        "risk_country_code": "GB",
+        "regulatory_book": "banking_book"
+      }
+    ]
+  }
+}

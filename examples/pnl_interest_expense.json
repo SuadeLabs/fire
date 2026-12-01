@@ -1,0 +1,84 @@
+{
+  "title": "pnl_interest_expense",
+  "comment": "Interest expense profit and loss accounts on financial liabilities measured at amortised cost, designated at fair value through profit or loss, and other liabilities.",
+  "data": {
+    "account": [
+      {
+        "id": "ie_ac_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deposit",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "ie_ac_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_debt_issued",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "ie_fvpl_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deposit",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "ie_fvpl_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_debt_issued",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "ie_oth_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deposit"
+      },
+      {
+        "id": "ie_oth_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_liability"
+      }
+    ]
+  }
+}

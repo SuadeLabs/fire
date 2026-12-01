@@ -1,0 +1,74 @@
+{
+  "title": "equity_accounting_treatments",
+  "comment": "Strategic and non-trading equity shareholdings measured mandatorily at fair value through profit or loss and at fair value through other comprehensive income (FVOCI).",
+  "data": {
+    "security": [
+      {
+        "id": "equity_fv_mandatorily",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_mandatorily",
+        "asset_liability": "asset",
+        "balance": 250000,
+        "currency_code": "GBP",
+        "deal_id": "eq_fvm_1",
+        "isin_code": "AB0000005051",
+        "issuer_id": "eq_fvm_issuer",
+        "movement": "asset",
+        "mtm_dirty": 250000,
+        "notional_amount": 250000,
+        "on_balance_sheet": true,
+        "product_name": "equity",
+        "regulatory_book": "banking_book",
+        "rehypothecation": false,
+        "reporting_id": "honey",
+        "reporting_entity_name": "honey",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "type": "share",
+        "trade_date": "2025-10-06T00:00:00+00:00"
+      },
+      {
+        "id": "equity_fv_oci",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 180000,
+        "currency_code": "GBP",
+        "deal_id": "eq_oci_1",
+        "isin_code": "AB0000005052",
+        "issuer_id": "eq_oci_issuer",
+        "movement": "asset",
+        "mtm_dirty": 180000,
+        "notional_amount": 180000,
+        "on_balance_sheet": true,
+        "product_name": "equity",
+        "regulatory_book": "banking_book",
+        "rehypothecation": false,
+        "reporting_id": "honey",
+        "reporting_entity_name": "honey",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "type": "share",
+        "trade_date": "2025-10-06T00:00:00+00:00"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "eq_fvm_issuer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "intra_group": false,
+        "legal_entity_name": "eq_fvm_issuer",
+        "name": "eq_fvm_issuer",
+        "type": "corporate"
+      },
+      {
+        "id": "eq_oci_issuer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "intra_group": false,
+        "legal_entity_name": "eq_oci_issuer",
+        "name": "eq_oci_issuer",
+        "type": "corporate"
+      }
+    ]
+  }
+}

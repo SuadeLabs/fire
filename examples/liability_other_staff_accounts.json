@@ -1,0 +1,70 @@
+{
+  "title": "liability_other_staff_accounts",
+  "comment": "Off-balance-sheet and intra-group staff-cost payable and suspense liability accounts.",
+  "data": {
+    "account": [
+      {
+        "id": "liab_stf_expense",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": false,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "accounting_treatment": "amortised_cost",
+        "purpose": "other_staff_cost"
+      },
+      {
+        "id": "liab_stf_suspense",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": false,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "suspense",
+        "accounting_treatment": "amortised_cost",
+        "purpose": "other_staff_cost"
+      },
+      {
+        "id": "liab_stf_trade",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": false,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "accruals",
+        "accounting_treatment": "amortised_cost",
+        "purpose": "other_staff_cost"
+      },
+      {
+        "id": "liab_stf_internal",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": false,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "accounting_treatment": "amortised_cost",
+        "purpose": "other_staff_cost",
+        "customer_id": "group_cust"
+      }
+    ],
+    "customer": [
+      {
+        "id": "group_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate",
+        "intra_group": true
+      }
+    ]
+  }
+}

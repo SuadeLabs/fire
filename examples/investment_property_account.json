@@ -1,0 +1,22 @@
+{
+  "title": "investment_property_account",
+  "comment": "Tangible investment property held by the institution.",
+  "data": {
+    "account": [
+      {
+        "id": "investment_property_account",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 5000000,
+        "currency_code": "GBP",
+        "ledger_code": "A100100",
+        "on_balance_sheet": true,
+        "purpose": "investment_property",
+        "regulatory_book": "banking_book",
+        "reporting_id": "ASD8810",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "type": "tangible"
+      }
+    ]
+  }
+}

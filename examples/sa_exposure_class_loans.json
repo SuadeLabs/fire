@@ -1,0 +1,120 @@
+{
+  "title": "sa_exposure_class_loans",
+  "comment": "Standardised banking-book loans comprising a residential mortgage secured by residential property, an unsecured retail SME loan, and a defaulted corporate loan.",
+  "data": {
+    "loan": [
+      {
+        "id": "ln_resi",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 300000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "C_NP",
+        "end_date": "2045-05-15T00:00:00+00:00",
+        "limit_amount": 300000,
+        "on_balance_sheet": true,
+        "purpose": "house_purchase",
+        "rate": 4.5,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "secured": true,
+        "start_date": "2023-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2023-05-15T00:00:00+00:00",
+        "type": "mortgage",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1500
+      },
+      {
+        "id": "ln_sme_retail",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 800000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "C_SME",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 800000,
+        "on_balance_sheet": true,
+        "purpose": "other",
+        "rate": 6.5,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2024-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2024-05-15T00:00:00+00:00",
+        "type": "commercial",
+        "regulatory_book": "banking_book",
+        "provision_amount": 4000
+      },
+      {
+        "id": "ln_default",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 500000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "C_CORP",
+        "default_date": "2025-08-15T00:00:00+00:00",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "impairment_amount": 50000,
+        "impairment_status": "non_performing",
+        "limit_amount": 500000,
+        "on_balance_sheet": true,
+        "provision_amount": 50000,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2022-05-15T00:00:00+00:00",
+        "status": "defaulted",
+        "trade_date": "2022-05-15T00:00:00+00:00",
+        "type": "commercial",
+        "regulatory_book": "banking_book"
+      }
+    ],
+    "customer": [
+      {
+        "id": "C_NP",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "natural_person"
+      },
+      {
+        "id": "C_SME",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "sme"
+      },
+      {
+        "id": "C_CORP",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ],
+    "collateral": [
+      {
+        "id": "col_resi",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "ln_resi"
+        ],
+        "type": "residential_property",
+        "value": 400000,
+        "value_date": "2025-09-01T00:00:00+00:00",
+        "currency_code": "GBP"
+      }
+    ]
+  }
+}

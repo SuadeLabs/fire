@@ -1,0 +1,47 @@
+{
+  "title": "pnl_impairment_ppe",
+  "comment": "Impairment profit and loss accounts for property, plant, and equipment measured under the cost model.",
+  "data": {
+    "account": [
+      {
+        "id": "imp_ppe_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 100,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "cost_machinery",
+        "impairment_amount": 1000
+      },
+      {
+        "id": "imp_ppe_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 100,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "machinery",
+        "impairment_amount": 2000
+      },
+      {
+        "id": "imp_ppe_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 100,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "ppe",
+        "impairment_amount": 4000
+      }
+    ]
+  }
+}

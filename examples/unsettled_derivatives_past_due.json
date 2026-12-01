@@ -1,0 +1,71 @@
+{
+  "title": "unsettled_derivatives_past_due",
+  "comment": "Unsettled foreign exchange forward contracts past their settlement value date in the banking book and trading book.",
+  "data": {
+    "derivative": [
+      {
+        "id": "ud_bb_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "deal_id": "ud1",
+        "asset_class": "fx",
+        "type": "forward",
+        "position": "long",
+        "leg_type": "fixed",
+        "currency_code": "EUR",
+        "notional_amount": 700000,
+        "mtm_dirty": 15000,
+        "trade_date": "2025-09-15T00:00:00+00:00",
+        "start_date": "2025-09-15T00:00:00+00:00",
+        "end_date": "2026-09-22T00:00:00+00:00",
+        "value_date": "2025-09-22T00:00:00+00:00",
+        "status": "unsettled",
+        "regulatory_book": "banking_book",
+        "delta": 1,
+        "fvh_level": 2,
+        "purpose": "back_to_back",
+        "on_balance_sheet": true,
+        "reporting_id": "rep",
+        "reporting_entity_name": "rep",
+        "asset_liability": "asset",
+        "accounting_treatment": "held_for_trading",
+        "customer_id": "c1"
+      },
+      {
+        "id": "ud_tb_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "deal_id": "ud2",
+        "asset_class": "fx",
+        "type": "forward",
+        "position": "long",
+        "leg_type": "fixed",
+        "currency_code": "EUR",
+        "notional_amount": 800000,
+        "mtm_dirty": 25000,
+        "trade_date": "2025-07-10T00:00:00+00:00",
+        "start_date": "2025-07-10T00:00:00+00:00",
+        "end_date": "2026-07-14T00:00:00+00:00",
+        "value_date": "2025-07-14T00:00:00+00:00",
+        "status": "unsettled",
+        "regulatory_book": "trading_book",
+        "delta": 1,
+        "fvh_level": 2,
+        "purpose": "back_to_back",
+        "on_balance_sheet": true,
+        "reporting_id": "rep",
+        "reporting_entity_name": "rep",
+        "asset_liability": "asset",
+        "accounting_treatment": "held_for_trading",
+        "customer_id": "c1"
+      }
+    ],
+    "customer": [
+      {
+        "id": "c1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "credit_institution",
+        "country_code": "DE",
+        "currency_code": "EUR"
+      }
+    ]
+  }
+}

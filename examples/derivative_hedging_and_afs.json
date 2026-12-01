@@ -1,0 +1,67 @@
+{
+  "title": "derivative_hedging_and_afs",
+  "comment": "Interest rate swap designated in a hedging relationship and an available-for-sale interest rate swap asset.",
+  "data": {
+    "derivative": [
+      {
+        "id": "deriv_afs",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "available_for_sale",
+        "asset_class": "ir",
+        "asset_liability": "asset",
+        "currency_code": "USD",
+        "customer_id": "deriv_afs_cust",
+        "deal_id": "deriv_afs_1",
+        "end_date": "2028-10-06T00:00:00+00:00",
+        "leg_type": "fixed",
+        "mtm_dirty": 620000,
+        "notional_amount": 10000000,
+        "on_balance_sheet": true,
+        "position": "long",
+        "rate": 1.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-04T00:00:00+00:00",
+        "type": "vanilla_swap"
+      },
+      {
+        "id": "hedging_derivative_ir_swap",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_hedge",
+        "asset_class": "ir",
+        "asset_liability": "asset",
+        "currency_code": "USD",
+        "customer_id": "hedge_cpty",
+        "deal_id": "hedge_swap_1",
+        "end_date": "2028-10-06T00:00:00+00:00",
+        "leg_type": "fixed",
+        "mtm_dirty": 100000,
+        "notional_amount": 10000000,
+        "on_balance_sheet": true,
+        "position": "long",
+        "rate": 1.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2025-10-04T00:00:00+00:00",
+        "type": "vanilla_swap"
+      }
+    ],
+    "customer": [
+      {
+        "id": "deriv_afs_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "hedge_cpty",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "corporate",
+        "country_code": "GB",
+        "name": "Hedge counterparty",
+        "legal_entity_name": "Hedge counterparty",
+        "currency_code": "GBP"
+      }
+    ]
+  }
+}

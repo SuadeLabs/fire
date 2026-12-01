@@ -1,0 +1,201 @@
+{
+  "title": "account_plain_all_sectors",
+  "comment": "Unnetted overdraft asset accounts without an explicit account type, measured at fair value through profit or loss across customer sectors.",
+  "data": {
+    "customer": [
+      {
+        "id": "account_plain_all_sectors_central_bank_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_bank"
+      },
+      {
+        "id": "account_plain_all_sectors_general_government_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_govt"
+      },
+      {
+        "id": "account_plain_all_sectors_credit_institution_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "credit_institution"
+      },
+      {
+        "id": "account_plain_all_sectors_mdb_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "mdb"
+      },
+      {
+        "id": "account_plain_all_sectors_financial_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "insurer"
+      },
+      {
+        "id": "account_plain_all_sectors_corporate_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "account_plain_all_sectors_household_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "individual"
+      },
+      {
+        "id": "account_plain_all_sectors_financial_boe_code_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "other",
+        "boe_sector_code": "3504"
+      },
+      {
+        "id": "account_plain_all_sectors_other_pse_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "other_pse"
+      },
+      {
+        "id": "account_plain_all_sectors_unincorporated_biz_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "unincorporated_biz"
+      }
+    ],
+    "account": [
+      {
+        "id": "account_plain_all_sectors_central_bank",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_central_bank_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_general_government",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_general_government_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_credit_institution",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_credit_institution_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_mdb",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_mdb_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_financial",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -16000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_financial_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_corporate",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -32000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_corporate_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_household",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -64000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_household_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_financial_boe_code",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -128000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_financial_boe_code_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_other_pse",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -256000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_other_pse_cust"
+      },
+      {
+        "id": "account_plain_all_sectors_unincorporated_biz",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -512000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "customer_id": "account_plain_all_sectors_unincorporated_biz_cust"
+      }
+    ]
+  }
+}

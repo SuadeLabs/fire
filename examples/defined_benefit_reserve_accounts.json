@@ -1,0 +1,32 @@
+{
+  "title": "defined_benefit_reserve_accounts",
+  "comment": "Equity reserve accounts capturing actuarial remeasurement gains and losses on defined benefit pension plans.",
+  "data": {
+    "account": [
+      {
+        "id": "db_income_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "income",
+        "purpose": "defined_benefit"
+      },
+      {
+        "id": "db_expense_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 400,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "expense",
+        "purpose": "defined_benefit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "title": "sa_crr3_exposures",
+  "comment": "Income-producing real estate (commercial and residential IPRE, on- and off-balance-sheet across loan-to-value tiers) and SME mortgage loans secured by property collateral.",
+  "data": {
+    "loan": [
+      {
+        "id": "l_cip110",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 1000000,
+        "on_balance_sheet": false,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "committed",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "commercial_property",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000,
+        "servicing": "rent",
+        "ccf": 1
+      },
+      {
+        "id": "l_cip90",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 700000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 700000,
+        "on_balance_sheet": false,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "committed",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "commercial_property",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000,
+        "servicing": "rent",
+        "ccf": 1
+      },
+      {
+        "id": "l_cipn",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 700000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 700000,
+        "on_balance_sheet": true,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "commercial_property",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000,
+        "servicing": "rent"
+      },
+      {
+        "id": "l_rip",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 700000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 700000,
+        "on_balance_sheet": true,
+        "purpose": "buy_to_let_remortgage",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "mortgage",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000
+      },
+      {
+        "id": "l_ripo",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1200000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 1200000,
+        "on_balance_sheet": false,
+        "purpose": "buy_to_let_remortgage",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "committed",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "mortgage",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000,
+        "ccf": 1
+      },
+      {
+        "id": "ln_sme_mortgage",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 100000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "C_SME",
+        "end_date": "2035-05-15T00:00:00+00:00",
+        "limit_amount": 100000,
+        "on_balance_sheet": true,
+        "purpose": "other",
+        "rate": 6.5,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "interest_only",
+        "risk_country_code": "GB",
+        "secured": true,
+        "start_date": "2024-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2024-05-15T00:00:00+00:00",
+        "type": "mortgage",
+        "regulatory_book": "banking_book",
+        "provision_amount": 500
+      }
+    ],
+    "customer": [
+      {
+        "id": "c_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "C_SME",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "sme"
+      }
+    ],
+    "collateral": [
+      {
+        "id": "k_l_cip110",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "l_cip110"
+        ],
+        "type": "commercial_property",
+        "value": 1000000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "k_l_cip90",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "l_cip90"
+        ],
+        "type": "commercial_property",
+        "value": 1000000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "k_l_cipn",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "l_cipn"
+        ],
+        "type": "commercial_property",
+        "value": 1000000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "k_l_rip",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "l_rip"
+        ],
+        "type": "residential_property",
+        "value": 1000000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "k_l_ripo",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "l_ripo"
+        ],
+        "type": "residential_property",
+        "value": 1000000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "col_sme_mortgage",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "ln_sme_mortgage"
+        ],
+        "type": "residential_property",
+        "value": 200000,
+        "value_date": "2025-09-01T00:00:00+00:00",
+        "currency_code": "GBP"
+      }
+    ]
+  }
+}
