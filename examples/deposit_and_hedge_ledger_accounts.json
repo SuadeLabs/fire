@@ -1,0 +1,71 @@
+{
+  "title": "deposit_and_hedge_ledger_accounts",
+  "comment": "Deposit liability accounts across amortised cost, fair value through profit or loss, and held-for-trading treatments, alongside cash flow and liability fair value hedge adjustment ledger accounts.",
+  "data": {
+    "account": [
+      {
+        "id": "cf_hedge_ledger_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 45000,
+        "currency_code": "GBP",
+        "ledger_code": "A300100",
+        "on_balance_sheet": true,
+        "purpose": "cf_hedge",
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "non_product"
+      },
+      {
+        "id": "liab_ac_deposit",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 60000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "savings",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "liab_fvpl_deposit",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 60000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "savings",
+        "accounting_treatment": "fv_thru_pnl"
+      },
+      {
+        "id": "liab_hedge_ledger",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 70000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "non_product",
+        "accounting_treatment": "fv_thru_pnl",
+        "purpose": "cf_hedge"
+      },
+      {
+        "id": "liab_hft_deposit",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 60000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "savings",
+        "accounting_treatment": "held_for_trading"
+      }
+    ]
+  }
+}

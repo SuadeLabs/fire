@@ -1,0 +1,32 @@
+{
+  "title": "pnl_fee_income",
+  "comment": "Fee and commission income profit and loss accounts.",
+  "data": {
+    "account": [
+      {
+        "id": "fee_inc_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "advisory_fee"
+      },
+      {
+        "id": "fee_inc_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "custody"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "liability_hft_short_position",
+  "comment": "Outright short position in a corporate bond held for trading.",
+  "data": {
+    "security": [
+      {
+        "id": "liab_hft_short",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": -500000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_hft_short",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mtm_dirty": -500000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "bond",
+        "accounting_treatment": "held_for_trading",
+        "isin_code": "GB00SHORT001"
+      }
+    ],
+    "customer": [
+      {
+        "id": "cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

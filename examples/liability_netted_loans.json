@@ -1,0 +1,138 @@
+{
+  "title": "liability_netted_loans",
+  "comment": "Netted loan asset and liability positions under right-of-set-off agreements across amortised cost, designated fair value through profit or loss, and held-for-trading treatments.",
+  "data": {
+    "loan": [
+      {
+        "id": "liab_ac_netloan_a",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": -5000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "mna_id": "ac_rtso"
+      },
+      {
+        "id": "liab_ac_netloan_p",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "mna_id": "ac_rtso"
+      },
+      {
+        "id": "liab_fvpl_netloan_a",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": -5000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "mna_id": "fvpl_rtso"
+      },
+      {
+        "id": "liab_fvpl_netloan_p",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "mna_id": "fvpl_rtso"
+      },
+      {
+        "id": "liab_hft_netloan_a",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "asset",
+        "balance": -5000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "mna_id": "hft_rtso"
+      },
+      {
+        "id": "liab_hft_netloan_p",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other",
+        "mna_id": "hft_rtso"
+      }
+    ],
+    "agreement": [
+      {
+        "id": "ac_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "fvpl_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "hft_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      }
+    ],
+    "customer": [
+      {
+        "id": "cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "commercial",
+  "comment": "Performing commercial mortgage loan to a corporate borrower.",
+  "data": {
+    "loan": [
+      {
+        "id": "commercial_mortgage",
+        "date": "2022-06-30T00:00:00+00:00",
+        "currency_code": "GBP",
+        "customer_id": "commercial_customer",
+        "asset_liability": "asset",
+        "balance": 100,
+        "end_date": "2023-12-31T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "risk_weight_std": 1.0,
+        "status": "actual",
+        "type": "commercial"
+      }
+    ],
+    "customer": [
+      {
+        "id": "commercial_customer",
+        "date": "2022-06-30T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

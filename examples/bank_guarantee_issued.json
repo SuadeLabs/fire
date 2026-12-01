@@ -1,6 +1,6 @@
 {
   "title": "bank_guarantee_issued",
-  "comment": "bank_guarantee",
+  "comment": "Off-balance-sheet financial guarantee issued by the reporting institution on behalf of a corporate customer.",
   "data": {
     "security": [
       {

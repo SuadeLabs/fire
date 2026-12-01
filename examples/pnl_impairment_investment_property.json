@@ -1,0 +1,47 @@
+{
+  "title": "pnl_impairment_investment_property",
+  "comment": "Impairment profit and loss accounts for investment property measured under the cost model.",
+  "data": {
+    "account": [
+      {
+        "id": "imp_ip_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 100,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "cost_invest_prop",
+        "impairment_amount": 1000
+      },
+      {
+        "id": "imp_ip_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 100,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "investment_property",
+        "impairment_amount": 2000
+      },
+      {
+        "id": "imp_ip_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 100,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "cost_invest_prop_lease",
+        "impairment_amount": 4000
+      }
+    ]
+  }
+}

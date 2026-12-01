@@ -1,0 +1,30 @@
+{
+  "title": "non_trading_non_fin_corp_loan",
+  "comment": "Non-performing fair-value loan to a non-financial corporate borrower.",
+  "data": {
+    "loan": [
+      {
+        "id": "non_trading_non_fin_corp_loan",
+        "date": "2022-04-20T00:00:00Z",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "customer_id": "non_trading_non_fin_corp_loan_customer",
+        "on_balance_sheet": true,
+        "start_date": "2021-04-20T00:00:00Z",
+        "trade_date": "2021-04-20T00:00:00Z",
+        "currency_code": "GBP",
+        "type": "commercial"
+      }
+    ],
+    "customer": [
+      {
+        "id": "non_trading_non_fin_corp_loan_customer",
+        "date": "2022-04-20T00:00:00Z",
+        "type": "corporate",
+        "nace_code": "A.01.10",
+        "country_code": "GB"
+      }
+    ]
+  }
+}

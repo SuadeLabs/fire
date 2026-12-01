@@ -1,0 +1,44 @@
+{
+  "title": "pnl_interest_income_liabilities",
+  "comment": "Negative-rate interest income profit and loss accounts arising on financial liabilities.",
+  "data": {
+    "account": [
+      {
+        "id": "ii_liab_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_deposit"
+      },
+      {
+        "id": "ii_liab_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_debt_issued"
+      },
+      {
+        "id": "ii_liab_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_liability"
+      }
+    ]
+  }
+}

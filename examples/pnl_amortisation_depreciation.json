@@ -1,0 +1,80 @@
+{
+  "title": "pnl_amortisation_depreciation",
+  "comment": "Profit and loss amortisation and depreciation expense accounts for intangible assets, investment property, and property, plant, and equipment.",
+  "data": {
+    "account": [
+      {
+        "id": "dep_int_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "depreciation",
+        "purpose": "intangible"
+      },
+      {
+        "id": "dep_int_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "amortisation",
+        "purpose": "intangible"
+      },
+      {
+        "id": "dep_ip_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "depreciation",
+        "purpose": "investment_property"
+      },
+      {
+        "id": "dep_ip_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "amortisation",
+        "purpose": "cost_invest_prop"
+      },
+      {
+        "id": "dep_ppe_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "depreciation",
+        "purpose": "machinery"
+      },
+      {
+        "id": "dep_ppe_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "amortisation",
+        "purpose": "vehicle"
+      }
+    ]
+  }
+}

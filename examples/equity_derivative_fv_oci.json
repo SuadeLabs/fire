@@ -1,0 +1,38 @@
+{
+  "title": "equity_derivative_fv_oci",
+  "comment": "Equity derivative asset measured at fair value through other comprehensive income (FVOCI) with accumulated fair value changes.",
+  "data": {
+    "derivative": [
+      {
+        "id": "eq_deriv_fvoci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "acc_fv_change_before_taxes": 6000,
+        "asset_class": "ir",
+        "asset_liability": "equity",
+        "currency_code": "GBP",
+        "customer_id": "eq_deriv_fvoci_cust",
+        "deal_id": "eq_deriv_fvoci_1",
+        "end_date": "2028-10-06T00:00:00+00:00",
+        "leg_type": "fixed",
+        "mtm_dirty": 400000,
+        "notional_amount": 10000000,
+        "on_balance_sheet": true,
+        "position": "long",
+        "rate": 1.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "type": "vanilla_swap"
+      }
+    ],
+    "customer": [
+      {
+        "id": "eq_deriv_fvoci_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

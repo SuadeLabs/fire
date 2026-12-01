@@ -1,9 +1,9 @@
 {
   "title": "dividend_from_equity",
-  "comment": "dividend_from_equity",
+  "comment": "Receivable dividend security asset arising from a corporate equity holding.",
   "data": {
     "security": [
-    {
+      {
         "date": "2022-12-31T00:00:00+00:00",
         "id": "dividend_from_equity",
         "asset_liability": "asset",

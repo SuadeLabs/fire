@@ -1,0 +1,53 @@
+{
+  "title": "abs_securities",
+  "comment": "Asset-backed securities held in the banking book across auto loan ABS, consumer ABS, and residential mortgage-backed security (RMBS) types.",
+  "data": {
+    "security": [
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "abs_auto",
+        "balance": 10000,
+        "asset_liability": "asset",
+        "currency_code": "GBP",
+        "type": "abs_auto",
+        "on_balance_sheet": true,
+        "movement": "asset",
+        "mtm_dirty": 10000,
+        "hqla_class": "iib",
+        "cqs_standardised": 1,
+        "seniority": "senior_secured",
+        "issue_size": 98000000
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "abs_individual",
+        "balance": 10000,
+        "asset_liability": "asset",
+        "currency_code": "GBP",
+        "type": "cmbs",
+        "on_balance_sheet": true,
+        "movement": "asset",
+        "mtm_dirty": 10000,
+        "hqla_class": "iib",
+        "cqs_standardised": 1,
+        "seniority": "senior_secured",
+        "issue_size": 98000000
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "abs_rmbs",
+        "balance": 10000,
+        "asset_liability": "asset",
+        "currency_code": "GBP",
+        "type": "rmbs",
+        "on_balance_sheet": true,
+        "movement": "asset",
+        "mtm_dirty": 10000,
+        "hqla_class": "iib",
+        "cqs_standardised": 1,
+        "seniority": "senior_secured",
+        "issue_size": 98000000
+      }
+    ]
+  }
+}

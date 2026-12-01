@@ -1,0 +1,60 @@
+{
+  "title": "pnl_hedge_accounting_interest",
+  "comment": "Interest income and interest expense profit and loss accounts from hedging instruments.",
+  "data": {
+    "account": [
+      {
+        "id": "ie_hedge_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "int_on_deriv_hedge",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "ie_hedge_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "interest",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "ii_hedge_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_deriv_hedge",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "ii_hedge_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "interest",
+        "accounting_treatment": "held_for_hedge"
+      }
+    ]
+  }
+}
