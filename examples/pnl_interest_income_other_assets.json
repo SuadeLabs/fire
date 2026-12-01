@@ -1,0 +1,20 @@
+{
+  "title": "pnl_interest_income_other_assets",
+  "comment": "Interest income profit and loss accounts on other non-lending assets.",
+  "data": {
+    "account": [
+      {
+        "id": "ii_oth_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "int_on_asset"
+      }
+    ]
+  }
+}

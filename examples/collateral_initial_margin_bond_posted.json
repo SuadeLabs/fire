@@ -1,6 +1,6 @@
 {
   "title": "collateral_initial_margin_bond_posted",
-  "comment": "Collateral Initial Margin Bond Posted",
+  "comment": "Government bond posted as initial margin collateral under an SFT/margin arrangement, together with its underlying outright bond holding.",
   "data": {
     "security": [
       {

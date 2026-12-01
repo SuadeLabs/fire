@@ -1,0 +1,86 @@
+{
+  "title": "pnl_dividend_income",
+  "comment": "Dividend income profit and loss accounts from equity instruments held for trading, mandatorily at fair value through profit or loss, and at fair value through OCI.",
+  "data": {
+    "account": [
+      {
+        "id": "div_fv_mandatorily_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dividend",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "div_fv_mandatorily_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "div_from_cis",
+        "accounting_treatment": "fv_mandatorily"
+      },
+      {
+        "id": "div_fv_oci_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dividend",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "div_fv_oci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "div_from_cis",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "div_held_for_trading_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dividend",
+        "accounting_treatment": "held_for_trading"
+      },
+      {
+        "id": "div_held_for_trading_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "div_from_cis",
+        "accounting_treatment": "held_for_trading"
+      }
+    ]
+  }
+}

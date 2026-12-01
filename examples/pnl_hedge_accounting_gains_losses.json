@@ -1,0 +1,73 @@
+{
+  "title": "pnl_hedge_accounting_gains_losses",
+  "comment": "Profit and loss accounts for fair value, cash flow, and net investment hedge accounting gains, losses, and ineffectiveness.",
+  "data": {
+    "account": [
+      {
+        "id": "hedge_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "dealing_rev_deriv",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "hedge_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "cf_hedge",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "hedge_2",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "cf_hedge_reclass",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "hedge_3",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "net_inv_hedge",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "hedge_4",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 16000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "net_inv_reclass",
+        "accounting_treatment": "held_for_hedge"
+      }
+    ]
+  }
+}

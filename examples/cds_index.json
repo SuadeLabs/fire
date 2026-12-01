@@ -1,72 +1,60 @@
 {
   "title": "cds_index",
-  "comment": "A credit default swap referencing an index of underlying credit entities.",
+  "comment": "Credit default swap (CDS) referencing a multi-name corporate credit index under an ISDA master netting agreement.",
   "data": {
     "derivative": [
       {
         "id": "cds_index",
-        "date": "2026-01-26T00:00:00+00:00",
-        "mna_id": "falcon1",
-        "csa_id": "nectar",
-        "asset_class": "cr_single",
+        "date": "2019-01-01T00:00:00Z",
+        "asset_class": "cr_index",
         "type": "cds",
-        "position": "long",
+        "underlying_security_id": "cdx",
+        "customer_id": "index_cust",
+        "mna_id": "mna_id",
         "leg_type": "indexed",
-        "currency_code": "USD",
-        "notional_amount": 10000000,
-        "rate": 0.015,
-        "mtm_dirty": 100000,
-        "underlying_security_id": "Corp_XYZ_4_1Feb29",
-        "trade_date": "2025-10-24T00:00:00+00:00",
-        "start_date": "2025-10-26T00:00:00+00:00",
-        "end_date": "2026-10-27T00:00:00+00:00",
-        "last_payment_date": "2031-01-28T00:00:00+00:00",
-        "settlement_type": "physical",
-        "regulatory_book": "trading_book",
+        "position": "short",
         "delta": -1,
-        "purpose": "cva_hedge",
-        "customer_id": "lantern1"
-      }
-    ],
-    "customer": [
-      {
-        "id": "lantern1",
-        "date": "2026-01-26T00:00:00+00:00",
-        "type": "corporate",
-        "country_code": "GB",
-        "name": "Corporate entity 1",
-        "legal_entity_name": "Corporate entity 1",
         "currency_code": "GBP",
-        "moodys_lt": "baa2",
-        "snp_lt": "bbb"
-      }
-    ],
-    "agreement": [
-      {
-        "id": "nectar",
-        "date": "2026-01-26T00:00:00+00:00",
-        "customer_id": "lantern1",
-        "type": "isda",
-        "base_currency_code": "EUR",
-        "country_code": "GB",
-        "margin_frequency": "daily"
-      },
-      {
-        "id": "falcon1",
-        "date": "2026-01-26T00:00:00+00:00",
-        "customer_id": "lantern1",
-        "type": "isda",
-        "base_currency_code": "EUR",
+        "notional_amount": 100,
+        "mtm_dirty": 6,
+        "trade_date": "2018-07-01T00:00:00Z",
+        "start_date": "2018-07-03T00:00:00Z",
+        "end_date": "2023-07-03T00:00:00Z",
+        "rate": 0.5,
+        "settlement_type": "cash",
+        "regulatory_book": "trading_book",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "asset",
+        "on_balance_sheet": true,
         "country_code": "GB"
       }
     ],
     "security": [
       {
-        "id": "Corp_XYZ_4_1Feb29",
-        "date": "2026-01-26T00:00:00+00:00",
-        "type": "bond",
-        "currency_code": "USD",
-        "end_date": "2029-02-01T00:00:00+00:00"
+        "id": "cdx",
+        "date": "2019-01-01T00:00:00Z",
+        "type": "index",
+        "currency_code": "GBP",
+        "cqs_standardised": 3,
+        "purpose": "reference"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2019-01-01T00:00:00Z",
+        "id": "index_cust",
+        "type": "credit_institution",
+        "currency_code": "GBP",
+        "country_code": "GB"
+      }
+    ],
+    "agreement": [
+      {
+        "date": "2019-01-01T00:00:00Z",
+        "id": "mna_id",
+        "type": "isda",
+        "base_currency_code": "GBP",
+        "country_code": "GB"
       }
     ]
   }

@@ -1,0 +1,33 @@
+{
+  "title": "liability_financial_guarantee_given",
+  "comment": "Issued financial guarantee contract recognised as a liability on the balance sheet.",
+  "data": {
+    "security": [
+      {
+        "id": "liab_fin_guarantee",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": -250000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_fin_guarantee",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mtm_dirty": -250000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "financial_guarantee",
+        "impairment_amount": 250000
+      }
+    ],
+    "customer": [
+      {
+        "id": "cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

@@ -3,797 +3,808 @@ layout: readme
 title: FIRE data examples
 ---
 
-The following are a few examples of common financial trades.
+The following are examples of financial products, balance-sheet positions, and profit-and-loss accounts represented in the FIRE data format.
 
 - [Individual element examples](#individual-element-examples)
   - [Account examples](#account-examples)
+    - [Account netted asset all sectors](#account-netted-asset-all-sectors)
+    - [Account netted liability all sectors](#account-netted-liability-all-sectors)
+    - [Account plain all sectors](#account-plain-all-sectors)
+    - [Admin expenses](#admin-expenses)
+    - [Amortisation account](#amortisation-account)
     - [Current account](#current-account)
-    - [Current account with guarantee](#current-account-with-guarantee)
-    - [Savings account](#savings-account)
-    - [Savings account with notice](#savings-account-with-notice)
-    - [1-year time deposit](#1-year-time-deposit)
-    - [1-year time deposit with 6-month withdrawal option](#1-year-time-deposit-with-6-month-withdrawal-option)
-    - [PNL interest income](#pnl-interest-income)
-    - [PNL salary expenses](#pnl-salary-expenses)
+    - [Deferred tax asset account](#deferred-tax-asset-account)
+    - [Defined benefit reserve accounts](#defined-benefit-reserve-accounts)
+    - [Deposit and hedge ledger accounts](#deposit-and-hedge-ledger-accounts)
+    - [Deposit customer types](#deposit-customer-types)
+    - [Depreciation IT cost account](#depreciation-it-cost-account)
+    - [Dividend income no type account](#dividend-income-no-type-account)
+    - [Equity and reserve accounts](#equity-and-reserve-accounts)
+    - [Financial corporation deposit](#financial-corporation-deposit)
+    - [Intangible assets](#intangible-assets)
+    - [Investment property account](#investment-property-account)
+    - [Liability AC other financial](#liability-ac-other-financial)
+    - [Liability other financial](#liability-other-financial)
+    - [Liability other off balance sheet accounts](#liability-other-off-balance-sheet-accounts)
+    - [Liability other staff accounts](#liability-other-staff-accounts)
+    - [Liability provisions legal and tax](#liability-provisions-legal-and-tax)
+    - [Liability provisions pensions](#liability-provisions-pensions)
+    - [Liability tax deferred](#liability-tax-deferred)
+    - [Netted liability accounts](#netted-liability-accounts)
+    - [Netted overdraft and tax asset accounts](#netted-overdraft-and-tax-asset-accounts)
+    - [Non operational deposits](#non-operational-deposits)
+    - [Off balance sheet overdraft](#off-balance-sheet-overdraft)
+    - [Other asset account](#other-asset-account)
     - [Overdraft account](#overdraft-account)
-    - [Vostro account](#vostro-account)
-    - [Regular time deposit](#regular-time-deposit)
-    - [Transactional time deposit](#transactional-time-deposit)
-    - [ISA time deposit](#isa-time-deposit)
-    - [Retail bonds](#retail-bonds)
-    - [Fees income received](#fees-income-received)
-    - [Expense account](#expense-account)
-    - [Firm operating expenses](#firm-operating-expenses)
-    - [Other expense](#other-expense)
-    - [Recurring non-ordinary expenses](#recurring-non-ordinary-expenses)
-    - [Unknown expenses](#unknown-expenses)
+    - [Overdraft account accounting treatments](#overdraft-account-accounting-treatments)
+    - [P&L admin expenses other than staff](#pl-admin-expenses-other-than-staff)
+    - [P&L amortisation depreciation](#pl-amortisation-depreciation)
+    - [P&L derecognition](#pl-derecognition)
+    - [P&L derecognition amortised cost liabilities](#pl-derecognition-amortised-cost-liabilities)
+    - [P&L dividend income](#pl-dividend-income)
+    - [P&L fee expense](#pl-fee-expense)
+    - [P&L fee income](#pl-fee-income)
+    - [P&L FX dealing revenue](#pl-fx-dealing-revenue)
+    - [P&L hedge accounting gains losses](#pl-hedge-accounting-gains-losses)
+    - [P&L hedge accounting interest](#pl-hedge-accounting-interest)
+    - [P&L held for sale](#pl-held-for-sale)
+    - [P&L held for trading interest](#pl-held-for-trading-interest)
+    - [P&L impairment](#pl-impairment)
+    - [P&L impairment investment property](#pl-impairment-investment-property)
+    - [P&L impairment PPE](#pl-impairment-ppe)
+    - [P&L interest expense](#pl-interest-expense)
+    - [P&L interest expense assets](#pl-interest-expense-assets)
+    - [P&L interest income accounts](#pl-interest-income-accounts)
+    - [P&L interest income liabilities](#pl-interest-income-liabilities)
+    - [P&L interest income other assets](#pl-interest-income-other-assets)
+    - [P&L negative goodwill](#pl-negative-goodwill)
+    - [P&L non financial dealing revenue](#pl-non-financial-dealing-revenue)
+    - [P&L other operating](#pl-other-operating)
+    - [P&L provisions other](#pl-provisions-other)
+    - [P&L remeasurement](#pl-remeasurement)
+    - [P&L resolution funds](#pl-resolution-funds)
+    - [P&L staff expenses](#pl-staff-expenses)
+    - [P&L tax continuing operations](#pl-tax-continuing-operations)
+    - [PPE and held for sale accounts](#ppe-and-held-for-sale-accounts)
+    - [Prepayments staff account](#prepayments-staff-account)
+    - [Provisions accounts](#provisions-accounts)
+    - [Retail stable deposit](#retail-stable-deposit)
+    - [Retained earnings](#retained-earnings)
+    - [Savings account with 30-day notice](#savings-account-with-30-day-notice)
+    - [Tax accounts](#tax-accounts)
   - [Loan examples](#loan-examples)
-    - [BBL/CBIL](#bblcbil)
-    - [Loan with two customers](#loan-with-two-customers)
-    - [Nostro account](#nostro-account)
-    - [Operational nostro account](#operational-nostro-account)
-    - [Buy-to-let commercial loan](#buy-to-let-commercial-loan)
-    - [High-risk buy-to-let commercial loan](#high-risk-buy-to-let-commercial-loan)
-    - [Other commercial loan](#other-commercial-loan)
-    - [Speculative property commercial loan](#speculative-property-commercial-loan)
-    - [Further advance commercial loan](#further-advance-commercial-loan)
-    - [Bridging commercial property loan](#bridging-commercial-property-loan)
-    - [Remortgage commercial property loan](#remortgage-commercial-property-loan)
-    - [Other remortgage commercial property loan](#other-remortgage-commercial-property-loan)
-    - [Buy-to-let mortgage](#buy-to-let-mortgage)
-    - [Other mortgage](#other-mortgage)
-    - [Speculative property mortgage](#speculative-property-mortgage)
-    - [Remortgage](#remortgage)
-    - [First-time buyer mortgage](#first-time-buyer-mortgage)
-    - [House purchase mortgage](#house-purchase-mortgage)
-    - [Other remortgage](#other-remortgage)
-    - [Further advance mortgage](#further-advance-mortgage)
-    - [Construction mortgage](#construction-mortgage)
-    - [Buy-to-let construction mortgage](#buy-to-let-construction-mortgage)
-    - [Personal buy-to-let loan](#personal-buy-to-let-loan)
-    - [Other personal loan](#other-personal-loan)
-    - [Other loan](#other-loan)
+    - [Buy to let construct loans](#buy-to-let-construct-loans)
+    - [Collateralised loans](#collateralised-loans)
+    - [Commercial mortgage](#commercial-mortgage)
+    - [Liability netted loans](#liability-netted-loans)
+    - [Liability other loan and security](#liability-other-loan-and-security)
+    - [Buy-to-let credit facility](#buy-to-let-credit-facility)
+    - [Loan accounting treatments](#loan-accounting-treatments)
+    - [Loan maturity types](#loan-maturity-types)
+    - [Loan netted agreements](#loan-netted-agreements)
+    - [Loan netted asset all sectors](#loan-netted-asset-all-sectors)
+    - [Loan plain all sectors](#loan-plain-all-sectors)
+    - [Non-trading corporate loan](#non-trading-corporate-loan)
+    - [Nostro loan counterparties](#nostro-loan-counterparties)
+    - [SA credit protection financial collateral](#sa-credit-protection-financial-collateral)
+    - [SA credit protection guarantees](#sa-credit-protection-guarantees)
+    - [SA CRR3 exposures](#sa-crr3-exposures)
+    - [SA CRR3 off balance sheet CCF by risk weight](#sa-crr3-off-balance-sheet-ccf-by-risk-weight)
+    - [SA CRR3 risk weight loans](#sa-crr3-risk-weight-loans)
+    - [SA CRR3 SME and central bank credit protection](#sa-crr3-sme-and-central-bank-credit-protection)
+    - [SA exposure class defaulted loans](#sa-exposure-class-defaulted-loans)
+    - [SA exposure class loans](#sa-exposure-class-loans)
+    - [SA off balance sheet CCF](#sa-off-balance-sheet-ccf)
+    - [Undrawn committed loan](#undrawn-committed-loan)
+    - [Undrawn committed mortgage](#undrawn-committed-mortgage)
+    - [Undrawn loan to wholesale](#undrawn-loan-to-wholesale)
   - [Derivative examples](#derivative-examples)
-    - [Bermudan swaption](#bermudan-swaption)
-    - [Bond future](#bond-future)
-    - [Bond total return swap](#bond-total-return-swap)
-    - [Cross-currency swap](#cross-currency-swap)
-    - [Commodity option](#commodity-option)
-    - [Credit default swap  - Index](#credit-default-swap----index)
-    - [Credit default swap - Single name](#credit-default-swap---single-name)
-    - [Equity option](#equity-option)
-    - [Equity total return swap](#equity-total-return-swap)
-    - [Forward rate agreement](#forward-rate-agreement)
-    - [FX forward](#fx-forward)
-    - [FX future](#fx-future)
-    - [FX option](#fx-option)
-    - [FX spot](#fx-spot)
-    - [FX swap](#fx-swap)
-    - [Interest rate cap floor](#interest-rate-cap-floor)
-    - [Interest rate digital floor](#interest-rate-digital-floor)
-    - [Interest rate future](#interest-rate-future)
+    - [CDS index](#cds-index)
+    - [CDS single name](#cds-single-name)
+    - [Derivative hedging and AFS](#derivative-hedging-and-afs)
+    - [Equity derivative FV OCI](#equity-derivative-fv-oci)
+    - [Futures bond and IR](#futures-bond-and-ir)
     - [Interest rate swap](#interest-rate-swap)
-    - [Interest rate swap amortising](#interest-rate-swap-amortising)
-    - [Margined netting agreement](#margined-netting-agreement)
-    - [Swaption](#swaption)
-    - [Unmargined netting agreement](#unmargined-netting-agreement)
-    - [Commodity Asian option](#commodity-asian-option)
-    - [Single stock forward](#single-stock-forward)
-    - [Single stock forward in stocks](#single-stock-forward-in-stocks)
-    - [Commodity forward](#commodity-forward)
-    - [Commodity forward in units](#commodity-forward-in-units)
-    - [Forward-starting interest rate swap](#forward-starting-interest-rate-swap)
-    - [Overnight index swap](#overnight-index-swap)
-    - [Interest rate basis swap](#interest-rate-basis-swap)
-    - [Cancellable swap](#cancellable-swap)
-    - [Inflation-linked swap](#inflation-linked-swap)
-    - [Commodity swap](#commodity-swap)
-    - [Equity index option](#equity-index-option)
-    - [FX barrier option](#fx-barrier-option)
-    - [FX non-deliverable forward](#fx-non-deliverable-forward)
-    - [Forward-starting FX non-deliverable forward](#forward-starting-fx-non-deliverable-forward)
-    - [Overnight index interest rate future](#overnight-index-interest-rate-future)
-    - [BTP future](#btp-future)
-    - [Equity index future](#equity-index-future)
-    - [Equity single name future](#equity-single-name-future)
-    - [Commodity future](#commodity-future)
+    - [Liability derivatives](#liability-derivatives)
+    - [QCCP cleared SFT derivative](#qccp-cleared-sft-derivative)
+    - [SA CRR3 counterparty credit risk by risk weight](#sa-crr3-counterparty-credit-risk-by-risk-weight)
+    - [Unsettled derivatives past due](#unsettled-derivatives-past-due)
   - [Security examples](#security-examples)
+    - [ABS securities](#abs-securities)
     - [Bank guarantee issued](#bank-guarantee-issued)
-    - [Core equity tier-1 capital](#core-equity-tier-1-capital)
-    - [Cash on-hand](#cash-on-hand)
-    - [Cash receivable](#cash-receivable)
-    - [Cash payable](#cash-payable)
-    - [Collateral posted to ccp on non-derivatives](#collateral-posted-to-ccp-on-non-derivatives)
-    - [Initial margin posted](#initial-margin-posted)
-    - [Independent amount received](#independent-amount-received)
-    - [Reverse repo](#reverse-repo)
-    - [Repo](#repo)
-    - [Variation margin cash posted](#variation-margin-cash-posted)
-    - [Variation margin cash received](#variation-margin-cash-received)
-    - [Firm capital](#firm-capital)
-    - [ABS STS securitisation](#abs-sts-securitisation)
-    - [ABS traditional subordinated](#abs-traditional-subordinated)
-    - [ABS traditional senior](#abs-traditional-senior)
-    - [Share](#share)
-    - [HQLA level 2B share](#hqla-level-2b-share)
-    - [Covered bond](#covered-bond)
-    - [Regional government bond](#regional-government-bond)
-    - [Guaranteed corporate bond](#guaranteed-corporate-bond)
-    - [Corporate bond](#corporate-bond)
-    - [Debt security issued liability](#debt-security-issued-liability)
-    - [Debt security issued capital](#debt-security-issued-capital)
-    - [Medium-term note issued](#medium-term-note-issued)
-    - [Bankruptcy-remote bond](#bankruptcy-remote-bond)
-    - [Reverse repo bond](#reverse-repo-bond)
-    - [Repo liability](#repo-liability)
-    - [Repo asset](#repo-asset)
-    - [Term funding scheme](#term-funding-scheme)
-    - [Unsettled repo](#unsettled-repo)
-    - [Central bank required reserves](#central-bank-required-reserves)
-    - [Bank of England levy](#bank-of-england-levy)
-    - [Certificate of deposit](#certificate-of-deposit)
+    - [Bill of exchange](#bill-of-exchange)
+    - [Cash on hand](#cash-on-hand)
+    - [Collateral cash margin](#collateral-cash-margin)
+    - [Collateral initial margin bond posted](#collateral-initial-margin-bond-posted)
+    - [Debt security accounting treatments](#debt-security-accounting-treatments)
+    - [Debt security issuer types](#debt-security-issuer-types)
+    - [Dividend from equity](#dividend-from-equity)
+    - [Equity accounting treatments](#equity-accounting-treatments)
+    - [Equity securities](#equity-securities)
+    - [Equity security other purpose](#equity-security-other-purpose)
+    - [Investment in subsidiary](#investment-in-subsidiary)
+    - [Letter of credit](#letter-of-credit)
+    - [Liability AC deposit securities](#liability-ac-deposit-securities)
+    - [Liability debt issued](#liability-debt-issued)
+    - [Liability deposit securities](#liability-deposit-securities)
+    - [Liability financial guarantee given](#liability-financial-guarantee-given)
+    - [Liability HFT short position](#liability-hft-short-position)
+    - [Outright debt security](#outright-debt-security)
+    - [Revaluation reserve security](#revaluation-reserve-security)
+    - [SA CRR3 defaulted equity](#sa-crr3-defaulted-equity)
+    - [SA CRR3 equity risk weights](#sa-crr3-equity-risk-weights)
+    - [SA exposure class securities](#sa-exposure-class-securities)
+    - [SA risk weight CQS bonds](#sa-risk-weight-cqs-bonds)
+    - [Securitisation investor SA trading book](#securitisation-investor-sa-trading-book)
+    - [Securitisation investor SA tranches](#securitisation-investor-sa-tranches)
+    - [Security all sectors](#security-all-sectors)
+    - [Security cash receivable FV mandatorily](#security-cash-receivable-fv-mandatorily)
+    - [Security other than shares](#security-other-than-shares)
+    - [Subordinated debt](#subordinated-debt)
+    - [Unsettled securities past due](#unsettled-securities-past-due)
+
 ## Individual element examples
 ### Account examples
+#### Account netted asset all sectors
+Overdraft asset accounts measured at fair value through profit or loss subject to right-of-set-off netting agreements across customer sectors.
+```json
+{{#include account_netted_asset_all_sectors.json:5:}}
+```
+#### Account netted liability all sectors
+Deposit liability accounts measured at fair value through profit or loss netted against overdraft balances for the same counterparty under right-of-set-off agreements across customer sectors.
+```json
+{{#include account_netted_liability_all_sectors.json:5:}}
+```
+#### Account plain all sectors
+Unnetted overdraft asset accounts without an explicit account type, measured at fair value through profit or loss across customer sectors.
+```json
+{{#include account_plain_all_sectors.json:5:}}
+```
+#### Admin expenses
+Recurring monthly administrative expense account.
+```json
+{{#include admin_expenses.json:5:}}
+```
+#### Amortisation account
+Accumulated amortisation account for intangible assets.
+```json
+{{#include amortisation_account.json:5:}}
+```
 #### Current account
-A current account with funds available to the customer on demand.
+Transactional retail current account with funds available on demand and partial deposit guarantee coverage.
 ```json
 {{#include current_account.json:5:}}
 ```
-#### Current account with guarantee
+#### Deferred tax asset account
+On-balance-sheet deferred tax asset account.
 ```json
-{{#include current_account_with_guarantee.json:5:}}
+{{#include deferred_tax_asset_account.json:5:}}
 ```
-#### Savings account
-An easy-access deposit account that earns interest and has no fixed end date.
+#### Defined benefit reserve accounts
+Equity reserve accounts capturing actuarial remeasurement gains and losses on defined benefit pension plans.
 ```json
-{{#include savings_account.json:5:}}
+{{#include defined_benefit_reserve_accounts.json:5:}}
 ```
-#### Savings account with notice
+#### Deposit and hedge ledger accounts
+Deposit liability accounts across amortised cost, fair value through profit or loss, and held-for-trading treatments, alongside cash flow and liability fair value hedge adjustment ledger accounts.
 ```json
-{{#include savings_account_with_30days_notice.json:5:}}
+{{#include deposit_and_hedge_ledger_accounts.json:5:}}
 ```
-#### 1-year time deposit
+#### Deposit customer types
+Non-operational deposit from a credit institution and retail sight deposit from a natural person.
 ```json
-{{#include time_deposit_1year.json:5:}}
+{{#include deposit_customer_types.json:5:}}
 ```
-#### 1-year time deposit with 6-month withdrawal option
+#### Depreciation IT cost account
+Accumulated depreciation account for computer hardware and IT equipment.
 ```json
-{{#include time_deposit_1year_with_6_month_withdrawal_option.json:5:}}
+{{#include depreciation_it_cost_account.json:5:}}
 ```
-#### PNL interest income
+#### Dividend income no type account
+Dividend income ledger account without an explicit account type, recognised in retained earnings.
 ```json
-{{#include pnl_interest_income.json:5:}}
+{{#include dividend_income_no_type_account.json:5:}}
 ```
-#### PNL salary expenses
+#### Equity and reserve accounts
+Shareholders' equity and reserve accounts including share premium, cash flow hedge reserve, FX translation reserve, net investment hedge reserve, tangible held-for-sale reserve, other reserves, and interim dividends.
 ```json
-{{#include pnl_salary_expenses.json:5:}}
+{{#include equity_and_reserve_accounts.json:5:}}
+```
+#### Financial corporation deposit
+Transactional current account deposit placed by a non-bank financial corporation.
+```json
+{{#include financial_corporation.json:5:}}
+```
+#### Intangible assets
+On-balance-sheet goodwill and other intangible asset accounts.
+```json
+{{#include intangible_assets.json:5:}}
+```
+#### Investment property account
+Tangible investment property held by the institution.
+```json
+{{#include investment_property_account.json:5:}}
+```
+#### Liability AC other financial
+Other financial liabilities measured at amortised cost, including sundry payable accounts, overpaid and finance-lease loans, unmatched repos, and broker settlement payables.
+```json
+{{#include liability_ac_other_financial.json:5:}}
+```
+#### Liability other financial
+Other financial liabilities designated at fair value through profit or loss and held for trading across sundry accounts, loans, finance leases, and reverse repo collateral legs.
+```json
+{{#include liability_other_financial.json:5:}}
+```
+#### Liability other off balance sheet accounts
+Off-balance-sheet and intra-group internal sundry, staff, suspense, and trade payable liability accounts.
+```json
+{{#include liability_other_off_balance_sheet_accounts.json:5:}}
+```
+#### Liability other staff accounts
+Off-balance-sheet and intra-group staff-cost payable and suspense liability accounts.
+```json
+{{#include liability_other_staff_accounts.json:5:}}
+```
+#### Liability provisions legal and tax
+Balance-sheet provision accounts for pending legal proceedings and tax litigation.
+```json
+{{#include liability_provisions_legal_and_tax.json:5:}}
+```
+#### Liability provisions pensions
+Balance-sheet provision accounts for defined benefit pension and post-employment obligations.
+```json
+{{#include liability_provisions_pensions.json:5:}}
+```
+#### Liability tax deferred
+On-balance-sheet deferred tax liability account.
+```json
+{{#include liability_tax_deferred.json:5:}}
+```
+#### Netted liability accounts
+Deposit, overdraft, and current tax accounts subject to right-of-set-off netting agreements across amortised cost, fair value through profit or loss, and held-for-trading treatments.
+```json
+{{#include netted_liability_accounts.json:5:}}
+```
+#### Netted overdraft and tax asset accounts
+Netted overdraft asset accounts (amortised cost and held for trading) and netted current tax asset accounts under right-of-set-off agreements.
+```json
+{{#include netted_overdraft_and_tax_asset_accounts.json:5:}}
+```
+#### Non operational deposits
+Non-operational corporate current account deposit fully covered by a deposit guarantee scheme.
+```json
+{{#include non_operational_deposits.json:5:}}
+```
+#### Off balance sheet overdraft
+Undrawn off-balance-sheet committed overdraft facility.
+```json
+{{#include off_balance_sheet_overdraft.json:5:}}
+```
+#### Other asset account
+General ledger sundry asset account.
+```json
+{{#include other_asset_account.json:5:}}
 ```
 #### Overdraft account
-A current account in overdraft.
+Drawn corporate current account overdraft with an established credit limit.
 ```json
 {{#include overdraft_account.json:5:}}
 ```
-#### Vostro account
-An account held at the firm by a foreign bank to conduct transactions in the firm's domestic currency.
+#### Overdraft account accounting treatments
+Drawn overdraft accounts measured mandatorily at fair value through profit or loss, at fair value through OCI, and held for trading.
 ```json
-{{#include vostro_account.json:5:}}
+{{#include overdraft_account_accounting_treatments.json:5:}}
 ```
-#### Regular time deposit
-A fixed-term deposit with an end date and a maturity of at least 7 days.
+#### P&L admin expenses other than staff
+Non-staff administrative and general operating expense accounts across rent, IT, marketing, consulting, legal, and office cost purposes.
 ```json
-{{#include regular_time_deposit.json:5:}}
+{{#include pnl_admin_expenses_other_than_staff.json:5:}}
 ```
-#### Transactional time deposit
-A fixed-term deposit held in a transactional account, where salaries, income or payments are regularly credited and debited.
+#### P&L amortisation depreciation
+Profit and loss amortisation and depreciation expense accounts for intangible assets, investment property, and property, plant, and equipment.
 ```json
-{{#include time_deposit_transactional.json:5:}}
+{{#include pnl_amortisation_depreciation.json:5:}}
 ```
-#### ISA time deposit
-A fixed-term individual savings account (ISA) satisfying the conditions of the UK ISA Regulations. The end date allows future cash flows to be projected.
+#### P&L derecognition
+Profit and loss gain and loss accounts arising from derecognition of financial assets measured at amortised cost and fair value through OCI.
 ```json
-{{#include isa_time_deposit.json:5:}}
+{{#include pnl_derecognition.json:5:}}
 ```
-#### Retail bonds
-An account holding notes, bonds or other securities issued exclusively to the retail market and held in a retail account.
+#### P&L derecognition amortised cost liabilities
+Profit and loss gain and loss accounts on derecognition of financial liabilities measured at amortised cost.
 ```json
-{{#include retail_bonds.json:5:}}
+{{#include pnl_derecognition_amortised_cost_liabilities.json:5:}}
 ```
-#### Fees income received
-Fee income generated by the institution through its products and services.
+#### P&L dividend income
+Dividend income profit and loss accounts from equity instruments held for trading, mandatorily at fair value through profit or loss, and at fair value through OCI.
 ```json
-{{#include fees_income_received.json:5:}}
+{{#include pnl_dividend_income.json:5:}}
 ```
-#### Expense account
-An expense incurred by the institution during the reporting period, such as wages, administration charges or property, plant and equipment.
+#### P&L fee expense
+Fee and commission expense profit and loss accounts.
 ```json
-{{#include expense_account.json:5:}}
+{{#include pnl_fee_expense.json:5:}}
 ```
-#### Firm operating expenses
-Normal operating expenses incurred by the institution.
+#### P&L fee income
+Fee and commission income profit and loss accounts.
 ```json
-{{#include firm_operating_expenses.json:5:}}
+{{#include pnl_fee_income.json:5:}}
 ```
-#### Other expense
-Expenses whose purpose differs from those already specified.
+#### P&L FX dealing revenue
+Foreign exchange dealing revenue and exchange-difference profit and loss accounts.
 ```json
-{{#include other_expense.json:5:}}
+{{#include pnl_fx_dealing_revenue.json:5:}}
 ```
-#### Recurring non-ordinary expenses
-Recurring expenses arising outside the institution's ordinary business activities.
+#### P&L hedge accounting gains losses
+Profit and loss accounts for fair value, cash flow, and net investment hedge accounting gains, losses, and ineffectiveness.
 ```json
-{{#include recurring_expenses_non_ordinary.json:5:}}
+{{#include pnl_hedge_accounting_gains_losses.json:5:}}
 ```
-#### Unknown expenses
-Expenses whose purpose has not yet been determined.
+#### P&L hedge accounting interest
+Interest income and interest expense profit and loss accounts from hedging instruments.
 ```json
-{{#include unknown_expenses.json:5:}}
+{{#include pnl_hedge_accounting_interest.json:5:}}
+```
+#### P&L held for sale
+Profit and loss income and expense accounts from non-current assets and disposal groups classified as held for sale.
+```json
+{{#include pnl_held_for_sale.json:5:}}
+```
+#### P&L held for trading interest
+Interest income and interest expense profit and loss accounts on held-for-trading financial instruments.
+```json
+{{#include pnl_held_for_trading_interest.json:5:}}
+```
+#### P&L impairment
+Impairment charge and reversal profit and loss accounts for amortised cost assets, FVOCI assets, goodwill, and intangible assets.
+```json
+{{#include pnl_impairment.json:5:}}
+```
+#### P&L impairment investment property
+Impairment profit and loss accounts for investment property measured under the cost model.
+```json
+{{#include pnl_impairment_investment_property.json:5:}}
+```
+#### P&L impairment PPE
+Impairment profit and loss accounts for property, plant, and equipment measured under the cost model.
+```json
+{{#include pnl_impairment_ppe.json:5:}}
+```
+#### P&L interest expense
+Interest expense profit and loss accounts on financial liabilities measured at amortised cost, designated at fair value through profit or loss, and other liabilities.
+```json
+{{#include pnl_interest_expense.json:5:}}
+```
+#### P&L interest expense assets
+Negative-rate interest expense profit and loss accounts arising on financial assets.
+```json
+{{#include pnl_interest_expense_assets.json:5:}}
+```
+#### P&L interest income accounts
+Interest income profit and loss accounts across amortised cost, mandatorily at fair value through profit or loss, designated at fair value through profit or loss, and FVOCI assets.
+```json
+{{#include pnl_interest_income_accounts.json:5:}}
+```
+#### P&L interest income liabilities
+Negative-rate interest income profit and loss accounts arising on financial liabilities.
+```json
+{{#include pnl_interest_income_liabilities.json:5:}}
+```
+#### P&L interest income other assets
+Interest income profit and loss accounts on other non-lending assets.
+```json
+{{#include pnl_interest_income_other_assets.json:5:}}
+```
+#### P&L negative goodwill
+Negative goodwill gain accounts recognised in profit or loss from bargain purchases and goodwill adjustments.
+```json
+{{#include pnl_negative_goodwill.json:5:}}
+```
+#### P&L non financial dealing revenue
+Profit and loss gain and loss accounts on derecognition of non-financial assets.
+```json
+{{#include pnl_non_financial_dealing_revenue.json:5:}}
+```
+#### P&L other operating
+Other operating income and operating expense profit and loss accounts.
+```json
+{{#include pnl_other_operating.json:5:}}
+```
+#### P&L provisions other
+Profit and loss charge and release accounts for general and other provisions.
+```json
+{{#include pnl_provisions_other.json:5:}}
+```
+#### P&L remeasurement
+Fair value remeasurement gain and loss accounts for instruments held for trading, designated at fair value through profit or loss, and mandatorily at fair value through profit or loss.
+```json
+{{#include pnl_remeasurement.json:5:}}
+```
+#### P&L resolution funds
+Cash contribution and provision expense accounts for resolution funds and deposit guarantee schemes.
+```json
+{{#include pnl_resolution_funds.json:5:}}
+```
+#### P&L staff expenses
+Recurring salary and regular wage staff expense accounts.
+```json
+{{#include pnl_staff_expenses.json:5:}}
+```
+#### P&L tax continuing operations
+Income tax expense and credit accounts from continuing operations.
+```json
+{{#include pnl_tax_continuing_operations.json:5:}}
+```
+#### PPE and held for sale accounts
+Property, plant, and equipment (PPE) and tangible non-current assets held for sale.
+```json
+{{#include ppe_and_held_for_sale_accounts.json:5:}}
+```
+#### Prepayments staff account
+Staff-related prepayment and accrued liability account.
+```json
+{{#include prepayments_staff_account.json:5:}}
+```
+#### Provisions accounts
+Balance-sheet and profit-and-loss provision accounts covering loan commitments, employee benefits, restructuring, and other obligations.
+```json
+{{#include provisions_accounts.json:5:}}
+```
+#### Retail stable deposit
+Retail current account deposits from natural persons demonstrating established customer relationships, multiple product holdings, and long-term tenure.
+```json
+{{#include retail_stable_deposit.json:5:}}
+```
+#### Retained earnings
+Retained earnings equity account.
+```json
+{{#include retained_earnings.json:5:}}
+```
+#### Savings account with 30-day notice
+Retail savings deposit account subject to a 30-day withdrawal notice period.
+```json
+{{#include savings_account_with_30days_notice.json:5:}}
+```
+#### Tax accounts
+On-balance-sheet current tax asset and current tax liability accounts.
+```json
+{{#include tax_accounts.json:5:}}
 ```
 ### Loan examples
-#### BBL/CBIL
-These loans can be represented as a combination of two independent loans.
-
-The first loan is a 25K GBP payable quarterly during 1 year (From Aug 1st, 2020 to Aug 1st, 2021).
+#### Buy to let construct loans
+Residential mortgage loans originated for buy-to-let and property construction purposes, secured by residential real estate collateral.
 ```json
-{
-    "id": "BBL1",
-    "date": "2020-08-08T00:00:00+00:00",
-    "balance": 2500000,
-    "currency_code": "GBP",
-    "end_date": "2021-08-01T00:00:00+00:00",
-    "interest_repayment_frequency": "quarterly",
-    "repayment_frequency": "at_maturity",
-    "repayment_type": "interest_only",
-    "start_date": "2020-08-01T00:00:00+00:00",
-    "trade_date": "2020-05-11T00:00:00+00:00"
-}
+{{#include buy_to_let_construct_loans.json:5:}}
 ```
-The second loan is a 25K GBP payable monthly during 5 years (From Aug 1st, 2021 to Aug 1st, 2026).
+#### Collateralised loans
+Residential house-purchase mortgage loan to a natural person secured by residential property collateral.
 ```json
-{
-    "id": "BBL2",
-    "date": "2020-08-08T00:00:00+00:00",
-    "balance": 2500000,
-    "currency_code": "GBP",
-    "end_date": "2026-08-01T00:00:00+00:00",
-    "repayment_frequency": "monthly",
-    "repayment_type": "repayment",
-    "start_date": "2021-08-01T00:00:00+00:00",
-    "trade_date": "2020-05-11T00:00:00+00:00"
-}
+{{#include collateralised_loans.json:5:}}
 ```
-BBL_1 will create an inflow of 25K GBP, and BBL_2 will create an outflow of 25K GBP on Aug 1st, 2021.
-
-If you are working with reports that separates inflows from outflows, you will get an excess on the inflow and an excess of the outflow.
-
-To eliminate this excess, we can introduce a third loan.
+#### Commercial mortgage
+Performing commercial mortgage loan to a corporate borrower.
 ```json
-{
-    "id": "BBL_netting",
-    "date": "2020-08-08T00:00:00+00:00",
-    "balance": -2500000,
-    "currency_code": "GBP",
-    "end_date": "2021-08-01T00:00:00+00:00",
-    "repayment_frequency": "at_maturity",
-    "repayment_type": "repayment",
-    "start_date": "2021-08-01T00:00:00+00:00"
-}
+{{#include commercial.json:5:}}
 ```
-**Please download the complete [examples](bbl_loans.json)**
-#### Loan with two customers
-A loan example showing what the json looks like for loans with two customers
+#### Liability netted loans
+Netted loan asset and liability positions under right-of-set-off agreements across amortised cost, designated fair value through profit or loss, and held-for-trading treatments.
 ```json
-{{#include loan_with_2_customers.json:5:}}
+{{#include liability_netted_loans.json:5:}}
 ```
-#### Nostro account
-The firm's account at another financial institution, in effect a loan to that institution, with no specific purpose.
+#### Liability other loan and security
+Unclassified loan and security liabilities without a financial instrument measurement category.
 ```json
-{{#include nostro_account.json:5:}}
+{{#include liability_other_loan_and_security.json:5:}}
 ```
-#### Operational nostro account
-The firm's account at another financial institution, held for operational purposes such as meeting the institution's expenses.
+#### Buy-to-let credit facility
+Variable-rate quarterly amortising buy-to-let credit facility to a natural person.
 ```json
-{{#include operational_nostro_account.json:5:}}
+{{#include loan.json:5:}}
 ```
-#### Buy-to-let commercial loan
-A commercial real estate loan where the borrower is purchasing the property to rent it out on a commercial basis to an unrelated third party. Includes the actual loan and its committed record.
+#### Loan accounting treatments
+Corporate and retail loans across available-for-sale, mandatorily at fair value through profit or loss, fair value through OCI, and held-for-trading accounting treatments.
 ```json
-{{#include buy_to_let_commercial_loan.json:5:}}
+{{#include loan_accounting_treatments.json:5:}}
 ```
-#### High-risk buy-to-let commercial loan
-A high-risk commercial buy-to-let loan, secured by high-risk commercial property collateral, where the borrower rents the property out to an unrelated third party. Receives a 100% risk weight.
+#### Loan maturity types
+Fixed-maturity term loan and open-maturity revolving loan to financial counterparties.
 ```json
-{{#include buy_to_let_commercial_loan_high_risk.json:5:}}
+{{#include loan_maturity_types.json:5:}}
 ```
-#### Other commercial loan
-A commercial real estate loan whose purpose does not fit any of the defined purposes. Includes the actual loan and its committed record.
+#### Loan netted agreements
+Asset and liability loans subject to enforceable right-of-set-off netting agreements at amortised cost and held for trading.
 ```json
-{{#include other_commercial_loan.json:5:}}
+{{#include loan_netted_agreements.json:5:}}
 ```
-#### Speculative property commercial loan
-A commercial loan to acquire, develop or build on land or immovable property with the intention of reselling it for profit. Includes the actual loan and its cancelled record.
+#### Loan netted asset all sectors
+Loans designated at fair value through profit or loss under right-of-set-off netting agreements across customer sectors.
 ```json
-{{#include speculative_property_commercial_loan.json:5:}}
+{{#include loan_netted_asset_all_sectors.json:5:}}
 ```
-#### Further advance commercial loan
-An additional commercial loan from the borrower's existing lender, running alongside the original loan with its own interest rate and repayment term. Includes the actual loan and its committed record.
+#### Loan plain all sectors
+Unnetted loans designated at fair value through profit or loss across customer sectors.
 ```json
-{{#include further_advance_commercial_loan.json:5:}}
+{{#include loan_plain_all_sectors.json:5:}}
 ```
-#### Bridging commercial property loan
-A short-term commercial bridging loan secured by commercial property, used to fund a temporary gap when buying or developing a business property, for example to secure a property quickly, fund urgent refurbishment, or cover cash flow while arranging permanent financing. Includes the actual loan and its committed record.
+#### Non-trading corporate loan
+Non-performing fair-value loan to a non-financial corporate borrower.
 ```json
-{{#include bridging_commercial_property_loan.json:5:}}
+{{#include non_trading_non_fin_corp_loan.json:5:}}
 ```
-#### Remortgage commercial property loan
-A commercial property remortgage, replacing an existing commercial mortgage with a new loan on the same property, with the current lender or a new one. Includes the actual loan and its cancelled record.
+#### Nostro loan counterparties
+On-demand nostro balances held with a central bank, a multilateral development bank, and a credit institution.
 ```json
-{{#include remortgage_commercial_property_loan.json:5:}}
+{{#include nostro_loan_counterparties.json:5:}}
 ```
-#### Other remortgage commercial property loan
-A commercial property remortgage, replacing an existing commercial mortgage with a new loan on the same property, for a purpose not covered by the defined remortgage purposes. Includes the actual loan and its committed record.
+#### SA credit protection financial collateral
+Corporate and retail loans secured by pledged cash and government/corporate debt securities eligible as funded financial collateral.
 ```json
-{{#include other_remortgage_commercial_property_loan.json:5:}}
+{{#include sa_credit_protection_financial_collateral.json:5:}}
 ```
-#### Buy-to-let mortgage
-A mortgage for purchasing or refinancing a property intended for rental income rather than owner occupation. Includes the actual loan and its committed record.
+#### SA credit protection guarantees
+Corporate and retail loans backed by unfunded guarantees from central government, credit institution, and corporate guarantors.
 ```json
-{{#include buy_to_let_mortgage.json:5:}}
+{{#include sa_credit_protection_guarantees.json:5:}}
 ```
-#### Other mortgage
-A mortgage whose purpose does not fit any of the defined purposes. Includes the actual loan and its committed record.
+#### SA CRR3 exposures
+Income-producing real estate (commercial and residential IPRE, on- and off-balance-sheet across loan-to-value tiers) and SME mortgage loans secured by property collateral.
 ```json
-{{#include other_mortgage.json:5:}}
+{{#include sa_crr3_exposures.json:5:}}
 ```
-#### Speculative property mortgage
-A mortgage used when a borrower, often a property developer, acquires land or builds without pre-secured buyers or tenants, relying on anticipated demand to sell or lease at a profit. Includes the actual loan and its committed record.
+#### SA CRR3 off balance sheet CCF by risk weight
+Committed off-balance-sheet loan facilities across credit conversion factors (0% to 100%) to rated corporates, SCRA/rated institutions, central government, retail revolving borrowers, and specialised lending counterparties.
 ```json
-{{#include speculative_property_mortgage.json:5:}}
+{{#include sa_crr3_off_balance_sheet_ccf_by_risk_weight.json:5:}}
 ```
-#### Remortgage
-A remortgage, replacing an existing mortgage on a property with a new loan. Includes the actual loan and its committed record.
+#### SA CRR3 risk weight loans
+Banking-book loans covering rated and SCRA-graded institutions, central bank, project finance specialised lending, retail revolving credit in arrears, and commercial real estate secured loans.
 ```json
-{{#include remortgage.json:5:}}
+{{#include sa_crr3_risk_weight_loans.json:5:}}
 ```
-#### First-time buyer mortgage
-A mortgage for borrowers with no previous history of property ownership. Includes the actual loan and its committed record.
+#### SA CRR3 SME and central bank credit protection
+SME, corporate, and central bank on- and off-balance-sheet loans backed by institution/central-bank guarantees and pledged cash or government bond collateral.
 ```json
-{{#include first_time_buyer_mortgage.json:5:}}
+{{#include sa_crr3_sme_central_bank_credit_protection.json:5:}}
 ```
-#### House purchase mortgage
-A mortgage used to buy residential property, secured on the property itself. Includes the actual loan and its committed record.
+#### SA exposure class defaulted loans
+Defaulted banking-book loans with specific credit risk adjustments across sovereign, public sector, institution, corporate, SME, and retail counterparties.
 ```json
-{{#include house_purchase_mortgage.json:5:}}
+{{#include sa_exposure_class_defaulted_loans.json:5:}}
 ```
-#### Other remortgage
-A remortgage, replacing an existing mortgage with a new loan, for a purpose not covered by the defined remortgage purposes. Includes the actual loan and its cancelled record.
+#### SA exposure class loans
+Standardised banking-book loans comprising a residential mortgage secured by residential property, an unsecured retail SME loan, and a defaulted corporate loan.
 ```json
-{{#include other_remortgage.json:5:}}
+{{#include sa_exposure_class_loans.json:5:}}
 ```
-#### Further advance mortgage
-An additional loan from the borrower's existing mortgage lender, secured against the equity in their home and held as a separate sub-account. Includes the actual loan and its cancelled record.
+#### SA off balance sheet CCF
+Committed off-balance-sheet credit facilities with 0%, 20%, 50%, and 100% credit conversion factors across corporate, institution, retail, and central government borrowers.
 ```json
-{{#include further_advance_mortgage.json:5:}}
+{{#include sa_off_balance_sheet_ccf.json:5:}}
 ```
-#### Construction mortgage
-A short-term mortgage used to finance the construction or major renovation of a property. Includes the actual loan and its cancelled record.
+#### Undrawn committed loan
+Committed undrawn corporate credit facility held off balance sheet.
 ```json
-{{#include construction_mortgage.json:5:}}
+{{#include undrawn_committed_loan.json:5:}}
 ```
-#### Buy-to-let construction mortgage
-A mortgage used by property investors to finance the construction or extensive renovation of a residential property intended for rental. Includes the actual loan and its committed record.
+#### Undrawn committed mortgage
+Committed undrawn residential mortgage offer held off balance sheet prior to drawdown.
 ```json
-{{#include buy_to_let_construction_mortgage.json:5:}}
+{{#include undrawn_committed_mortgage.json:5:}}
 ```
-#### Personal buy-to-let loan
-A loan or credit facility to an individual purchasing property to rent out for income.
+#### Undrawn loan to wholesale
+Unsecured committed undrawn credit facility extended to a wholesale corporate customer.
 ```json
-{{#include personal_buy_to_let_loan.json:5:}}
-```
-#### Other personal loan
-A loan or credit facility to an individual whose purpose does not fit any of the defined purposes.
-```json
-{{#include other_personal_loan.json:5:}}
-```
-#### Other loan
-Borrowing against trading positions, for example funding for a short position. This can be an asset or a liability depending on who is facilitating the trade.
-```json
-{{#include other_loan.json:5:}}
+{{#include undrawn_loan_to_wholesale.json:5:}}
 ```
 ### Derivative examples
-#### Bermudan swaption
-Short USD 1y into 10y receiver swaption exercisable annually with physical settlement
-```json
-{{#include bermudan_swaption.json:5:}}
-```
-#### Bond future
-June IMM Bund future (underlying index is the expected CTD on the reporting date)
-```json
-{{#include bond_future.json:5:}}
-```
-#### Bond total return swap
-Pay the total return on a EUR corporate bond (BondABC, 4.25% 2032) and receive 3m EURIBOR + 99bp, under a margined ISDA/CSA. The two legs share a `deal_id`: the indexed bond leg references the bond through `underlying_security_id` and carries the bond maturity in `last_payment_date`; the floating funding leg carries the `next_reset_date`.
-```json
-{{#include bond_total_return_swap.json:5:}}
-```
-Futures on 20-year treasury bond that matures in 2 years
-```json
-{{#include bond_future2.json:5:}}
-```
-#### Cross-currency swap
-A cross-currency swap exchanging cash flows in two different currencies, shown as its fixed and floating legs.
-```json
-{{#include xccy_swap.json:5:}}
-```
-#### Commodity option
-An option on the price of an underlying commodity.
-```json
-{{#include commodity_option.json:5:}}
-```
-#### Credit default swap  - Index
-A credit default swap referencing an index of underlying credit entities.
+#### CDS index
+Credit default swap (CDS) referencing a multi-name corporate credit index under an ISDA master netting agreement.
 ```json
 {{#include cds_index.json:5:}}
 ```
-#### Credit default swap - Single name
-Single name CDS; reference obligation US corporate bond with July 2028 maturity
+#### CDS single name
+Five-year single-name credit default swap (CDS) referencing an investment-grade corporate bond under an ISDA master netting agreement.
 ```json
 {{#include cds_single_name.json:5:}}
 ```
-#### Equity option
-An option contract whose underlying asset is a single company's stock.
+#### Derivative hedging and AFS
+Interest rate swap designated in a hedging relationship and an available-for-sale interest rate swap asset.
 ```json
-{{#include equity_option.json:5:}}
+{{#include derivative_hedging_and_afs.json:5:}}
 ```
-#### Equity total return swap
-Short 5y EUR total return swap on EquityABC
+#### Equity derivative FV OCI
+Equity derivative asset measured at fair value through other comprehensive income (FVOCI) with accumulated fair value changes.
 ```json
-{{#include equity_total_return_swap.json:5:}}
+{{#include equity_derivative_fv_oci.json:5:}}
 ```
-#### Forward rate agreement
-Short 6x12 USD FRA
+#### Futures bond and IR
+Exchange-traded government bond future and three-month EURIBOR interest rate future cleared through a CCP.
 ```json
-{{#include fra_6x12.json:5:}}
-```
-#### FX forward
-An FX forward to sell one currency and buy another at a predetermined exchange rate on a future date, shown as its two legs.
-```json
-{{#include fx_forward.json:5:}}
-```
-#### FX future
-A futures contract to exchange one currency for another at a predetermined rate on a future date.
-```json
-{{#include fx_future.json:5:}}
-```
-#### FX option
-Short USD call YEN put FX option, exercise on Match 2020
-```json
-{{#include fx_option.json:5:}}
-```
-#### FX spot
-A spot FX transaction selling one currency and buying another, shown as its two legs.
-```json
-{{#include fx_spot.json:5:}}
-```
-#### FX swap
-Short 1-year AUDUSD fx swap. The notional amounts are used to calculate the spot rate (occuring on the start date).
-```json
-{{#include fx_swap.json:5:}}
-```
-#### Interest rate cap floor
-Short 1y collar vs Euribor 3M
-```json
-{{#include ir_cap_floor.json:5:}}
-```
-#### Interest rate digital floor
-Long EUR 1y 0% digital floor vs Euribor 3M
-```json
-{{#include ir_digital_floor.json:5:}}
-```
-#### Interest rate future
-A futures contract whose underlying reference is an interest rate.
-```json
-{{#include ir_future.json:5:}}
+{{#include futures_bond_and_ir.json:5:}}
 ```
 #### Interest rate swap
-An interest rate swap paying the fixed rate and receiving the floating rate, shown as its two legs.
+Ten-year fixed-for-floating EUR interest rate swap represented as paired fixed and floating legs linked by deal_id under an ISDA master netting agreement.
 ```json
 {{#include interest_rate_swap.json:5:}}
 ```
-#### Interest rate swap amortising
-An interest rate swap whose notional amount decreases over the life of the contract, shown as its fixed and floating legs.
+#### Liability derivatives
+Derivative liabilities held for trading and designated as hedging instruments.
 ```json
-{{#include interest_rate_swap_amortising.json:5:}}
+{{#include liability_derivatives.json:5:}}
 ```
-#### Margined netting agreement
-Margined netting agreement, collateralised with initial collateral amount and variation margin
+#### QCCP cleared SFT derivative
+Reverse repo, repo (cash and collateral legs), and single-name credit default swap cleared with a qualifying central counterparty (QCCP).
 ```json
-{{#include margined_netting_agreement.json:5:}}
+{{#include qccp_cleared_sft_derivative.json:5:}}
 ```
-#### Swaption
-Short USD 1y into 10y payer swaptionwith physical settlement
+#### SA CRR3 counterparty credit risk by risk weight
+Reverse repos (cash and collateral legs) and single-name credit default swaps across corporate, credit institution, and central government counterparties of varying credit quality steps.
 ```json
-{{#include usd_payer_swaption.json:5:}}
+{{#include sa_crr3_counterparty_credit_risk_by_risk_weight.json:5:}}
 ```
-#### Unmargined netting agreement
-Unmargined netting agreement, collateralised with initial collateral amount
+#### Unsettled derivatives past due
+Unsettled foreign exchange forward contracts past their settlement value date in the banking book and trading book.
 ```json
-{{#include unmargined_netting_agreement.json:5:}}
-```
-#### Commodity Asian option
-A commodity option whose payoff is based on the average price of the underlying commodity over a specified period.
-```json
-{{#include commodity_asian_option.json:5:}}
-```
-#### Single stock forward
-A forward contract to buy or sell a single company's stock at a predetermined price on a future date.
-```json
-{{#include single_stock_forward.json:5:}}
-```
-#### Single stock forward in stocks
-A forward contract on a single company's stock, with the underlying quantity specified in shares.
-```json
-{{#include single_stock_forward_in_stocks.json:5:}}
-```
-#### Commodity forward
-A forward contract to buy or sell a commodity at a predetermined price on a future date.
-```json
-{{#include commodity_forward.json:5:}}
-```
-#### Commodity forward in units
-A commodity forward with the underlying quantity specified in physical units.
-```json
-{{#include commodity_forward_in_units.json:5:}}
-```
-#### Forward-starting interest rate swap
-An interest rate swap agreed today that starts on a future date, shown as its fixed and floating legs.
-```json
-{{#include interest_rate_swap_forward_starting.json:5:}}
-```
-#### Overnight index swap
-An overnight index swap, shown as its fixed and floating legs.
-```json
-{{#include overnight_index_swap.json:5:}}
-```
-#### Interest rate basis swap
-An interest rate swap exchanging two different floating interest rates.
-```json
-{{#include interest_rate_basis_swap.json:5:}}
-```
-#### Cancellable swap
-An interest rate swap with an option to cancel the contract before maturity, shown as its fixed and floating legs.
-```json
-{{#include cancellable_swap.json:5:}}
-```
-#### Inflation-linked swap
-A swap with cash flows linked to an inflation index, shown as its fixed and indexed legs.
-```json
-{{#include inflation_linked_swap.json:5:}}
-```
-#### Commodity swap
-A swap on the price of an underlying commodity, shown as its indexed and floating legs.
-```json
-{{#include commodity_swap.json:5:}}
-```
-#### Equity index option
-An option contract whose underlying asset is an equity index.
-```json
-{{#include equity_index_option.json:5:}}
-```
-#### FX barrier option
-An FX call option with a barrier level that can activate or terminate the option, shown as a long and a short position.
-```json
-{{#include fx_barrier_option.json:5:}}
-```
-#### FX non-deliverable forward
-A non-deliverable FX forward, settled on the difference between the contracted and prevailing exchange rates, shown as its two legs.
-```json
-{{#include fx_ndf.json:5:}}
-```
-#### Forward-starting FX non-deliverable forward
-A forward-starting non-deliverable FX forward, shown as its two legs.
-```json
-{{#include fx_ndf_forward_starting.json:5:}}
-```
-#### Overnight index interest rate future
-A futures contract referencing an overnight interest rate index.
-```json
-{{#include ir_overnight_index_future.json:5:}}
-```
-#### BTP future
-A futures contract referencing Italian government bonds (BTPs).
-```json
-{{#include btp_future.json:5:}}
-```
-#### Equity index future
-A futures contract whose underlying asset is an equity index.
-```json
-{{#include equity_index_future.json:5:}}
-```
-#### Equity single name future
-A futures contract whose underlying asset is a single company's stock.
-```json
-{{#include equity_single_name_future.json:5:}}
-```
-#### Commodity future
-A futures contract whose underlying asset is a commodity.
-```json
-{{#include commodity_future.json:5:}}
+{{#include unsettled_derivatives_past_due.json:5:}}
 ```
 ### Security examples
+#### ABS securities
+Asset-backed securities held in the banking book across auto loan ABS, consumer ABS, and residential mortgage-backed security (RMBS) types.
+```json
+{{#include abs_securities.json:5:}}
+```
 #### Bank guarantee issued
-Guarantee of 1000 GBP issued by the bank for a customer
+Off-balance-sheet financial guarantee issued by the reporting institution on behalf of a corporate customer.
 ```json
 {{#include bank_guarantee_issued.json:5:}}
 ```
-#### Core equity tier-1 capital
-Core equity tier 1 capital of 1000 GBP
+#### Bill of exchange
+Short-term bill of exchange held as a debt security, used to finance trade receivables.
 ```json
-{{#include cet_1_capital.json:5:}}
+{{#include bill_of_exchange.json:5:}}
 ```
-#### Cash on-hand
-Cash balance representing 1000 GBP.
+#### Cash on hand
+Physical banknotes and coins held in vault as a cash asset security.
 ```json
 {{#include cash_on_hand.json:5:}}
 ```
-#### Cash receivable
-Cash receivable representing a 1000 GBP claim expiring on August 1st 2020 on a security with isin 'DUMMYISIN123'.
+#### Collateral cash margin
+Cash initial margin and variation margin posted to a bank and a qualifying central counterparty (QCCP) under clearing and margin agreements.
 ```json
-{{#include cash_receivable.json:5:}}
+{{#include collateral_cash_margin.json:5:}}
 ```
-#### Cash payable
-Cash payable representing a 1000 GBP claim expiring on August 1st 2020 on a
-security with isin 'DUMMYISIN123'.
-```json
-{{#include cash_payable.json:5:}}
-```
-#### Collateral posted to ccp on non-derivatives
-Non-derivatives IM posted to a CCP (e.g. RepoClear)
-> Security has "purpose" = "collateral" which signals it is not linked to derivative transactions.
-```json
-{{#include security_collateral_posted_ccp_non_deriv.json:5:}}
-```
-#### Initial margin posted
-Bond collateral used as initial margin posted
+#### Collateral initial margin bond posted
+Government bond posted as initial margin collateral under an SFT/margin arrangement, together with its underlying outright bond holding.
 ```json
 {{#include collateral_initial_margin_bond_posted.json:5:}}
 ```
-#### Independent amount received
-Bond collateral used as independent amount received
+#### Debt security accounting treatments
+Corporate bonds held as assets measured mandatorily at fair value through profit or loss and as available-for-sale.
 ```json
-{{#include collateral_independent_amount_bond_received.json:5:}}
+{{#include debt_security_accounting_treatments.json:5:}}
 ```
-#### Reverse repo
-Reverse repo transaction with a cash leg of 150 GBP, and a security leg of 140
-GBP, starting on June 1st, 2021 and ending on July 1st, 2021. The maturity date
-on the security leg refers to the maturity of the bond received as collateral.
+#### Debt security issuer types
+Bonds designated at fair value through profit or loss across central bank, public sector entity, credit institution, other financial, and corporate issuers.
 ```json
-{{#include rev_repo.json:5:}}
+{{#include debt_security_issuer_types.json:5:}}
 ```
-#### Repo
-Repo transaction with a cash leg of 150 GBP, and a security leg of 140
-GBP, starting on June 1st, 2021 and ending on July 1st, 2021. The maturity date
-on the security leg refers to the maturity of the bond posted as collateral.
+#### Dividend from equity
+Dividend income account arising from equity instruments.
 ```json
-{{#include repo.json:5:}}
+{{#include dividend_from_equity.json:5:}}
 ```
-#### Variation margin cash posted
-Cash collateral used as variation margin posted
+#### Equity accounting treatments
+Strategic and non-trading equity shareholdings measured mandatorily at fair value through profit or loss and at fair value through other comprehensive income (FVOCI).
 ```json
-{{#include collateral_variation_margin_cash_posted.json:5:}}
+{{#include equity_accounting_treatments.json:5:}}
 ```
-#### Variation margin cash received
-Cash collateral used as variation margin received
+#### Equity securities
+Equity securities representing FVOCI equity holdings, called-up share capital issued, and repurchased treasury shares.
 ```json
-{{#include collateral_variation_margin_cash_received.json:5:}}
+{{#include equity_securities.json:5:}}
 ```
----
-#### Firm capital
-Paid-up share capital forming part of the firm's tier 1 capital.
+#### Equity security other purpose
+Other equity instruments issued by the institution, including an equity-classified instrument and a financial liability reclassified from equity.
 ```json
-{{#include firm_capital.json:5:}}
+{{#include equity_security_other_purpose.json:5:}}
 ```
-#### ABS STS securitisation
-Simple, transparent and standardised (STS) securitisation position eligible for preferential capital treatment, from either a traditional or synthetic securitisation.
+#### Investment in subsidiary
+Non-trading equity investment in a subsidiary, joint venture, or associate.
 ```json
-{{#include abs_sts_securitisation.json:5:}}
+{{#include investment_in_subsidiary.json:5:}}
 ```
-#### ABS traditional subordinated
-Subordinated tranche of a traditional securitisation, where the economic interest in the securitised exposures is transferred through a transfer of ownership.
+#### Letter of credit
+Off-balance-sheet trade finance letter of credit represented as a contingent security exposure.
 ```json
-{{#include abs_traditional_subordinated.json:5:}}
+{{#include letter_of_credit.json:5:}}
 ```
-#### ABS traditional senior
-Senior tranche of a traditional securitisation, where the economic interest in the securitised exposures is transferred through a transfer of ownership.
+#### Liability AC deposit securities
+Repurchase agreement cash leg and cash margin received liabilities measured at amortised cost.
 ```json
-{{#include abs_traditional_senior.json:5:}}
+{{#include liability_ac_deposit_securities.json:5:}}
 ```
-#### Share
-Equity shares held by the firm.
+#### Liability debt issued
+Senior bonds and subordinated debt issued by the institution across amortised cost, designated fair value through profit or loss, and held-for-trading treatments.
 ```json
-{{#include share.json:5:}}
+{{#include liability_debt_issued.json:5:}}
 ```
-#### HQLA level 2B share
-Common equity shares held by the firm that are eligible as level 2B high-quality liquid assets (HQLA).
+#### Liability deposit securities
+Repo cash and collateral legs, broker payables, and variation/initial margin liabilities designated at fair value through profit or loss and held for trading.
 ```json
-{{#include share_hqla_level_2b.json:5:}}
+{{#include liability_deposit_securities.json:5:}}
 ```
-#### Covered bond
-A debt instrument issued by a credit institution and secured by a cover pool of assets, typically mortgage loans or public sector debt.
+#### Liability financial guarantee given
+Issued financial guarantee contract recognised as a liability on the balance sheet.
 ```json
-{{#include covered_bond.json:5:}}
+{{#include liability_financial_guarantee_given.json:5:}}
 ```
-#### Regional government bond
-A debt instrument issued by a regional government.
+#### Liability HFT short position
+Outright short position in a corporate bond held for trading.
 ```json
-{{#include regional_government_bond.json:5:}}
+{{#include liability_hft_short_position.json:5:}}
 ```
-#### Guaranteed corporate bond
-A debt instrument issued by a corporate and guaranteed by a third party.
+#### Outright debt security
+Fixed-rate corporate bond held outright as a banking-book asset.
 ```json
-{{#include guaranteed_corporate_bond.json:5:}}
+{{#include outright_debt_security.json:5:}}
 ```
-#### Corporate bond
-A debt instrument issued by a corporate.
+#### Revaluation reserve security
+Security revaluation gain recognised in equity revaluation reserves.
 ```json
-{{#include corporate_bond.json:5:}}
+{{#include revaluation_reserve_security.json:5:}}
 ```
-#### Debt security issued liability
-A debt security issued by the firm and classified as a liability.
+#### SA CRR3 defaulted equity
+Past-due defaulted equity security exposure.
 ```json
-{{#include debt_security_issued_liability.json:5:}}
+{{#include sa_crr3_defaulted_equity.json:5:}}
 ```
-#### Debt security issued capital
-A debt security issued by the firm and classified as equity capital.
+#### SA CRR3 equity risk weights
+Banking-book equity shareholdings in a corporate issuer, a central bank, and a promotional lender.
 ```json
-{{#include debt_security_issued_capital.json:5:}}
+{{#include sa_crr3_equity_risk_weights.json:5:}}
 ```
-#### Medium-term note issued
-A medium-term note issued by the firm, typically with a maturity of one to ten years.
+#### SA exposure class securities
+Banking-book debt, covered bond, equity, collective investment undertaking (CIU), and gold securities across sovereign, regional, PSE, MDB, international organisation, institution, and corporate issuers.
 ```json
-{{#include medium_term_note_issued.json:5:}}
+{{#include sa_exposure_class_securities.json:5:}}
 ```
-#### Bankruptcy-remote bond
-A debt instrument that will not be available to an entity's creditors in the event of that entity's insolvency.
+#### SA risk weight CQS bonds
+Fixed-income bonds across credit quality steps 1 to 6, covered bonds, subordinated/equity holdings, QCCP-issued debt, and cash securities with impairment provisions.
 ```json
-{{#include bankruptcy_remote_bond.json:5:}}
+{{#include sa_risk_weight_cqs_bonds.json:5:}}
 ```
-#### Reverse repo bond
-A reverse repurchase agreement, where the firm buys securities and commits to sell equivalent assets back at a specified future date and price, shown as its liability and asset legs.
+#### Securitisation investor SA trading book
+Trading-book investor position in a senior tranche of a traditional securitisation.
 ```json
-{{#include rev_repo_bond.json:5:}}
+{{#include securitisation_investor_sa_trading_book.json:5:}}
 ```
-#### Repo liability
-A repurchase agreement recorded as a liability, where the firm sells securities and commits to buy equivalent assets back at a specified future date and price, shown as two positions under the same deal.
+#### Securitisation investor SA tranches
+Banking-book investor positions in senior, mezzanine, and first-loss tranches of traditional securitisations, both on and off balance sheet.
 ```json
-{{#include repo_liability.json:5:}}
+{{#include securitisation_investor_sa_tranches.json:5:}}
 ```
-#### Repo asset
-The asset side of a repurchase agreement, where one party sells securities and commits to buy equivalent assets back at a specified future date and price.
+#### Security all sectors
+Central bank reserve securities designated at fair value through profit or loss across counterparty sectors.
 ```json
-{{#include repo_asset.json:5:}}
+{{#include security_all_sectors.json:5:}}
 ```
-#### Term funding scheme
-Funding drawn under the Bank of England Term Funding Scheme, shown as its asset and liability legs under the same deal.
+#### Security cash receivable FV mandatorily
+Broker cash settlement receivable linked to a security sale, measured mandatorily at fair value through profit or loss.
 ```json
-{{#include term_funding_scheme.json:5:}}
+{{#include security_cash_receivable_fv_mandatorily.json:5:}}
 ```
-#### Unsettled repo
-A repurchase agreement pending settlement, shown as its cash legs and the security leg.
+#### Security other than shares
+FVOCI bond issued by a qualifying central counterparty (QCCP) held in the banking book.
 ```json
-{{#include unsettled_repo.json:5:}}
+{{#include security_other_than_shares.json:5:}}
 ```
-#### Central bank required reserves
-Minimum reserves held by the credit institution at a central bank.
+#### Subordinated debt
+Subordinated debt security issued by the reporting institution as a long-term funding liability.
 ```json
-{{#include central_bank_required_reserves.json:5:}}
+{{#include subordinated_debt.json:5:}}
 ```
-#### Bank of England levy
-The Bank of England levy, which replaced the former Cash Ratio Deposit Scheme and covers the Bank of England's operational costs.
+#### Unsettled securities past due
+Unsettled bond purchases past their settlement value date across settlement delay buckets in the banking book and trading book.
 ```json
-{{#include bank_of_england_levy.json:5:}}
-```
-#### Certificate of deposit
-A certificate of deposit: a promissory note issued by a bank with a fixed maturity and a fixed interest rate.
-```json
-{{#include certificate_of_deposit.json:5:}}
+{{#include unsettled_securities_past_due.json:5:}}
 ```

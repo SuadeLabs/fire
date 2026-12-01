@@ -1,0 +1,49 @@
+{
+  "title": "equity_securities",
+  "comment": "Equity securities representing FVOCI equity holdings, called-up share capital issued, and repurchased treasury shares.",
+  "data": {
+    "security": [
+      {
+        "id": "eq_fvoci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 390000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "share",
+        "accounting_treatment": "fv_oci",
+        "acc_fv_change_before_taxes": 5000
+      },
+      {
+        "id": "cap_called_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 100000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "share",
+        "purpose": "share_capital",
+        "status": "called_up"
+      },
+      {
+        "id": "treasury_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 370000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "treasury",
+        "purpose": "share_capital"
+      }
+    ]
+  }
+}
