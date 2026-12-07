@@ -1,7 +1,7 @@
 ---
 layout:     property
 title:      "int_reset_freq"
-schemas:    [account, loan, security]
+schemas:    [account, derivative, loan, security]
 ---
 
 # int_reset_freq

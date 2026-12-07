@@ -647,6 +647,14 @@
       "minimum": 0.0,
       "maximum": 1.0
     },
+    "lifetime_rate_cap": {
+      "description": "The lifetime interest rate cap for adjustable rate securities. Refer to https://www.federalreserve.gov/apps/reportingforms/Report/Index/FR_Y-14M for more information.",
+      "type": "number"
+    },
+    "lifetime_rate_floor": {
+      "description": "The lifetime interest rate floor for adjustable rate securities. Refer to https://www.federalreserve.gov/apps/reportingforms/Report/Index/FR_Y-14M for more information.",
+      "type": "number"
+    },
     "maturity_date": {
       "description": "The date on which the principal repayment of the security is due. YYYY-MM-DDTHH:MM:SSZ in accordance with ISO 8601.",
       "type": "string",
@@ -717,6 +725,11 @@
       "description": "The mark-to-market value of the security including interest. Monetary number of cents/pence.",
       "type": "integer",
       "monetary": true
+    },
+    "next_margin_reset_date": {
+      "description": "The date on which the commercial margin (spread) of the security will be re-calculated, if different from next_repricing_date. YYYY-MM-DDTHH:MM:SSZ in accordance with ISO 8601.",
+      "type": "string",
+      "format": "date-time"
     },
     "next_payment_date": {
       "description": "The next date at which interest will be paid or accrued_interest balance returned to zero.",

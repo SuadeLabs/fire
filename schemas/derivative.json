@@ -253,6 +253,27 @@
       "type": "integer",
       "minimum": 1
     },
+    "int_reset_freq": {
+      "description": "The adjustable rate periodic interest reset period. Denominated in whole multiples of the interest_repayment_frequency. Refer to https://www.federalreserve.gov/apps/reportingforms/Report/Index/FR_Y-14Q for more information.",
+      "type": "integer"
+    },
+    "interest_repayment_frequency": {
+      "description": "Repayment frequency of the interest.",
+      "type": "string",
+      "enum": [
+        "daily",
+        "weekly",
+        "bi_weekly",
+        "monthly",
+        "bi_monthly",
+        "quarterly",
+        "semi_annually",
+        "annually",
+        "at_maturity",
+        "biennially",
+        "sesquiennially"
+      ]
+    },
     "isin_code": {
       "description": "The unique International Securities Identification Number for the derivative according to ISO 6166.",
       "type": "string",
@@ -347,6 +368,10 @@
       "description": "The notional value is the total value with regard to a derivative's underlying index, security or asset at its spot price in accordance with the specifications (i.e. leverage) of the derivative product. Monetary type represented as a naturally positive integer number of cents/pence.",
       "type": "integer",
       "monetary": true
+    },
+    "notional_exchange": {
+      "description": "Indicates whether the contractual principal or notional amount is exchanged at start and maturity of the derivative contract (for example, true for cross-currency swaps and false for vanilla interest rate swaps).",
+      "type": "boolean"
     },
     "on_balance_sheet": {
       "description": "Is the derivative reported on the balance sheet of the financial institution?",

@@ -64,6 +64,12 @@
         "principal"
       ]
     },
+    "amortisation_decay": {
+      "description": "Annual geometric principal decay rate for reducing-balance amortising loans, expressed as a decimal between 0 and 1.",
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
     "arrears_arrange_date": {
       "type": "string",
       "format": "date-time",
@@ -569,6 +575,11 @@
         "syndicated",
         "syndicated_lead"
       ]
+    },
+    "next_margin_reset_date": {
+      "description": "The date on which the commercial margin (spread) of the loan will be re-calculated, if different from next_repricing_date. YYYY-MM-DDTHH:MM:SSZ in accordance with ISO 8601.",
+      "type": "string",
+      "format": "date-time"
     },
     "next_payment_date": {
       "description": "The next date at which interest will be paid or accrued_interest balance returned to zero.",
