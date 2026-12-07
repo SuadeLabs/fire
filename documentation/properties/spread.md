@@ -1,7 +1,7 @@
 ---
 layout:     property
 title:      "spread"
-schemas:    [derivative, loan, security]
+schemas:    [account, derivative, loan, security]
 ---
 
 # spread

@@ -1,7 +1,7 @@
 ---
 layout:		property
 title:		"interest_repayment_frequency"
-schemas:	[account, loan, security]
+schemas:	[account, derivative, loan, security]
 ---
 
 # interest_repayment_frequency

@@ -127,6 +127,6 @@ See also:
 ---
 
 [dgs]: http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32014L0049
-[2]: http://europa.eu/rapid/press-release_MEMO-15-6153_en.htm
-[3]: http://europa.eu/rapid/press-release_MEMO-15-6165_en.htm
+[2]: https://ec.europa.eu/commission/presscorner/detail/en/memo_15_6153
+[3]: https://ec.europa.eu/commission/presscorner/detail/en/memo_15_6165
 [iso3166]:  https://en.wikipedia.org/wiki/ISO_3166-1
