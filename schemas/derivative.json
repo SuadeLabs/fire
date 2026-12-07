@@ -369,10 +369,6 @@
       "type": "integer",
       "monetary": true
     },
-    "notional_exchange": {
-      "description": "Indicates whether the contractual principal or notional amount is exchanged at start and maturity of the derivative contract (for example, true for cross-currency swaps and false for vanilla interest rate swaps).",
-      "type": "boolean"
-    },
     "on_balance_sheet": {
       "description": "Is the derivative reported on the balance sheet of the financial institution?",
       "type": "boolean"

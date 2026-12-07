@@ -64,12 +64,6 @@
         "principal"
       ]
     },
-    "amortisation_decay": {
-      "description": "Annual geometric principal decay rate for reducing-balance amortising loans, expressed as a decimal between 0 and 1.",
-      "type": "number",
-      "minimum": 0.0,
-      "maximum": 1.0
-    },
     "arrears_arrange_date": {
       "type": "string",
       "format": "date-time",
