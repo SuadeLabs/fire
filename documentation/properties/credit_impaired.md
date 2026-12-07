@@ -22,4 +22,4 @@ The **credit_impaired** identifier is a boolean to flag if the customer credit q
 
 The definition of credit-impaired obligors or guarantors is both backward-looking (e.g. the obligor has declared bankruptcy, or has recently agreed with his creditors to a debt dismissal or reschedule, or is on an official registry of persons with adverse credit history) and forward-looking (e.g. the obligor has a credit assessment by an external credit assessment institution or has a credit score indicating a significant risk that contractually agreed payments will not be made compared to the average obligor for this type of loans in the relevant jurisdiction).
 
-[ec]: http://europa.eu/rapid/press-release_MEMO-14-579_en.htm
+[ec]: https://ec.europa.eu/commission/presscorner/detail/en/memo_14_579
