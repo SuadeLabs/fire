@@ -497,11 +497,6 @@
       "type": "integer",
       "monetary": true
     },
-    "next_margin_reset_date": {
-      "description": "The date on which the commercial margin (spread) of the account will be re-calculated, if different from next_repricing_date. YYYY-MM-DDTHH:MM:SSZ in accordance with ISO 8601.",
-      "type": "string",
-      "format": "date-time"
-    },
     "next_payment_date": {
       "description": "The next date at which interest will be paid or accrued_interest balance returned to zero.",
       "type": "string",
