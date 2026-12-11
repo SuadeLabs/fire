@@ -809,14 +809,6 @@ Mortgages insured by the Department of Veterans Affairs.
 │   ├── reit_pref
 │   ├── share
 │   │   ├── common
-│   │   ├── ciu_cash_cb
-│   │   ├── ciu_secs_excl_cov
-│   │   ├── ciu_cov_bond
-│   │   ├── ciu_corp_bond
-│   │   ├── ciu_public_sec
-│   │   ├── ciu_rmbs_auto
-│   │   ├── ciu_abs_oth
-│   │   ├── ciu_shares
 │   │   ├── cpp
 │   │   ├── cpp_tarp_pref
 │   │   ├── cs_usg
@@ -887,6 +879,15 @@ Mortgages insured by the Department of Veterans Affairs.
 ├── cb_facility
 ├── cash_ratio_deposit
 ├── cash
+├── ciu
+│   ├── ciu_cash_cb
+│   ├── ciu_secs_excl_cov
+│   ├── ciu_cov_bond
+│   ├── ciu_corp_bond
+│   ├── ciu_public_sec
+│   ├── ciu_rmbs_auto
+│   ├── ciu_abs_oth
+│   └── ciu_shares
 ├── index
 ├── loan_pool
 ├── securitisation
