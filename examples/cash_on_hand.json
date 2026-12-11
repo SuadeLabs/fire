@@ -1,6 +1,6 @@
 {
   "title": "cash_on_hand",
-  "comment": "cash_on_hand",
+  "comment": "Physical banknotes and coins held in vault as a cash asset security.",
   "data": {
     "security": [
       {

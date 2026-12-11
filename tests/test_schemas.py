@@ -197,10 +197,15 @@ class TestExamples:
         "underlying_issuer_id": "issuer",
         "underlying_security_id": "security",
         "underlying_derivative_id": "derivative",
+        "mna_id": "agreement",
+        "csa_id": "agreement",
     }
     ID_LIST_REFERENCES = {
         "account_ids": "account",
         "loan_ids": "loan",
+        "security_ids": "security",
+        "derivative_ids": "derivative",
+        "joint_customer_ids": "customer",
     }
 
     @staticmethod
@@ -296,6 +301,13 @@ class TestExamples:
             assert ex["title"] not in titles
 
             titles.add(ex["title"])
+
+    def test_readme_includes_match_examples(self):
+        with open(os.path.join(EXAMPLES_DIR, "README.md")) as ff:
+            readme = ff.read()
+
+        included = re.findall(r"\{\{#include\s+([^\s:}]+)", readme)
+        assert sorted(included) == sorted(EXAMPLE_FILES)
 
     def test_bad_examples(self):
         """
@@ -400,22 +412,38 @@ class TestExamples:
         ex = {
             "data": {
                 "customer": [{"id": "C1", "date": "2020-02-02T00:00:00Z"}],
+                "agreement": [{"id": "A1", "date": "2020-02-02T00:00:00Z"}],
                 "loan": [
-                    {"id": "L1", "date": "2020-02-02T00:00:00Z", "customer_id": "C1"},
-                    {"id": "L2", "date": "2020-02-02T00:00:00Z", "customer_id": "C2"},
+                    {
+                        "id": "L1",
+                        "date": "2020-02-02T00:00:00Z",
+                        "customer_id": "C1",
+                        "mna_id": "A1",
+                        "joint_customer_ids": ["C1", "C3"],
+                    },
+                    {
+                        "id": "L2",
+                        "date": "2020-02-02T00:00:00Z",
+                        "customer_id": "C2",
+                        "csa_id": "A2",
+                    },
                 ],
                 "collateral": [
                     {
                         "id": "COL1",
                         "date": "2020-02-02T00:00:00Z",
                         "loan_ids": ["L1", "L3"],
+                        "security_ids": ["S1"],
                     }
                 ],
             }
         }
         assert self.dangling_references(ex) == [
+            ("loan", 0, "joint_customer_ids", "C3"),
             ("loan", 1, "customer_id", "C2"),
+            ("loan", 1, "csa_id", "A2"),
             ("collateral", 0, "loan_ids", "L3"),
+            ("collateral", 0, "security_ids", "S1"),
         ]
 
 

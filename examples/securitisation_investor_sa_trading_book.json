@@ -1,0 +1,43 @@
+{
+  "title": "securitisation_investor_sa_trading_book",
+  "comment": "Trading-book investor position in a senior tranche of a traditional securitisation.",
+  "data": {
+    "issuer": [
+      {
+        "id": "ISS7",
+        "date": "2025-02-21T00:00:00+00:00",
+        "type": "corporate",
+        "country_code": "DE",
+        "legal_entity_name": "Example Securitisation Issuer"
+      }
+    ],
+    "security": [
+      {
+        "id": "sa_senior_trading",
+        "date": "2025-02-21T00:00:00+00:00",
+        "type": "abs_corp",
+        "securitisation_id": "XS999999",
+        "securitisation_type": "traditional",
+        "asset_liability": "asset",
+        "on_balance_sheet": true,
+        "isin_code": "XS9999990001",
+        "issuer_id": "ISS7",
+        "currency_code": "GBP",
+        "issue_size": 100000000,
+        "notional_amount": 80000000,
+        "balance": 80000000,
+        "mtm_dirty": 80000000,
+        "issue_date": "2024-10-01T00:00:00+00:00",
+        "maturity_date": "2056-09-14T00:00:00+00:00",
+        "regulatory_book": "trading_book",
+        "accounting_treatment": "held_for_trading",
+        "cr_approach": "sec_sa",
+        "seniority": "senior_secured",
+        "attachment_point": 0.2,
+        "detachment_point": 1.0,
+        "country_code": "GB",
+        "risk_country_code": "GB"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "title": "equity_and_reserve_accounts",
+  "comment": "Shareholders' equity and reserve accounts including share premium, cash flow hedge reserve, FX translation reserve, net investment hedge reserve, tangible held-for-sale reserve, other reserves, and interim dividends.",
+  "data": {
+    "account": [
+      {
+        "id": "cfh_reserve_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 320000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "cf_hedge",
+        "accounting_treatment": "held_for_hedge"
+      },
+      {
+        "id": "fx_reserve_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 310000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "fx_reclass"
+      },
+      {
+        "id": "interim_div_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 380000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "dividend"
+      },
+      {
+        "id": "nih_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 300000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "firm_operations",
+        "accounting_treatment": "held_for_hedge",
+        "country_code": "US"
+      },
+      {
+        "id": "other_reserve_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 360000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "other"
+      },
+      {
+        "id": "ppe_hfs_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 330000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "ppe",
+        "accounting_treatment": "held_for_sale"
+      },
+      {
+        "id": "share_prem_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 200000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "equity",
+        "type": "reserve",
+        "purpose": "share_premium"
+      }
+    ]
+  }
+}

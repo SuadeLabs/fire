@@ -1,6 +1,6 @@
 {
   "title": "savings_account_with_30days_notice",
-  "comment": "savings_account_with_30days_notice",
+  "comment": "Retail savings deposit account subject to a 30-day withdrawal notice period.",
   "data": {
     "account": [
       {
@@ -23,7 +23,8 @@
       {
         "id": "C123456",
         "date": "2017-06-30T14:03:12Z",
-        "country_code": "GB"
+        "country_code": "GB",
+        "type": "natural_person"
       }
     ]
   }

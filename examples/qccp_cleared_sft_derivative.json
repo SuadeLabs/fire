@@ -1,0 +1,161 @@
+{
+  "title": "qccp_cleared_sft_derivative",
+  "comment": "Reverse repo, repo (cash and collateral legs), and single-name credit default swap cleared with a qualifying central counterparty (QCCP).",
+  "data": {
+    "security": [
+      {
+        "id": "rr_cash",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": -9500,
+        "currency_code": "GBP",
+        "customer_id": "qccp_cust",
+        "deal_id": "rr_deal",
+        "end_date": "2025-11-20T00:00:00+00:00",
+        "isin_code": "GB0000000031",
+        "movement": "cash",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "sft_type": "rev_repo",
+        "start_date": "2025-04-20T00:00:00+00:00",
+        "trade_date": "2025-04-20T00:00:00+00:00",
+        "type": "bond",
+        "provision_amount": 0
+      },
+      {
+        "id": "rr_coll",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "liability",
+        "currency_code": "GBP",
+        "customer_id": "qccp_cust",
+        "deal_id": "rr_deal",
+        "end_date": "2025-11-20T00:00:00+00:00",
+        "isin_code": "GB0000000031",
+        "issuer_id": "iss_gov",
+        "movement": "asset",
+        "mtm_dirty": 10000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "sft_type": "rev_repo",
+        "start_date": "2025-04-20T00:00:00+00:00",
+        "trade_date": "2025-04-20T00:00:00+00:00",
+        "type": "bond"
+      },
+      {
+        "id": "rp_cash",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "liability",
+        "balance": 8500,
+        "currency_code": "GBP",
+        "customer_id": "qccp_cust",
+        "deal_id": "rp_deal",
+        "end_date": "2025-11-20T00:00:00+00:00",
+        "isin_code": "GB0000000032",
+        "movement": "cash",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "sft_type": "repo",
+        "start_date": "2025-04-20T00:00:00+00:00",
+        "trade_date": "2025-04-20T00:00:00+00:00",
+        "type": "bond",
+        "provision_amount": 0
+      },
+      {
+        "id": "rp_coll",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "currency_code": "GBP",
+        "customer_id": "qccp_cust",
+        "deal_id": "rp_deal",
+        "end_date": "2025-11-20T00:00:00+00:00",
+        "isin_code": "GB0000000032",
+        "issuer_id": "iss_gov",
+        "movement": "asset",
+        "mtm_dirty": -9000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "sft_type": "repo",
+        "start_date": "2025-04-20T00:00:00+00:00",
+        "trade_date": "2025-04-20T00:00:00+00:00",
+        "type": "bond"
+      },
+      {
+        "id": "Corp_Jul28",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "bond",
+        "issuer_id": "gb_corp",
+        "isin_code": "XS1234567890",
+        "currency_code": "GBP",
+        "issue_date": "2024-07-01T00:00:00+00:00",
+        "maturity_date": "2034-07-01T00:00:00+00:00",
+        "cqs_standardised": 3,
+        "purpose": "reference"
+      }
+    ],
+    "derivative": [
+      {
+        "id": "cds_qccp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_class": "cr_single",
+        "type": "cds",
+        "underlying_security_id": "Corp_Jul28",
+        "customer_id": "qccp_cust",
+        "mna_id": "mna_id",
+        "leg_type": "indexed",
+        "position": "short",
+        "delta": -1,
+        "currency_code": "GBP",
+        "notional_amount": 100,
+        "mtm_dirty": 6,
+        "trade_date": "2024-07-01T00:00:00+00:00",
+        "start_date": "2024-07-03T00:00:00+00:00",
+        "end_date": "2029-07-03T00:00:00+00:00",
+        "rate": 0.5,
+        "settlement_type": "cash",
+        "regulatory_book": "trading_book",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "asset",
+        "on_balance_sheet": true,
+        "country_code": "GB"
+      }
+    ],
+    "customer": [
+      {
+        "id": "qccp_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "qccp",
+        "currency_code": "GBP",
+        "country_code": "GB"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "iss_gov",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_govt"
+      },
+      {
+        "id": "gb_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "corporate",
+        "country_code": "GB",
+        "snp_lt": "a_plus",
+        "moodys_lt": "a1"
+      }
+    ],
+    "agreement": [
+      {
+        "id": "mna_id",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "isda",
+        "base_currency_code": "GBP",
+        "country_code": "GB"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "revaluation_reserve_security",
+  "comment": "Security revaluation gain recognised in equity revaluation reserves.",
+  "data": {
+    "security": [
+      {
+        "id": "reval_sec_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "balance": 350000,
+        "currency_code": "USD",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "trade_date": "2024-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "type": "share"
+      }
+    ]
+  }
+}

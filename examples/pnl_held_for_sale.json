@@ -1,0 +1,34 @@
+{
+  "title": "pnl_held_for_sale",
+  "comment": "Profit and loss income and expense accounts from non-current assets and disposal groups classified as held for sale.",
+  "data": {
+    "account": [
+      {
+        "id": "hfs_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "other",
+        "accounting_treatment": "held_for_sale"
+      },
+      {
+        "id": "hfs_e_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "other",
+        "accounting_treatment": "held_for_sale"
+      }
+    ]
+  }
+}

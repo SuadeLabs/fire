@@ -1,0 +1,20 @@
+{
+  "title": "other_asset_account",
+  "comment": "General ledger sundry asset account.",
+  "data": {
+    "account": [
+      {
+        "id": "other_asset_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 510000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "type": "other",
+        "ledger_code": "A999000"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "liability_provisions_pensions",
+  "comment": "Balance-sheet provision accounts for defined benefit pension and post-employment obligations.",
+  "data": {
+    "account": [
+      {
+        "id": "liab_prov_pension",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "pension"
+      },
+      {
+        "id": "liab_prov_defined_benefit",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "defined_benefit"
+      }
+    ]
+  }
+}

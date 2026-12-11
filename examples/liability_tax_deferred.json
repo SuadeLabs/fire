@@ -1,0 +1,19 @@
+{
+  "title": "liability_tax_deferred",
+  "comment": "On-balance-sheet deferred tax liability account.",
+  "data": {
+    "account": [
+      {
+        "id": "liab_tax_deferred",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "deferred_tax"
+      }
+    ]
+  }
+}

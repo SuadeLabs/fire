@@ -1,0 +1,20 @@
+{
+  "title": "off_balance_sheet_overdraft",
+  "comment": "Undrawn off-balance-sheet committed overdraft facility.",
+  "data": {
+    "account": [
+      {
+        "id": "off_balance_sheet_overdraft",
+        "date": "2022-04-20T00:00:00Z",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": -5000,
+        "currency_code": "GBP",
+        "on_balance_sheet": false,
+        "start_date": "2021-04-20T00:00:00Z",
+        "trade_date": "2021-04-20T00:00:00Z",
+        "type": "current"
+      }
+    ]
+  }
+}

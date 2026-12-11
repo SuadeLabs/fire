@@ -1,0 +1,22 @@
+{
+  "title": "deferred_tax_asset_account",
+  "comment": "On-balance-sheet deferred tax asset account.",
+  "data": {
+    "account": [
+      {
+        "id": "deferred_tax_asset_account",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 320000,
+        "currency_code": "GBP",
+        "ledger_code": "A100300",
+        "on_balance_sheet": true,
+        "purpose": "tax",
+        "regulatory_book": "banking_book",
+        "reporting_id": "ASD8812",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "type": "deferred"
+      }
+    ]
+  }
+}
