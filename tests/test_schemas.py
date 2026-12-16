@@ -226,7 +226,11 @@ class TestExamples:
     @classmethod
     def dangling_references(cls, example):
         """(entity, index, field, id) for every reference to an id that no
-        record of the expected entity in the same example has."""
+        record of the expected entity in the same example has.
+
+        Linear in the number of records: ids are indexed once into sets, then
+        each record is checked against a fixed, small set of reference fields.
+        """
         ids = {
             entity: {record["id"] for record in records if "id" in record}
             for entity, records in example["data"].items()
@@ -234,21 +238,16 @@ class TestExamples:
         found = []
         for entity, records in example["data"].items():
             for index, record in enumerate(records):
-                refs = [
-                    (field, record[field], target)
-                    for field, target in cls.ID_REFERENCES.items()
-                    if field in record
-                ]
-                refs += [
-                    (field, value, target)
-                    for field, target in cls.ID_LIST_REFERENCES.items()
-                    for value in record.get(field, [])
-                ]
-                found += [
-                    (entity, index, field, value)
-                    for field, value, target in refs
-                    if value not in ids.get(target, set())
-                ]
+                for field, target in cls.ID_REFERENCES.items():
+                    if field in record and record[field] not in ids.get(target, ()):
+                        found.append((entity, index, field, record[field]))
+                for field, target in cls.ID_LIST_REFERENCES.items():
+                    known = ids.get(target, ())
+                    found += [
+                        (entity, index, field, value)
+                        for value in record.get(field, [])
+                        if value not in known
+                    ]
         return found
 
     @pytest.mark.parametrize("example_name", EXAMPLE_FILES)
