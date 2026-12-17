@@ -1,0 +1,69 @@
+{
+  "title": "nostro_loan_counterparties",
+  "comment": "On-demand nostro balances held with a central bank, a multilateral development bank, and a credit institution.",
+  "data": {
+    "loan": [
+      {
+        "id": "loan_nostro_central_bank_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 1001000,
+        "currency_code": "GBP",
+        "customer_id": "loan_nostro_central_bank_cust",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "nostro",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "id": "loan_nostro_mdb_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "currency_code": "GBP",
+        "customer_id": "loan_nostro_mdb_cust",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "nostro",
+        "accounting_treatment": "amortised_cost"
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "nostro",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 100,
+        "currency_code": "GBP",
+        "customer_id": "financial_institution",
+        "type": "nostro",
+        "on_balance_sheet": true
+      }
+    ],
+    "customer": [
+      {
+        "id": "loan_nostro_central_bank_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_bank"
+      },
+      {
+        "id": "loan_nostro_mdb_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "mdb"
+      },
+      {
+        "date": "2022-04-20T00:00:00+00:00",
+        "id": "financial_institution",
+        "country_code": "GB",
+        "type": "credit_institution"
+      }
+    ]
+  }
+}

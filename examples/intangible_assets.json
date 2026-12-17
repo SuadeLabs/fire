@@ -1,0 +1,34 @@
+{
+  "title": "intangible_assets",
+  "comment": "On-balance-sheet goodwill and other intangible asset accounts.",
+  "data": {
+    "account": [
+      {
+        "id": "goodwill_account",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 750000,
+        "currency_code": "GBP",
+        "ledger_code": "A100200",
+        "on_balance_sheet": true,
+        "purpose": "goodwill",
+        "regulatory_book": "banking_book",
+        "reporting_id": "ASD8811",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "type": "intangible"
+      },
+      {
+        "id": "intangible_account_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 640000,
+        "currency_code": "GBP",
+        "ledger_code": "A100400",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "type": "intangible"
+      }
+    ]
+  }
+}

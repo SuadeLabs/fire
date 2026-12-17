@@ -1,0 +1,32 @@
+{
+  "title": "pnl_negative_goodwill",
+  "comment": "Negative goodwill gain accounts recognised in profit or loss from bargain purchases and goodwill adjustments.",
+  "data": {
+    "account": [
+      {
+        "id": "ngw_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": false,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "income",
+        "purpose": "goodwill"
+      },
+      {
+        "id": "ngw_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "amortisation",
+        "purpose": "goodwill"
+      }
+    ]
+  }
+}

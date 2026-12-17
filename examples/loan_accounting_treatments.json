@@ -1,0 +1,98 @@
+{
+  "title": "loan_accounting_treatments",
+  "comment": "Corporate and retail loans across available-for-sale, mandatorily at fair value through profit or loss, fair value through OCI, and held-for-trading accounting treatments.",
+  "data": {
+    "loan": [
+      {
+        "id": "loan_afs_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 630000,
+        "currency_code": "GBP",
+        "customer_id": "loan_afs_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "accounting_treatment": "available_for_sale"
+      },
+      {
+        "id": "loan_fvm_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_mandatorily",
+        "asset_liability": "asset",
+        "balance": 500000,
+        "currency_code": "GBP",
+        "customer_id": "loan_fvm_customer",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 5.5,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility"
+      },
+      {
+        "id": "loan_fv_oci_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 410000,
+        "currency_code": "GBP",
+        "customer_id": "loan_fv_oci_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "accounting_treatment": "fv_oci"
+      },
+      {
+        "id": "loan_hft_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 430000,
+        "currency_code": "GBP",
+        "customer_id": "loan_hft_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "accounting_treatment": "held_for_trading"
+      }
+    ],
+    "customer": [
+      {
+        "id": "loan_afs_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "loan_fvm_customer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "loan_fv_oci_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "loan_hft_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

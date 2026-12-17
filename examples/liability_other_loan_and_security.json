@@ -1,0 +1,50 @@
+{
+  "title": "liability_other_loan_and_security",
+  "comment": "Unclassified loan and security liabilities without a financial instrument measurement category.",
+  "data": {
+    "loan": [
+      {
+        "id": "liab_oth_loan",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "liability",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "other"
+      }
+    ],
+    "security": [
+      {
+        "id": "liab_oth_sec",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_oth_sec",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "mtm_dirty": 2000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "bond"
+      }
+    ],
+    "customer": [
+      {
+        "id": "cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}

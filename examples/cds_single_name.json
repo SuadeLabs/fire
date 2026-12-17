@@ -1,6 +1,6 @@
 {
   "title": "cds_single_name",
-  "comment": "cds_single_name",
+  "comment": "Five-year single-name credit default swap (CDS) referencing an investment-grade corporate bond under an ISDA master netting agreement.",
   "data": {
     "derivative": [
       {
@@ -9,16 +9,24 @@
         "asset_class": "cr_single",
         "type": "cds",
         "underlying_security_id": "Corp_Jul28",
+        "customer_id": "single_cust",
+        "mna_id": "mna_id",
         "leg_type": "indexed",
         "position": "short",
-        "delta":-1,
-        "currency_code": "USD",
+        "delta": -1,
+        "currency_code": "GBP",
         "notional_amount": 100,
+        "mtm_dirty": 6,
         "trade_date": "2018-07-01T00:00:00Z",
         "start_date": "2018-07-03T00:00:00Z",
         "end_date": "2023-07-03T00:00:00Z",
-        "rate": 0.005,
-        "settlement_type": "cash"
+        "rate": 0.5,
+        "settlement_type": "cash",
+        "regulatory_book": "trading_book",
+        "accounting_treatment": "held_for_trading",
+        "asset_liability": "asset",
+        "on_balance_sheet": true,
+        "country_code": "GB"
       }
     ],
     "security": [
@@ -26,22 +34,41 @@
         "id": "Corp_Jul28",
         "date": "2019-01-01T00:00:00Z",
         "type": "bond",
-        "issuer_id": "us_corp",
+        "issuer_id": "gb_corp",
         "isin_code": "XS1234567890",
-        "currency_code": "USD",
+        "currency_code": "GBP",
         "issue_date": "2018-07-01T00:00:00Z",
         "maturity_date": "2028-07-01T00:00:00Z",
-        "cqs_standardised": 3
+        "cqs_standardised": 3,
+        "purpose": "reference"
       }
     ],
     "issuer": [
       {
-        "id": "us_corp",
+        "id": "gb_corp",
         "date": "2019-01-01T00:00:00Z",
         "type": "corporate",
-        "country_code": "US",
+        "country_code": "GB",
         "snp_lt": "a_plus",
         "moodys_lt": "a1"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2019-01-01T00:00:00Z",
+        "id": "single_cust",
+        "type": "credit_institution",
+        "currency_code": "GBP",
+        "country_code": "GB"
+      }
+    ],
+    "agreement": [
+      {
+        "date": "2019-01-01T00:00:00Z",
+        "id": "mna_id",
+        "type": "isda",
+        "base_currency_code": "GBP",
+        "country_code": "GB"
       }
     ]
   }

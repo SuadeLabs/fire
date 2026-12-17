@@ -1,0 +1,56 @@
+{
+  "title": "pnl_resolution_funds",
+  "comment": "Cash contribution and provision expense accounts for resolution funds and deposit guarantee schemes.",
+  "data": {
+    "account": [
+      {
+        "id": "prov_rf_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "dgs_contribution"
+      },
+      {
+        "id": "prov_rf_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "res_fund_contribution"
+      },
+      {
+        "id": "rf_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "dgs_contribution"
+      },
+      {
+        "id": "rf_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "expense",
+        "purpose": "res_fund_contribution"
+      }
+    ]
+  }
+}

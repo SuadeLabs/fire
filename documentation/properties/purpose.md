@@ -1485,7 +1485,7 @@ Use this enum to refer to funds reserved for the purpose of implementing, from a
 [brrd-liabilities]: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0059#:~:text=Scope%20of%20bail-in%20tool
 [fund-income]: https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-funds-etfs/mutual-funds#:~:text=Dividend%20Payments
 [money-market-income]: https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-5
-[operating-expenses-example]: https://github.com/SuadeLabs/fire/blob/master/examples/firm_operating_expenses.json
+[operating-expenses-example]: https://github.com/SuadeLabs/fire/blob/master/examples/pnl_other_operating.json
 [swap-interest]: https://www.gov.uk/hmrc-internal-manuals/corporate-finance-manual/cfm1107#:~:text=Interest%20rate%20swap
 [ifrs9-fees]: https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2022/issued/part-a/ifrs-9-financial-instruments.pdf?bypass=on
 [retained-earnings-definition]: https://www.law.cornell.edu/wex/retained_earnings

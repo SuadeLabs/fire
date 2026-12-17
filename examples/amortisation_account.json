@@ -1,0 +1,20 @@
+{
+  "title": "amortisation_account",
+  "comment": "Accumulated amortisation account for intangible assets.",
+  "data": {
+    "account": [
+      {
+        "id": "amortisation_account_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 85000,
+        "currency_code": "GBP",
+        "ledger_code": "A100410",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2024-10-06T00:00:00+00:00",
+        "type": "amortisation"
+      }
+    ]
+  }
+}

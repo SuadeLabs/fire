@@ -1,0 +1,43 @@
+{
+  "title": "investment_in_subsidiary",
+  "comment": "Non-trading equity investment in a subsidiary, joint venture, or associate.",
+  "data": {
+    "security": [
+      {
+        "id": "investment_in_subsidiary",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1200000,
+        "currency_code": "GBP",
+        "deal_id": "sub_inv_1",
+        "isin_code": "AB0000005053",
+        "issuer_id": "sub_inv_issuer",
+        "movement": "asset",
+        "mtm_dirty": 1200000,
+        "notional_amount": 1200000,
+        "on_balance_sheet": true,
+        "product_name": "equity",
+        "purpose": "investment",
+        "regulatory_book": "banking_book",
+        "rehypothecation": false,
+        "reporting_id": "honey",
+        "reporting_entity_name": "honey",
+        "start_date": "2025-10-06T00:00:00+00:00",
+        "type": "share",
+        "trade_date": "2025-10-06T00:00:00+00:00"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "sub_inv_issuer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "intra_group": true,
+        "legal_entity_name": "sub_inv_issuer",
+        "name": "sub_inv_issuer",
+        "type": "corporate"
+      }
+    ]
+  }
+}

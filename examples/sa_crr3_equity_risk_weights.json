@@ -1,0 +1,91 @@
+{
+  "title": "sa_crr3_equity_risk_weights",
+  "comment": "Banking-book equity shareholdings in a corporate issuer, a central bank, and a promotional lender.",
+  "data": {
+    "security": [
+      {
+        "id": "e_ord",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "asset",
+        "mtm_dirty": 1000000,
+        "notional_amount": 1000000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "equity",
+        "trade_date": "2024-03-25T00:00:00+00:00",
+        "issuer_id": "i_corp",
+        "isin_code": "GB0000025799"
+      },
+      {
+        "id": "e_cb",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "asset",
+        "mtm_dirty": 1000000,
+        "notional_amount": 1000000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "equity",
+        "trade_date": "2024-03-25T00:00:00+00:00",
+        "issuer_id": "i_cb",
+        "isin_code": "GB0000012167"
+      },
+      {
+        "id": "e_promo",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "asset",
+        "mtm_dirty": 1000000,
+        "notional_amount": 1000000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "equity",
+        "trade_date": "2024-03-25T00:00:00+00:00",
+        "issuer_id": "i_promo",
+        "isin_code": "GB0000063007"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "i_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "i_cb",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_bank"
+      },
+      {
+        "id": "i_promo",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "promotional_lender"
+      }
+    ]
+  }
+}

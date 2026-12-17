@@ -1,0 +1,67 @@
+{
+  "title": "buy_to_let_construct_loans",
+  "comment": "Residential mortgage loans originated for buy-to-let and property construction purposes, secured by residential real estate collateral.",
+  "data": {
+    "loan": [
+      {
+        "date": "2023-08-02T00:00:00Z",
+        "id": "123456",
+        "accounting_treatment": "amortised_cost",
+        "administration": "principal",
+        "asset_liability": "asset",
+        "balance": 100000,
+        "base_rate": "UKBRBASE",
+        "currency_code": "GBP",
+        "customer_id": "111111",
+        "end_date": "2043-06-30T00:00:00Z",
+        "first_payment_date": "2023-07-31T00:00:00Z",
+        "interest_repayment_frequency": "monthly",
+        "last_payment_date": "2043-06-01T00:00:00Z",
+        "limit_amount": 215000,
+        "movement": "other",
+        "next_payment_date": "2023-08-28T00:00:00Z",
+        "next_repricing_date": "2023-08-31T00:00:00Z",
+        "notional_amount": 85000,
+        "on_balance_sheet": true,
+        "originator_type": "mortgage_lender",
+        "provision_amount": 0,
+        "provision_type": "none",
+        "purpose": "buy_to_let_construct",
+        "rate": 7.19,
+        "regulated": true,
+        "repayment_frequency": "monthly",
+        "repayment_type": "interest_only",
+        "risk_country_code": "GB",
+        "risk_weight_std": 0.35,
+        "secured": true,
+        "start_date": "2023-06-01T00:00:00Z",
+        "status": "actual",
+        "type": "mortgage"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2023-08-02T00:00:00Z",
+        "id": "111111",
+        "count": 2,
+        "country_code": "GB",
+        "risk_country_code": "GB",
+        "sic_code": 0,
+        "type": "natural_person"
+      }
+    ],
+    "collateral": [
+      {
+        "date": "2023-08-02T00:00:00Z",
+        "id": "22222",
+        "loan_ids": [
+          "123456"
+        ],
+        "type": "residential_property",
+        "value": 750000,
+        "value_date": "2023-04-28T00:00:00Z",
+        "currency_code": "GBP"
+      }
+    ]
+  }
+}

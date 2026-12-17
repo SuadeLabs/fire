@@ -1,0 +1,49 @@
+{
+  "title": "collateralised_loans",
+  "comment": "Residential house-purchase mortgage loan to a natural person secured by residential property collateral.",
+  "data": {
+    "loan": [
+      {
+        "date": "2023-05-15T00:00:00+00:00",
+        "id": "123567",
+        "accrued_interest_balance": 0,
+        "asset_liability": "asset",
+        "balance": 300000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "12345",
+        "end_date": "2043-05-15T00:00:00+00:00",
+        "interest_repayment_frequency": "monthly",
+        "on_balance_sheet": true,
+        "purpose": "house_purchase",
+        "rate": 4.5,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "start_date": "2023-05-15T00:00:00+00:00",
+        "type": "mortgage",
+        "risk_weight_std": 0.2
+      }
+    ],
+    "customer": [
+      {
+        "date": "2023-05-15T00:00:00+00:00",
+        "id": "12345",
+        "country_code": "GB",
+        "type": "natural_person"
+      }
+    ],
+    "collateral": [
+      {
+        "date": "2023-05-15T00:00:00+00:00",
+        "id": "67890",
+        "loan_ids": [
+          "123567"
+        ],
+        "type": "residential_property",
+        "value": 300000,
+        "value_date": "2023-05-15T00:00:00+00:00",
+        "currency_code": "GBP"
+      }
+    ]
+  }
+}

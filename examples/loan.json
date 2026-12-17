@@ -1,0 +1,37 @@
+{
+  "title": "loan",
+  "comment": "Variable-rate quarterly amortising buy-to-let credit facility to a natural person.",
+  "data": {
+    "loan": [
+      {
+        "date": "2022-06-30T00:00:00+00:00",
+        "id": "17660102",
+        "accrued_interest_balance": 105645,
+        "asset_liability": "asset",
+        "balance": 24705645,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "17660",
+        "end_date": "2026-02-26T00:00:00+00:00",
+        "interest_repayment_frequency": "quarterly",
+        "on_balance_sheet": true,
+        "purpose": "buy_to_let",
+        "rate": 4.5,
+        "rate_type": "variable",
+        "repayment_frequency": "quarterly",
+        "start_date": "2021-02-26T00:00:00+00:00",
+        "trade_date": "2021-02-26T00:00:00+00:00",
+        "type": "credit_facility"
+      }
+    ],
+    "customer": [
+      {
+        "date": "2022-06-30T00:00:00+00:00",
+        "id": "17660",
+        "country_code": "GB",
+        "parent_id": "16472",
+        "type": "natural_person"
+      }
+    ]
+  }
+}

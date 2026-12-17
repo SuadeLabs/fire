@@ -1,0 +1,214 @@
+{
+  "title": "sa_credit_protection_financial_collateral",
+  "comment": "Corporate and retail loans secured by pledged cash and government/corporate debt securities eligible as funded financial collateral.",
+  "data": {
+    "loan": [
+      {
+        "id": "lc_cash",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 1000000,
+        "on_balance_sheet": true,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "commercial",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000
+      },
+      {
+        "id": "lc_govt",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_corp",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 1000000,
+        "on_balance_sheet": true,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "commercial",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000
+      },
+      {
+        "id": "lc_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "amortised_cost",
+        "asset_liability": "asset",
+        "balance": 1000000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "customer_id": "c_np",
+        "end_date": "2030-05-15T00:00:00+00:00",
+        "limit_amount": 1000000,
+        "on_balance_sheet": true,
+        "purpose": "other",
+        "rate": 8.0,
+        "rate_type": "variable",
+        "repayment_frequency": "monthly",
+        "repayment_type": "combined",
+        "risk_country_code": "GB",
+        "start_date": "2025-05-15T00:00:00+00:00",
+        "status": "actual",
+        "trade_date": "2025-05-15T00:00:00+00:00",
+        "type": "personal",
+        "regulatory_book": "banking_book",
+        "provision_amount": 1000
+      }
+    ],
+    "customer": [
+      {
+        "id": "c_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "c_np",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "natural_person"
+      }
+    ],
+    "security": [
+      {
+        "id": "pl_cash",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "liability",
+        "balance": 400000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "cash",
+        "mtm_dirty": 400000,
+        "notional_amount": 0,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "cash",
+        "trade_date": "2024-03-25T00:00:00+00:00"
+      },
+      {
+        "id": "pl_govt",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 600000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "asset",
+        "mtm_dirty": 600000,
+        "notional_amount": 600000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "bond",
+        "trade_date": "2024-03-25T00:00:00+00:00",
+        "issuer_id": "i_govt",
+        "isin_code": "GB0000000101"
+      },
+      {
+        "id": "pl_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_oci",
+        "asset_liability": "asset",
+        "balance": 500000,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "end_date": "2030-03-25T00:00:00+00:00",
+        "movement": "asset",
+        "mtm_dirty": 500000,
+        "notional_amount": 500000,
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "risk_country_code": "GB",
+        "start_date": "2024-03-25T00:00:00+00:00",
+        "type": "bond",
+        "trade_date": "2024-03-25T00:00:00+00:00",
+        "issuer_id": "i_corp",
+        "isin_code": "GB0000000102"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "i_govt",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_govt",
+        "cqs_standardised": 1
+      },
+      {
+        "id": "i_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate",
+        "cqs_standardised": 1
+      }
+    ],
+    "collateral": [
+      {
+        "id": "col_lc_cash",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "lc_cash"
+        ],
+        "type": "security",
+        "security_id": "pl_cash",
+        "value": 400000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "col_lc_govt",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "lc_govt"
+        ],
+        "type": "security",
+        "security_id": "pl_govt",
+        "value": 400000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      },
+      {
+        "id": "col_lc_corp",
+        "date": "2025-10-06T00:00:00+00:00",
+        "loan_ids": [
+          "lc_corp"
+        ],
+        "type": "security",
+        "security_id": "pl_corp",
+        "value": 400000,
+        "value_date": "2025-10-06T00:00:00+00:00",
+        "currency_code": "GBP"
+      }
+    ]
+  }
+}

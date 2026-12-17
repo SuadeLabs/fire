@@ -1,0 +1,25 @@
+{
+  "title": "admin_expenses",
+  "comment": "Recurring monthly administrative expense account.",
+  "data": {
+    "account": [
+      {
+        "accrued_interest": 0,
+        "id": "admin_expenses",
+        "asset_liability": "liability",
+        "balance": 7887033,
+        "country_code": "GB",
+        "currency_code": "GBP",
+        "date": "2021-06-30T00:00:00+00:00",
+        "end_date": "2021-08-31T00:00:00+00:00",
+        "interest_repayment_frequency": "monthly",
+        "next_payment_date": "2021-07-15T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "purpose": "admin",
+        "risk_country_code": "GB",
+        "status": "cancelled_payout_agreed",
+        "type": "expense"
+      }
+    ]
+  }
+}

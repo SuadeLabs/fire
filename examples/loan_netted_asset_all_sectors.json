@@ -1,0 +1,215 @@
+{
+  "title": "loan_netted_asset_all_sectors",
+  "comment": "Loans designated at fair value through profit or loss under right-of-set-off netting agreements across customer sectors.",
+  "data": {
+    "customer": [
+      {
+        "id": "loan_netted_asset_all_sectors_central_bank_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_bank"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_general_government_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "central_govt"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_credit_institution_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "credit_institution"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_mdb_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "mdb"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_financial_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "insurer"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_corporate_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_household_cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "individual"
+      }
+    ],
+    "loan": [
+      {
+        "id": "loan_netted_asset_all_sectors_central_bank",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_central_bank_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_central_bank_rtso"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_general_government",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 2000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_general_government_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_general_government_rtso"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_credit_institution",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_credit_institution_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_credit_institution_rtso"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_mdb",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_mdb_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_mdb_rtso"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_financial",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 16000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_financial_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_financial_rtso"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_corporate",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 32000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_corporate_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_corporate_rtso"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_household",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_thru_pnl",
+        "asset_liability": "asset",
+        "balance": 64000,
+        "currency_code": "GBP",
+        "customer_id": "loan_netted_asset_all_sectors_household_cust",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "on_balance_sheet": true,
+        "rate": 4.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "credit_facility",
+        "mna_id": "loan_netted_asset_all_sectors_household_rtso"
+      }
+    ],
+    "agreement": [
+      {
+        "id": "loan_netted_asset_all_sectors_central_bank_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_general_government_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_credit_institution_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_mdb_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_financial_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_corporate_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      },
+      {
+        "id": "loan_netted_asset_all_sectors_household_rtso",
+        "date": "2025-10-06T00:00:00+00:00",
+        "type": "right_to_set_off",
+        "country_code": "GB"
+      }
+    ]
+  }
+}

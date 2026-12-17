@@ -1,0 +1,33 @@
+{
+  "title": "tax_accounts",
+  "comment": "On-balance-sheet current tax asset and current tax liability accounts.",
+  "data": {
+    "account": [
+      {
+        "id": "current_tax_asset_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "asset",
+        "balance": 210000,
+        "currency_code": "GBP",
+        "ledger_code": "A100500",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-04-06T00:00:00+00:00",
+        "type": "non_deferred",
+        "purpose": "tax"
+      },
+      {
+        "id": "liab_tax_current",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "non_deferred",
+        "purpose": "tax"
+      }
+    ]
+  }
+}

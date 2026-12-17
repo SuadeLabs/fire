@@ -1,0 +1,78 @@
+{
+  "title": "debt_security_accounting_treatments",
+  "comment": "Corporate bonds held as assets measured mandatorily at fair value through profit or loss and as available-for-sale.",
+  "data": {
+    "security": [
+      {
+        "id": "debt_security_fv_mandatorily",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "fv_mandatorily",
+        "asset_liability": "asset",
+        "balance": 400000,
+        "currency_code": "EUR",
+        "deal_id": "debt_fvm_1",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "isin_code": "AB0000007321",
+        "issuer_id": "debt_fvm_issuer",
+        "movement": "asset",
+        "mtm_dirty": 402857,
+        "notional_amount": 400000,
+        "on_balance_sheet": true,
+        "product_name": "bond",
+        "rate": 0.875,
+        "regulatory_book": "banking_book",
+        "rehypothecation": false,
+        "reporting_id": "honey",
+        "reporting_entity_name": "honey",
+        "start_date": "2020-10-06T00:00:00+00:00",
+        "type": "bond",
+        "trade_date": "2025-10-06T00:00:00+00:00"
+      },
+      {
+        "id": "security_afs_1",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "available_for_sale",
+        "asset_liability": "asset",
+        "balance": 640000,
+        "currency_code": "EUR",
+        "deal_id": "security_afs_1",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "isin_code": "AB0000007322",
+        "issuer_id": "security_afs_issuer",
+        "movement": "asset",
+        "mtm_dirty": 640000,
+        "notional_amount": 640000,
+        "on_balance_sheet": true,
+        "product_name": "bond",
+        "rate": 0.875,
+        "regulatory_book": "banking_book",
+        "rehypothecation": false,
+        "reporting_id": "honey",
+        "reporting_entity_name": "honey",
+        "start_date": "2020-10-06T00:00:00+00:00",
+        "type": "bond",
+        "trade_date": "2025-10-06T00:00:00+00:00"
+      }
+    ],
+    "issuer": [
+      {
+        "id": "debt_fvm_issuer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "US",
+        "intra_group": false,
+        "legal_entity_name": "debt_fvm_issuer",
+        "name": "debt_fvm_issuer",
+        "type": "corporate"
+      },
+      {
+        "id": "security_afs_issuer",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "US",
+        "intra_group": false,
+        "legal_entity_name": "security_afs_issuer",
+        "name": "security_afs_issuer",
+        "type": "corporate"
+      }
+    ]
+  }
+}

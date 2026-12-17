@@ -1,0 +1,68 @@
+{
+  "title": "provisions_accounts",
+  "comment": "Balance-sheet and profit-and-loss provision accounts covering loan commitments, employee benefits, restructuring, and other obligations.",
+  "data": {
+    "account": [
+      {
+        "id": "liab_prov_commitments",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 64000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "commitments"
+      },
+      {
+        "id": "liab_prov_employee",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 4000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "employee"
+      },
+      {
+        "id": "liab_prov_other_expenditure",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 128000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "other_expenditure"
+      },
+      {
+        "id": "liab_prov_restructuring",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "liability",
+        "balance": 8000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "restructuring"
+      },
+      {
+        "id": "prov_cm_0",
+        "date": "2025-10-06T00:00:00+00:00",
+        "asset_liability": "pnl",
+        "balance": 1000,
+        "currency_code": "GBP",
+        "on_balance_sheet": true,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "type": "provision",
+        "purpose": "commitments"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "title": "liability_derivatives",
+  "comment": "Derivative liabilities held for trading and designated as hedging instruments.",
+  "data": {
+    "derivative": [
+      {
+        "id": "liab_hedge_deriv",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_hedge",
+        "asset_class": "ir",
+        "asset_liability": "liability",
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_hedge_deriv",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "leg_type": "fixed",
+        "mtm_dirty": -300000,
+        "notional_amount": 10000000,
+        "on_balance_sheet": true,
+        "position": "short",
+        "rate": 1.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "vanilla_swap"
+      },
+      {
+        "id": "liab_hft_deriv",
+        "date": "2025-10-06T00:00:00+00:00",
+        "accounting_treatment": "held_for_trading",
+        "asset_class": "ir",
+        "asset_liability": "liability",
+        "currency_code": "GBP",
+        "customer_id": "cust",
+        "deal_id": "liab_hft_deriv",
+        "end_date": "2030-10-06T00:00:00+00:00",
+        "leg_type": "fixed",
+        "mtm_dirty": -400000,
+        "notional_amount": 10000000,
+        "on_balance_sheet": true,
+        "position": "short",
+        "rate": 1.0,
+        "regulatory_book": "banking_book",
+        "start_date": "2025-01-06T00:00:00+00:00",
+        "trade_date": "2025-01-06T00:00:00+00:00",
+        "type": "vanilla_swap"
+      }
+    ],
+    "customer": [
+      {
+        "id": "cust",
+        "date": "2025-10-06T00:00:00+00:00",
+        "country_code": "GB",
+        "type": "corporate"
+      }
+    ]
+  }
+}
