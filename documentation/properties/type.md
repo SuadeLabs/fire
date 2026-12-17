@@ -168,7 +168,7 @@ From the [US FDIC Regulatory Capital Rules](https://www.fdic.gov/regulations/law
 
 ### ccp_credit_inst
 
-A central counterparty as defined in EMIR Art 2(1) that is also a credit institution as defined in CRR Art 4(1)(1), but is not a qualifying CCP under CRR Art 4(1)(88).
+A central counterparty as defined in Article 2(1) of [EMIR][emir] that is also a credit institution as defined in Article 4(1)(1) of the [CRR][crr], but is not a qualifying CCP under Article 4(1)(88) of the CRR.
 
 ### qccp
 
@@ -176,9 +176,19 @@ Article 4 (88) of the [CRR][crr]:
 
 > Qualifying central counterparty (QCCP) means a central counterparty that has been either authorised in accordance with Article 14 of Regulation (EU) No 648/2012 or recognised in accordance with Article 25 of that Regulation
 
-### qccp_credit_institution
+### qccp_credit_inst
 
-A qualifying central counterparty as defined in CRR Art 4(1)(88), i.e. authorised under EMIR Art 14 or recognised under EMIR Art 25, that is also a credit institution as defined in CRR Art 4(1)(1).
+A qualifying central counterparty as defined in Article 4(1)(88) of the [CRR][crr], i.e. authorised under Article 14 or recognised under Article 25 of [EMIR][emir], that is also a credit institution as defined in Article 4(1)(1) of the CRR.
+
+#### Choosing between the CCP values
+
+Use **ccp** and **qccp** for central counterparties that are not credit institutions. Use **ccp_credit_inst** or **qccp_credit_inst** when the central counterparty is also a credit institution under Article 4(1)(1) of the CRR. For an entity in the EU, inclusion in the ECB's list of monetary financial institutions (MFIs) is common evidence of this; outside the EU, a full or restricted banking licence.
+
+The split matters because regulatory frameworks classify central counterparties differently:
+
+- **FINREP**: Annex V, Part 1, paragraph 42 of the [ITS on supervisory reporting][its-reporting] defines credit institutions by reference to Article 4(1)(1) of the CRR and classifies clearing houses as other financial corporations. [EBA Q&A 2025_7316][eba-qa-2025-7316] confirms that a qualifying CCP meeting the credit institution definition is reported as a credit institution. As the definition does not depend on qualifying status, **ccp** and **qccp** fall under other financial corporations, while **ccp_credit_inst** and **qccp_credit_inst** fall under credit institutions.
+- **Monetary and financial statistics**: central counterparties are generally classified as other financial intermediaries, while those that are credit institutions are classified as MFIs.
+- **Standardised approach to credit risk**: Article 107(2) of the [CRR][crr] classifies exposures to central counterparties by qualifying status, not by credit institution status. Exposures other than trade exposures and default fund contributions are treated as exposures to an institution for a qualifying CCP (**qccp**, **qccp_credit_inst**) and as exposures to a corporate for a non-qualifying CCP (**ccp**, **ccp_credit_inst**). Trade exposures and default fund contributions follow Part Three, Title II, Chapter 6, Section 9 of the CRR for all four values.
 
 ### financial
 
@@ -2276,6 +2286,8 @@ Loans in the segment that were charged-off due to bankruptcy during the reportin
 [crr]: http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32013R0575
 [card-fees]: http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=uriserv%3AOJ.L_.2015.123.01.0001.01.ENG
 [emir]: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32012R0648
+[its-reporting]: https://eur-lex.europa.eu/eli/reg_impl/2021/451/oj
+[eba-qa-2025-7316]: https://www.eba.europa.eu/single-rule-book-qa/qna/view/publicId/2025_7316
 [lcr]: http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32015R0061
 [mlar]: http://www.bankofengland.co.uk/pra/documents/regulatorydata/mlar/sup_chapter16_annex19bg_20120401.pdf
 [sftr]: http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015R2365
