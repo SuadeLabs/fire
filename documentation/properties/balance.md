@@ -40,10 +40,10 @@ A loan of 100,000.00 has an arrangement fee of 999.00 that is added to the loan.
 | Attribute | Value | Calculation |
 |---|---|---|
 | **balance** | 10134900 | 100,000.00 + 999.00 + 350.00 |
-| **accrued_interest_balance** | 35000 | already included in the balance |
-| **impairment_amount** | 50000 | not deducted from the balance |
+| **accrued_interest_balance** | 350.00 | already included in the balance |
+| **impairment_amount** | 500.00 | not deducted from the balance |
 
-If the borrower instead owes the 999.00 fee separately, the **balance** is 10035000 and **fees** is 99900.
+If the borrower instead owes the 999.00 fee separately, the **balance** is 100,350.00 and **fees** is 999.00.
 
 This is a *monetary type* and as [it is impossible to squeeze infinitely many Real numbers into a finite number of bits][floats], we represent monetary types as integer numbers of cents/pence to reduce potential rounding errors. So $10.35 becomes 1035.
 Don't forget to divide by 100 (or the relevant minor unit denomination) when presenting information to a user. The relevant minor unit denomination should be determined from the currency's corresponding ['E'][E] value.
