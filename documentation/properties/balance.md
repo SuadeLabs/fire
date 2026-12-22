@@ -24,7 +24,6 @@ For the account, loan and security schemas:
 |---|---|---|
 | Principal outstanding | Yes | |
 | Accrued interest | Yes | [**accrued_interest_balance**][aib] (loan) or [**accrued_interest**][ai] (account, security) |
-| Interest that is due but unpaid | Yes | |
 | Fees added to the principal (capitalised) | Yes | |
 | Fees charged separately and not yet paid | No | [**fees**][fees] |
 | Deferred fees | No | [**deferred_fees**][df] (loan) |
