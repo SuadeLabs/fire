@@ -81,7 +81,7 @@
       "$ref": "https://raw.githubusercontent.com/SuadeLabs/fire/master/schemas/common.json#/asset_liability"
     },
     "balance": {
-      "description": "The contractual balance on the date and in the currency given. Monetary type represented as a naturally positive integer number of cents/pence.",
+      "description": "The contractual balance, including accrued interest, on the date and in the currency given. Monetary type represented as a naturally positive integer number of cents/pence.",
       "type": "integer",
       "monetary": true
     },

@@ -12,5 +12,7 @@ schemas:    [account, loan, security]
 
 Used to represent the portion of the loan which has been written off, separate to any portion that may remain impaired or unimpaired.
 
+Amounts written off are not part of the [**balance**](https://github.com/suadelabs/fire/blob/master/documentation/properties/balance.md), which is reported net of write-offs.
+
 See (https://www.ifrs.org/content/dam/ifrs/publications/pdf-standards/english/2022/issued/part-a/ifrs-9-financial-instruments.pdf?bypass=on)
 
