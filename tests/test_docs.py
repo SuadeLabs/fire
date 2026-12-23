@@ -132,7 +132,6 @@ class TestDocs(unittest.TestCase):
                             print(f"'{m[4:]}' not a {attr}")
                         # assert m[4:] in all_enums[attr], f"'{m[4:]}' invalid enum value for {attr}"
 
-
     @pytest.mark.skipif(LOCAL, reason="Too long to run locally")
     def test_urls_in_docs(self):
         async def async_requests(urls):
