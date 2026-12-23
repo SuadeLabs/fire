@@ -340,13 +340,13 @@ Credit institution is defined in Article 4 of [CRR][crr]:
 
 ### dsib
 
-D-SIB: Domestic Systemically Important Banks whose distress or failure have the potential to cause considerable disruption to the domestic financial system and the wider economy. 
-For the Canadian jurisdiction, D-SIBs are federally regulated banks designated by OSFI, and face higher capital requirements to mitigate the risks posed to the domestic stability. 
+D-SIB: Domestic Systemically Important Banks whose distress or failure have the potential to cause considerable disruption to the domestic financial system and the wider economy.
+For the Canadian jurisdiction, D-SIBs are federally regulated banks designated by OSFI, and face higher capital requirements to mitigate the risks posed to the domestic stability.
 Reference: https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/systemically-important-banks
 
 ### dsifi
 
-D-SIFI: Domestic Systemically Important Financial Institution are provincially regulated deposit-taking institution, that a Canadian provincial regulator has designated as critical to the stability of the financial system. 
+D-SIFI: Domestic Systemically Important Financial Institution are provincially regulated deposit-taking institution, that a Canadian provincial regulator has designated as critical to the stability of the financial system.
 Unlike D-SIBs, there is no centralised list for D-SIFIs. Designations are communicated through provincial public notices or supervisory frameworks.
 
 ### national_bank
@@ -733,10 +733,8 @@ A **charge_card** is a type of credit card that requires the owner to pay the st
 
 **corporate_card** is an employer-sponsored credit card for use by a company's employee. The employee is liable to repay the balance in full and the employer is not ultimately responsible for the repayment of credit losses.
 
-### credit_facility, multiccy_facility
-
+### credit_facility
 From Annex I of the [CRR][crr], credit facilities are:
-
 > agreements to lend, purchase securities, provide guarantees or acceptance facilities
 
 ### heloc
@@ -1069,7 +1067,10 @@ From the [European system of national and regional accounts][2013-549]
 
 > bonds, which may, at the option of the holder, be converted into the equity of the issuer, at which point they are classified as shares;
 
-### emtn, mtn
+### mtn
+Medium-term note
+
+### emtn
 A Euro medium-term note is a medium-term (less than 5 years), flexible debt instrument that is traded and issued outside of the US and Canada. A medium-term note is the same but is traded in the US and Canada.
 
 ### commercial_paper
@@ -1088,8 +1089,11 @@ A central bank funding or liquidity facility through which an eligible instituti
 
 Structure notes shall comprise contracts with embedded derivatives that are not covered bonds, asset backed securities, or classified as convertible compound financial instruments. They are a type of fixed-term investment where the amount you earn depends on the performance of a specific market (such as the FTSE 100) or specific assets (such as shares in individual companies).(https://www.fca.org.uk/consumers/structured-products)
 
-### spv_mortgages, spv_other
-A special purpose vehicle is a separate legal entity created to fulfil a certain purpose for the parent.
+### spv_mortgages
+A special purpose vehicle containing mortgages as underlying collateral assets
+
+### spv_other
+<!-- needs definition -->
 
 ### ars
 An auction rate security (ARS) is a long term security with a variable interest rate that is periodically reset through an auction process.
@@ -1284,6 +1288,9 @@ Securitisation transaction (see https://eur-lex.europa.eu/legal-content/EN/TXT/?
 Securitisation transaction where at least one of the securitised exposures is a securitisation position (sub-type of securitisation)
 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02017R2402-20210409#art_8:~:text=(4)%C2%A0,%E2%80%98resecuritisation
 
+### share
+A share of equity issued by a company (stock)
+
 ### share_agg
 A FIRE grouping representing multiple shares or share positions in one security record, rather than an individual share position. See the collateral-swap example in [**sft_type**][sft-type-example], which uses this type for a portfolio of shares.
 
@@ -1400,34 +1407,28 @@ A credit card is then defined in Article 2 (34) and (5) as:
 
 A finance lease is an arrangement under which one person (the lessor) provides the money to buy an asset which is used by another (the lessee) in return for an interest charge. A lease liability, in this case, is the present value of the future obligations under the lease agreement. (see Loan - financial_lease above)
 
-### current (checking, demand)
-
+### current
+(e.g. checking or demand accounts)
 Any transactional account.
 
 ### current_io
-
 A current account that is offered and only accessible via the internet.
 
 ### bonds
-
 Any account containing notes, bonds or other securities instruments.
 
 ### loans_and_advances
-
 An account which holds **loans and advances**
 
 ### other_financial_liab
-
 An account which holds **other financial liabilities**
 
 ### retail_bonds
-
 As referenced in the [LCR][lcr] Regulation Article 28 (6) as any account:
 
 > containing notes, bonds and other securities issued which are sold exclusively in the retail market and held in a retail account. Limitations shall be placed such that those instruments cannot be bought and held by parties other than retail customers.
 
 ### internet_only
-
 An internet-only account is one that is offered and only accessible via the internet. The [FCA][fca-internet] defines the internet in their handbook as:
 
 > a unique medium for communicating financial promotions as it provides easy access to a very wide audience. At the same time, it provides very little control over who is able to access the financial promotion.
@@ -1435,35 +1436,27 @@ An internet-only account is one that is offered and only accessible via the inte
 The distinction here linked to financial promotions suggests that internet-only accounts are sold and managed through a higher risk channel and therefore should be regulated spearately to other accounts.
 
 ### isa
-
 An ISA is an individual savings account which is a scheme of investment satisfying the conditions prescribed in the UK's [ISA Regulations][uk-isa].
 
 ### isa_io
-
 An isa account that is offered and only accessible via the internet.
 
 ### isa_time_deposit
-
 An [**isa**][uk-isa] which is also a **time_deposit** account.
 
 ### isa_time_deposit_io
-
 An isa time deposit account that is offered and only accessible via the internet.
 
 ### isa_current
-
 An [**isa**][uk-isa] current account.
 
 ### isa_current_io
-
 An [**isa**][uk-isa] current account that is offered and only accessible via the internet.
 
 ### ira
-
 A trust created or organized in the United States for the exclusive benefit of an individual or his beneficiaries. See [US Code Title 26, S.408][ira]
 
 ### money_market
-
 A money market account is an interest-bearing account that typically pays a higher interest rate than a savings account, and which provides the account holder with limited check-writing ability.
 
 Money market accounts are accounts where the customer's money has been invested in the "money markets" either directly in money market instruments or money market funds which are described in the [2013 Proposal for the Regulation of Money Market Funds][mmf-prpposal] as providing a key component of corporate banking:
@@ -1472,8 +1465,7 @@ Money market accounts are accounts where the customer's money has been invested 
 
 Money market deposits are mentioned in association with definitions of cash in that they represent _claims for the repayment of money_.
 
-### vostro (loro)
-
+### vostro
 Nostro and vostro (loro) accounts are used in the context of correspondent banking operations which are described in [ECB guidelines on monetary policy instruments][ecb-guidelines] from 2003:
 
 > Correspondent banking: an arrangement under which one credit institution provides payment and other services to another credit institution. Payments through correspondents are often executed through reciprocal accounts (nostro and loro accounts) to which standing credit lines may be attached. Correspondent banking services are primarily provided across international boundaries but are also known as agency relationships in some domestic contexts.

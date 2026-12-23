@@ -28,11 +28,11 @@ The **purpose** property describes the reason behind the creation or usage of th
 ├── critical_service
 ├── credit_risk
 ├── dealing_revenue
-│   ├── dealing_rev_cr 
-│   ├── dealing_rev_dbt_issue   
-│   └── dealing_rev_debt  
+│   ├── dealing_rev_cr
+│   ├── dealing_rev_dbt_issue
+│   └── dealing_rev_debt
 │   │   └── dealing_rev_debt_recl
-│   ├── dealing_rev_deposits  
+│   ├── dealing_rev_deposits
 │   ├── dealing_rev_non_fin
 │   │   └── deal_rev_non_fi_intang
 │   │   └── deal_rev_non_fi_other
@@ -61,7 +61,7 @@ The **purpose** property describes the reason behind the creation or usage of th
 │   ├── dealing_rev_loan
 │   │   └── dealing_rev_loan_recl
 │   ├── dealing_rev_oth_finan
-│   └── dealing_rev_short    
+│   └── dealing_rev_short
 ├── defined_benefit
 ├── deposit
 │   └── third_party_interest
@@ -231,7 +231,7 @@ The **purpose** property describes the reason behind the creation or usage of th
 │   ├── fut_prof_temp_diff
 │   ├── nol_carryback
 │   ├── not_fut_prof
-│   │   ├── not_fut_prof_goodwill   
+│   │   ├── not_fut_prof_goodwill
 │   │   └── not_fut_prof_intang
 │   ├── oth_tax_excl_temp_diff
 │   └── reclass_tax
@@ -336,7 +336,7 @@ IAS 40.5 defines **investment property** as:
 (b) sale in the ordinary course of business.
 
 ### cost_invest_prop
-Investment property carried at original purchase price using cost model(IAS 16.30) 
+Investment property carried at original purchase price using cost model(IAS 16.30)
 
 ### fv_invest_prop
 Investment property Carried at fair value (market value) at each reporting date.
@@ -354,7 +354,7 @@ Investment property lease Carried at fair value (market value) at each reporting
 This represents an immovable property leased to or from the reporting entity included on the balance sheet but which is not owned outright.
 
 ### cost_prop_lease
-property carried at original purchase price using cost model(IAS 16.30) 
+property carried at original purchase price using cost model(IAS 16.30)
 
 ### reval_prop_lease
 Property lease carried at revalued amount (IAS 16.31)
@@ -366,7 +366,7 @@ IAS 40.5 defines **owner occupied property** as:
 For example, for the reporting of Notice MAS 610/1003, **owner occupied property** includes bank premises.
 
 ### cost_own_prop
-owner occupied property carried at original purchase price using cost model(IAS 16.30) 
+owner occupied property carried at original purchase price using cost model(IAS 16.30)
 
 ### reval_own_prop
 owner occupied property carried at revalued amount (IAS 16.31)
@@ -378,7 +378,7 @@ This refers to other **immovable property** not included in investment property 
 Present value of future spread income subject to prepayment risk, such as non-credit enhancing interest-only strips and deferred mortgage placement fees receivable.  Required for BCAR risk weight and reporting.
 
 ### real_estate
-Real estate expenses’ shall mean expenses for repairs and maintenance that do not improve the use or prolong the useful life of the real estate, as well as utility expenses (water, electricity and heating). 
+Real estate expenses’ shall mean expenses for repairs and maintenance that do not improve the use or prolong the useful life of the real estate, as well as utility expenses (water, electricity and heating).
 
 ### rec_unidentified_cpty
 Corporate and retail receivables with unidentified counterparties.  Required for BCAR risk weight and reporting.
@@ -420,10 +420,10 @@ For example, in the EBA's FINREP F.1.3 report, the effective portion of the vari
 **Cash flow hedge reclass** describes an account that is the same as the standard cash flow hedge account, but one in which the profit and loss arising from the cashflow hedge is to be reclassified. It can be taken to equity, transferred to carry amount of hedged items or other reclassifications of the profit and losses.
 
 ### not_fut_prof_goodwill
-**Deferred tax liabilities for goodwill not reliant on future profitability** This is for any deferred tax liabilities related to goodwill, which is not reliant on the institutions future profitability. 
+**Deferred tax liabilities for goodwill not reliant on future profitability** This is for any deferred tax liabilities related to goodwill, which is not reliant on the institutions future profitability.
 
 ### not_fut_prof_intang
-**Deferred tax liabilities for intangibles not reliant on future profitability** This is for any deferred tax liaiblities related to intangibles, which is not reliant on the institutions future profitability. 
+**Deferred tax liabilities for intangibles not reliant on future profitability** This is for any deferred tax liaiblities related to intangibles, which is not reliant on the institutions future profitability.
 
 ### fv_hedge
 IFRS 9.6.5.2 defines a **fair value hedge** as follows:
@@ -684,7 +684,7 @@ Describes an account that holds the amount of dividends received from **money ma
 This is an asset that lacks physical substance such as a patent, brand, trademark, or copyright
 
 ### cost_intangible
-intangible assets carried at original purchase price using cost model (IAS 16.30) 
+intangible assets carried at original purchase price using cost model (IAS 16.30)
 
 ### reval_intangible
 intangibe assets carried at revalued amount (IAS 16.31)
@@ -693,7 +693,7 @@ intangibe assets carried at revalued amount (IAS 16.31)
 This is a lease related to an intangible asset.
 
 ### cost_intangible_lease
-intangible leases carried at original purchase price using cost model (IAS 16.30) 
+intangible leases carried at original purchase price using cost model (IAS 16.30)
 
 ### reval_intangible_lease
 intangible leases carrieed at revalued amount (IAS 16.31)
@@ -788,10 +788,10 @@ IAS 16(31) **Revaluation model**: after recognition, an asset whose fair value c
 Additional hardware used whilst connected to a computer e.g. printer, keyboard etc.
 
 ### cost_computer_periph
-Computer peripheral carried at original purchase price using cost model (IAS 16.30) 
+Computer peripheral carried at original purchase price using cost model (IAS 16.30)
 
 ### reval_computer_periph
-Computer peripheral Carried at revalued amount (IAS 16.31) 
+Computer peripheral Carried at revalued amount (IAS 16.31)
 
 ### furniture
 Fixed tangible assets used to furnish an office.
@@ -800,13 +800,13 @@ Fixed tangible assets used to furnish an office.
 Carried at original purchase price using cost model (IAS 16.30)
 
 ### reval_furniture
-Furniture carried at revalued amount (IAS 16.31) 
+Furniture carried at revalued amount (IAS 16.31)
 
 ### land
 A solid surface of the earth, or an area, not covered by water which is designated for a specific purpose or otherwise.
 
 ### cost_land
-Land 
+Land
 
 ### reval_land
 Land carried at revalued amount (IAS 16.31)
@@ -847,11 +847,11 @@ Describes an account representing the amount of **rent** to be paid or received 
 ### annual_bonus_accruals
 Describes an account representing the part of staff expenses corresponding to the **annual_bonus_accruals** paid by the reporting entity.
 
-### computer_and_it_costs
-Describes an account representing the part of operating expenses corresponding to the **computer_and_it_costs** paid by the reporting entity.
+### computer_and_it_cost
+Describes an account representing the part of operating expenses corresponding to the **computer_and_it_cost** paid by the reporting entity.
 
 ### it_outsourcing
-Describes an account representing the part of operating expenses corresponding to the **it_outsourcing**, a specific type of **computer_and_it_costs**, paid by the reporting entity.
+Describes an account representing the part of operating expenses corresponding to the **it_outsourcing**, a specific type of **computer_and_it_cost**, paid by the reporting entity.
 
 ### computer_software
 Computer software intangibles. Required for BCAR RWA calculation and Reporting.  Ref: BCAR 40.290; Chapter 4, P164
@@ -861,15 +861,18 @@ Describes an account representing the part of staff expenses corresponding to th
 Bank Of England defines **benefits_in_kind** as items where the cost is separately identifiable and would normally fall within expenditure, such as staff canteens, luncheon vouchers, sports club membership, nurseries, health care and staff savings schemes that do not form part of employee stock options
 BoE Form PL definitions: https://www.bankofengland.co.uk/statistics/data-collection/osca/forms-definitions-validations
 
-### employee_stock_options
-Describes an account representing the part of staff expenses corresponding to the **employee_stock_options** paid by the reporting entity.
+### employee
+<-needs definition->
 
-### ni_contributions
-Describes an account representing the part of staff expenses corresponding to the **national_insurance_contributions** paid by the reporting entity.
+### employee_stock_option
+Describes an account representing the part of staff expenses corresponding to the **employee_stock_option** paid by the reporting entity.
+
+### ni_contribution
+Describes an account representing the part of staff expenses corresponding to the national insurance contributions paid by the reporting entity.
 
 ### non_life_ins_premium
-Describes an account representing the part of operating expenses corresponding to the **non_life_insurance_premiums** paid by the reporting entity.
-Bank Of England defines **non_life_insurance_premiums** as premiums payable to provide cover against various events or accidents resulting in damage to goods or property, or harm to persons as a result of natural or human causes (fires,floods, crashes, collisions, sinkings, theft, violence, accidents, sickness, etc.) or against financial losses resulting from events such as sickness, unemployment, accidents, etc.
+Describes an account representing the part of operating expenses corresponding to the non life insurance premiums paid by the reporting entity.
+Bank Of England defines non life insurance premiums as premiums payable to provide cover against various events or accidents resulting in damage to goods or property, or harm to persons as a result of natural or human causes (fires,floods, crashes, collisions, sinkings, theft, violence, accidents, sickness, etc.) or against financial losses resulting from events such as sickness, unemployment, accidents, etc.
 BoE Form PL definitions: https://www.bankofengland.co.uk/statistics/data-collection/osca/forms-definitions-validations
 
 ### occupancy_cost
@@ -1307,74 +1310,60 @@ As defined by OSFI Chapter 4, P66 and Chapter 5, P15:
 > 'Commodities finance refers to short-term lending to finance reserves, inventories, or receivables of exchange-traded commodities (e.g., crude oil, metals, or crops), where the loan will be repaid from the proceeds of the sale of the commodity and the borrower has no independent capacity to repay the loan.
 
 ### corporate_finance
-
 Financing with the intent to effect corporate actions or balance-sheet strategy.
 
 ### business_recap
-
 Financing with the intent to recapitalize a business or fund dividend distributions to shareholders, designed to alter the company's capital structure or return capital to owners.
 
 ### esop
-
 Financing with the intent to fund an Employee Stock Ownership Plan (ESOP).
 
 ### mergers_acquisitions
-
 Financing with the intent to acquire equity interests including mergers, acquisitions, and LBOs/MBOs.
 
 ### portfolio_acquisition
-
 Financing with the intent to fund the acquisition of a portfolio of assets, such as loans, receivables, or securities, including facilities structured through note purchase agreements.
 
 ### stock_buyback
-
 Financing with the intent to fund a company's repurchase of its own outstanding shares, either in the open market or through a tender offer.
 
 ### other
 The **other** enum value can be used when none of the other enum values apply or the value is *unknown*.
 
-
 ### commercial
-
 Commercial business.
 
 ### commercial_property
-
 Commercial real estate.
 
 ### renovation
-
-Loans given for the purpose of renovations. This may also be known as a home improvement loan. 
+Loans given for the purpose of renovations. This may also be known as a home improvement loan.
 
 ### purpose_built_rental
-
-Loans given for purpose of developing (ADC) purpose built rental property. This represents a single title/ownership in which all units/plots must be traded/let as a single unit. 
+Loans given for purpose of developing (ADC) purpose built rental property. This represents a single title/ownership in which all units/plots must be traded/let as a single unit.
 
 ### debt_consolidation
-
 A loan that merges other debts into one loan.
+
 ### education
-
 A loan used to cover educational expenses
-### medical
 
+### medical
 A loan used to cover medical or dental expenses.
 
 ### cash_out
-
 A cash-out refinance is a form of mortgage refinancing where the initial mortgage is paid off, and a new mortgage is established. The new mortgage loan is larger than the pre-existing loan amount, so the home equity is converted into a cash payout. Refer to https://corporatefinanceinstitute.com/resources/commercial-lending/cash-out-refinance.
 
-### rate		
+### rate
+A rate refinance refers to refinancing a loan to take advantage of lower interest rates.
 
-A rate refinance refers to refinancing a loan to take advantage of lower interest rates. 
+### term
+A term refinance refers to refinancing a loan to either increase or decrease the term of the loan.
 
-### term		
-
-A term refinance refers to refinancing a loan to either increase or decrease the term of the loan. 
-
-### refinance			
-
+### refinance
 A refinance, refers to revising and replacing the terms of an existing credit agreement, usually as it relates to a loan or mortgage. Refinancing a loan or mortgage is typically done to take advantage of lower interest rates or improve the loan terms, such as the monthly payment or length of the loan. Refer to https://www.investopedia.com/terms/r/refinance.asp.
+
+
 
 ## Security
 ```bash
@@ -1399,6 +1388,10 @@ A refinance, refers to revising and replacing the terms of an existing credit ag
 ├── ocir
 └── other
 ```
+
+### investment
+<!-- needs definition -->
+
 ### investment_advice
 The [Mifid Directive][midifdir] defines in Article 4(4) investment advice as:
 > provision of personal recommendations to a client, either upon its request or at the initiative of the investment firm, in respect of one or more transactions relating to financial instruments.
@@ -1426,9 +1419,12 @@ Defined in accordance with Article 30(1) and Article 30(3) of the [LCR][lcr] reg
 ### derivative_collateral
 (do not use - see *variation_margin*)
 
-### independent_collateral_amount (ICA)
+### independent_collateral_amount
 Defined in accordance with [SA-CCR][bis_sa_ccr].
 > ICA represents (i) collateral (other than VM) posted by the counterparty that the bank may seize upon default of the counterparty, the amount of which does not change in response to the value of the transaction it secures and/or (ii) the Independent Amount (IA) parameter as defined in standard industry documentation.
+
+### insurance
+<-needs definition->
 
 ### default_fund
 Defined in accordance with [CRR], A CCP's default fund is a mechanism that allows the sharing (mutualisation) of losses among the CCP's clearing members.
