@@ -56,7 +56,8 @@ Some agencies may also refer to *classified* loans as those that fall in substan
 ### stage_1
 **stage_1** assets are financial instruments that either have not deteriorated significantly in credit quality since initial recognition or have low credit risk. In this stage, financial institutions must recognise the expected credit losses that result from default events on a financial instrument that are possible within the 12 months after the reporting date.
 
-### normal (pass)
+### normal
+(aka pass)
 HKMA LCS:
 > This refers to loans where borrowers are current in meeting commitments and
 full repayment of interest and principal is not in doubt.
@@ -67,7 +68,8 @@ not in doubt. Repayment is prompt and the credit facility does not exhibit any
 potential weakness in repayment capability, business, cash flow or financial
 position of the borrower.
 
-### watch (special mention)
+### watch
+(aka special mention)
 HKMA LCS:
 > This refers to loans where borrowers are experiencing difficulties which may threaten the institution's position. Ultimate loss is not expected at this stage but could occur if adverse conditions persist. These loans exhibit one or more of the following characteristics:
 a) early signs of liquidity problems such as delay in servicing loans;

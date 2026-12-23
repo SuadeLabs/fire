@@ -24,7 +24,7 @@ The **fitch_st** represents [Fitch's short term credit ratings](https://www.fitc
 
 ### rd
 
-### d"
+### d
 
 ---
 

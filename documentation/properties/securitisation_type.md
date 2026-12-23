@@ -14,14 +14,14 @@ The type of securitisation with regards to common regulatory classifications. Th
 ### synthetic
 ‘synthetic securitisation’ the transfer of risk is achieved by the use of credit derivatives or guarantees, and the exposures being securitised remain exposures of the originator;
 
-### abcp_programme
+### abcp_program
 Asset-backed commercial paper programme:  a programme of securitisations the securities issued by which predominantly take the form of asset-backed commercial paper with an original maturity of one year or less;
 
 ### abcp_transaction
 Asset-backed commercial paper transaction: a securitisation within an ABCP programme
 
 ### npe
-A traditionional securitisation backed by a pool of non-performing exposures the nominal value of which makes up not less than 90 % of the entire pool’s nominal value at the time of origination and at any later time where assets are added to or removed from the underlying pool due to replenishment, restructuring or any other relevant reason. 
+A traditionional securitisation backed by a pool of non-performing exposures the nominal value of which makes up not less than 90 % of the entire pool’s nominal value at the time of origination and at any later time where assets are added to or removed from the underlying pool due to replenishment, restructuring or any other relevant reason.
 
 ### npe_qualifying
 A traditional NPE securitisation where the non-refundable purchase price discount is at least 50 % of the outstanding amount of the underlying exposures at the time they were transferred to the SSPE.
@@ -32,17 +32,29 @@ https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A02013R0575-20260101#
 
 Each type of securitisation can be eligible to the Simple, Transparent and Standardised status (STS) when meeting the requirements of Article 18 of Regulation (EU) 2017/2402. (https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R0575).
 
-### sts_abcp_programme
+### sts_abcp_program
+<!-- needs definition -->
+
 ### sts_abcp_transaction
+<!-- needs definition -->
+
 ### sts_synthetic
+<!-- needs definition -->
+
 ### sts_traditional
-
 STS securitisations which qualify for a preferential ("differentiated") capital treatment under Art. 243 (ABCP and traditional securitisation) or art. 270 (synthetic securitisation).
-### sts_q_abcp_programme
-### sts_q_abcp_transaction
-### sts_q_synthetic
-### sts_q_traditional
 
+### sts_q_abcp_program
+<!-- needs definition -->
+
+### sts_q_abcp_transaction
+<!-- needs definition -->
+
+### sts_q_synthetic
+<!-- needs definition -->
+
+### sts_q_traditional
+<!-- needs definition -->
 
 
 ```bash

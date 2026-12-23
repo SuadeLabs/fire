@@ -16,6 +16,6 @@ The **moodys_st** represents [Moody's short term credit ratings](https://www.moo
 
 ### p3
 
-### np"
+### np
 
 ---

@@ -21,7 +21,7 @@ by the regulator.
 ```
 
 
-### std 
+### std
 Standardized Approach
 See [Basel CRE20-22](https://www.bis.org/basel_framework/chapter/CRE/20.htm)
 

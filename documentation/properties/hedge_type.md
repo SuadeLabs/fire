@@ -13,7 +13,7 @@ The type of hedge (fair value or cash flow hedge) associated with the holding. W
 For PRA-regulated entities, this field also supports compliance with Article 123B of the CRR under Basel 3.1, indicating whether an eligible natural and/or financial hedge exists against foreign exchange risk from a currency mismatch.
 
 ```bash
-├── combined_hedge
+├── combined
 ├── financial_hedge
 │   ├── cf_hedge
 │   │   ├── portfolio_cf_hedge
@@ -22,13 +22,13 @@ For PRA-regulated entities, this field also supports compliance with Article 123
 │   └── fv_hedge
 │       ├── portfolio_fv_hedge
 │       │   └── portfolio_fv_hedge_eco
-│       └── fv_hedge_eco  
-├── net_inv_hedge 
+│       └── fv_hedge_eco
+├── net_inv_hedge
 ├── natural_hedge
 └── unhedged
 ```
 
-### combined_hedge
+### combined
 Combined natural and financial hedge.
 
 ### financial_hedge
@@ -72,4 +72,4 @@ For additional details refer to:
 - https://asc.fasb.org/1943274/2147480682/815-20-25-12A
 - https://asc.fasb.org/1943274/2147480682/815-10-25-15
 
---- 
+---

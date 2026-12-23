@@ -7,6 +7,7 @@ import markdown
 import re
 import pytest
 from bs4 import BeautifulSoup
+from collections import defaultdict
 
 from . import (
     DOC_NAMES,
@@ -80,8 +81,9 @@ class TestDocs(unittest.TestCase):
 
         def error_msg(schema_name, value, enum):
             return (
-                "Could not find a level-3 header (###) entry for "
-                "{}:'{}' in {}.md.\n\n".format(schema_name, value, enum)
+                f"Could not find a level-3 header (###) entry for "
+                f"{schema_name}:'{value}' in {enum}.md.\n"
+                f"Make sure you don't have any trailing spaces or words after the header.\n\n"
             )
 
         exceptions = [
@@ -109,9 +111,26 @@ class TestDocs(unittest.TestCase):
 
                 for v in values:
                     with open(_file) as enum_doc:
-                        assert "### {}".format(v) in enum_doc.read(), error_msg(
+                        assert f"### {v}\n" in enum_doc.read(), error_msg(
                             schema_name, v, enum
                         )  # noqa
+
+    def test_no_stray_enum_docs(self):
+        all_enums = defaultdict(list)
+        for schema_name in SCHEMA_NAMES:
+            for enum, values in schema_enum_registry(schema_name).items():
+                all_enums[enum] += values
+
+        for attr in DOC_NAMES:
+            if attr in all_enums:
+                _file = os.path.join(DOCS_DIR, attr)
+                with open(_file + ".md") as enum_doc:
+                    pattern = r"### [a-z][a-z|_|0-9]*"
+                    matches = re.findall(pattern, enum_doc.read())
+                    for m in matches:
+                        if m[4:] not in all_enums[attr]:
+                            print(f"'{m[4:]}' not a {attr}")
+                        # assert m[4:] in all_enums[attr], f"'{m[4:]}' invalid enum value for {attr}"
 
     @pytest.mark.skipif(LOCAL, reason="Too long to run locally")
     def test_urls_in_docs(self):

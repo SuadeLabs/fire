@@ -50,6 +50,6 @@ The **moodys_lt** represents [Moody's long term credit ratings](https://www.mood
 
 ### ca
 
-### c"
+### c
 
 ---
